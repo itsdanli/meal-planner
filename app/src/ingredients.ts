@@ -26,7 +26,7 @@ const groups: string[][] = [
   ['vegetarian sriracha', 'vegan sriracha'], ['vegetarian dry white wine', 'vegan dry white wine'],
   ['thai cooking tamarind purée', 'thai cooking tamarind puree', 'thai tamarind paste'],
   ['garlic powder'], ['apple cider vinegar'], ['bean sprouts'], ['fettuccine'], ['fresh thyme'],
-  ['rigatoni'], ['vodka'], ['evaporated milk'], ['vegetarian basil pesto', 'vegan basil pesto'],
+  ['pepitas', 'hulled pumpkin seeds'], ['rigatoni'], ['vodka'], ['evaporated milk'], ['vegetarian basil pesto', 'vegan basil pesto'],
   ['vegetarian-rennet mozzarella', 'vegetarian mozzarella'],
   // Ingredients introduced by the expanded dinner, breakfast, and lunch catalog.
   ['apple', 'apples'], ['banana', 'bananas'], ['berries', 'mixed berries'],

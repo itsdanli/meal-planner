@@ -5990,8 +5990,8 @@
     "time": 20,
     "servings": 4,
     "leftovers": true,
-    "description": "Garlic, olive oil, and chili flakes coat spaghetti in a glossy sauce.",
-    "source": "classic Neapolitan aglio e olio technique",
+    "description": "Spaghetti in glossy garlic oil with parsley and lemon, served with lemony cannellini beans and wilted spinach.",
+    "source": "https://smittenkitchen.com/2026/07/spaghetti-aglio-e-olio/",
     "ingredients": [
       {
         "id": "i1",
@@ -6002,9 +6002,9 @@
       },
       {
         "id": "i2",
-        "name": "garlic",
-        "amount": 6,
-        "unit": "cloves",
+        "name": "garlic cloves",
+        "amount": 7,
+        "unit": "clove",
         "category": "produce"
       },
       {
@@ -6023,39 +6023,61 @@
       },
       {
         "id": "i5",
-        "name": "parsley",
+        "name": "fresh parsley",
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i6",
-        "name": "lemon juice",
+        "name": "lemon",
         "amount": 1,
-        "unit": "tbsp",
+        "unit": null,
         "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "canned cannellini beans",
+        "amount": 1,
+        "unit": "can",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "baby spinach",
+        "amount": 5,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i9",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Cook spaghetti in salted water until just shy of al dente; reserve 1 cup of cooking water.",
-      "Gently cook thinly sliced garlic in olive oil until pale gold; stir in chili flakes.",
-      "Toss spaghetti with garlic oil and enough cooking water to form a glossy sauce. Finish with parsley and lemon."
+      "Cook the spaghetti in salted water until just shy of al dente. Reserve 1 cup of pasta water before draining.",
+      "Slice the garlic. Warm 1 tablespoon olive oil and about a quarter of the garlic in a small skillet. Add the drained beans and a splash of water. Cook until the beans are hot, then fold in the spinach until wilted. Season with a squeeze of lemon and a pinch of salt.",
+      "Put the remaining garlic and oil in a wide skillet over medium-low heat. When the garlic turns pale gold, stir in the pepper flakes. Add the pasta and about ½ cup pasta water and toss vigorously until glossy. Add more pasta water by the splash if needed.",
+      "Off heat, finish with chopped parsley and the remaining lemon and salt to taste. Serve with the warm beans and spinach on the side."
     ],
     "proteins": [
       {
         "name": "Seared beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and pepper; sear separately in a hot skillet until cooked to your liking, then serve over individual portions."
+        "instructions": "Season the beef with salt and pepper. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Garlic shrimp",
         "amount": "1 lb",
-        "instructions": "Sauté peeled shrimp separately in olive oil with garlic until opaque and 145°F; add to individual portions."
+        "instructions": "Pat the peeled shrimp dry. Sauté separately in olive oil with minced garlic and a pinch of salt until pearly and opaque. Serve alongside."
       },
       {
         "name": "Crispy white beans",
         "amount": "1 can",
-        "instructions": "Drain and dry white beans; pan-fry separately in olive oil until golden, season, and spoon over individual portions."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
     ]
   },
@@ -6067,8 +6089,8 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "A punchy tomato sauce gets depth from olives and capers.",
-    "source": "classic Italian puttanesca technique; vegetarian adaptation",
+    "description": "Olives and capers bring brine, and a little white miso adds savory depth to the chile-spiked tomato sauce.",
+    "source": "https://nofrillskitchen.com/puttanesca-without-anchovies/",
     "ingredients": [
       {
         "id": "i1",
@@ -6080,8 +6102,8 @@
       {
         "id": "i2",
         "name": "crushed tomatoes",
-        "amount": 1,
-        "unit": "can",
+        "amount": 28,
+        "unit": "oz",
         "category": "pantry"
       },
       {
@@ -6100,55 +6122,64 @@
       },
       {
         "id": "i5",
-        "name": "garlic",
-        "amount": 4,
-        "unit": "cloves",
-        "category": "produce"
-      },
-      {
-        "id": "i6",
-        "name": "red pepper flakes",
-        "amount": 0.5,
+        "name": "white miso paste",
+        "amount": 2,
         "unit": "tsp",
         "category": "pantry"
       },
       {
+        "id": "i6",
+        "name": "garlic cloves",
+        "amount": 4,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
         "id": "i7",
+        "name": "red pepper flakes",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
         "name": "olive oil",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i8",
-        "name": "parsley",
+        "id": "i9",
+        "name": "fresh parsley",
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
       }
     ],
     "steps": [
-      "Cook spaghetti until al dente, reserving some pasta water.",
-      "Warm garlic and chili flakes in olive oil; add tomatoes, olives, and capers and simmer for 15 minutes.",
-      "Toss pasta into the sauce, loosening with pasta water as needed; finish with parsley."
+      "Bring a pot of lightly salted water to a boil and cook the spaghetti until just shy of al dente. Save a cup of pasta water.",
+      "Slice the garlic and roughly chop the olives. Warm the oil and garlic over medium-low heat until the slices are pale gold. Stir in chile flakes, drained capers, olives and miso for about 30 seconds.",
+      "Add the tomatoes and simmer uncovered for 12–15 minutes, stirring to dissolve the miso. Taste before adding any salt, since the olives, capers and miso are already salty.",
+      "Toss the spaghetti in the simmering sauce until tender, adding pasta water a splash at a time until it clings. Finish with fresh parsley."
     ],
     "proteins": [
       {
         "name": "Seared beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and pepper; sear separately in a hot skillet until cooked to your liking, then serve over individual portions."
+        "instructions": "Season the beef with salt and pepper. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Garlic shrimp",
         "amount": "1 lb",
-        "instructions": "Sauté peeled shrimp separately in olive oil with garlic until opaque and 145°F; add to individual portions."
+        "instructions": "Pat the peeled shrimp dry. Sauté separately in olive oil with minced garlic and a pinch of salt until pearly and opaque. Serve alongside."
       },
       {
         "name": "Crispy white beans",
         "amount": "1 can",
-        "instructions": "Drain and dry white beans; pan-fry separately in olive oil until golden, season, and spoon over individual portions."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Let the sauce simmer while the spaghetti cooks."
   },
   {
     "id": "ricotta-spinach-stuffed-shells",
@@ -6269,10 +6300,10 @@
     "name": "Mujadara",
     "bucket": "med",
     "bucketLabel": "Middle Eastern",
-    "time": 25,
+    "time": 30,
     "servings": 4,
     "leftovers": true,
-    "description": "Lentils and rice meet a generous pile of deeply browned onions.",
+    "description": "Cumin-scented lentils and rice with onions cooked until deeply golden, plus tangy yogurt on the side.",
     "source": "https://www.themediterraneandish.com/mujadara-lentils-and-rice-with-crispy-onions/",
     "ingredients": [
       {
@@ -6291,7 +6322,7 @@
       },
       {
         "id": "i3",
-        "name": "onion",
+        "name": "yellow onion",
         "amount": 3,
         "unit": null,
         "category": "produce"
@@ -6305,7 +6336,7 @@
       },
       {
         "id": "i5",
-        "name": "cumin",
+        "name": "ground cumin",
         "amount": 1.5,
         "unit": "tsp",
         "category": "pantry"
@@ -6319,34 +6350,50 @@
       },
       {
         "id": "i7",
-        "name": "greek yogurt",
+        "name": "plain Greek yogurt",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
+      },
+      {
+        "id": "i8",
+        "name": "kosher salt",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "black pepper",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Simmer lentils in water until nearly tender, about 15 minutes; drain.",
-      "Thinly slice onions and cook in olive oil, stirring often, until deeply browned; reserve half.",
-      "Stir rice, lentils, spices, and water into the remaining onions; cover and cook until rice is tender. Top with reserved onions and yogurt."
+      "Rinse the lentils and simmer in plenty of water until almost tender, about 15–20 minutes. Drain. Rinse the rice separately until the water is mostly clear.",
+      "While the lentils simmer, thinly slice the onions. Heat the oil in a wide skillet, add the onions and a pinch of the salt, and cook over medium heat. Stir occasionally at first, then more often once the edges color. Lower the heat if the edges darken before the onions soften. Cook until deep golden throughout, about 25–30 minutes.",
+      "Set half the onions aside on a plate. Stir the other half into the rinsed rice with the cumin, coriander, 1¾ cups water and remaining salt. Bring to a simmer, cover and cook on low for 10 minutes. Fold in the drained lentils, cover and cook until the rice and lentils are both tender and the liquid is absorbed, 5–8 minutes more.",
+      "Rest covered for 10 minutes. Fluff gently with a fork. Season with pepper, top with the reserved onions, and serve with yogurt."
     ],
     "proteins": [
       {
         "name": "Lemon beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and oregano; sear separately in a hot skillet until cooked to your liking, then finish with lemon."
+        "instructions": "Season the beef with lemon zest and salt. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Lemon chicken",
         "amount": "1 lb",
-        "instructions": "Season chicken strips with salt and oregano; cook separately until the center reaches 165°F, then squeeze lemon over them."
+        "instructions": "Season the chicken with lemon zest and salt. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy chickpeas",
         "amount": "1 can",
-        "instructions": "Drain and dry chickpeas; fry separately in olive oil with paprika until crisp, then spoon over individual portions."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Budget about 50–60 minutes elapsed, including the 10-minute rest. Cook the onions while the lentils simmer."
   },
   {
     "id": "falafel-hummus-bowls",
@@ -6447,21 +6494,21 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Spiced roasted vegetables and chickpeas sit over fluffy couscous.",
+    "description": "Spiced, browned vegetables and chickpeas over couscous tossed with a measured lemon-parsley dressing.",
     "source": "https://www.themediterraneandish.com/roasted-vegetable-couscous/",
     "ingredients": [
       {
         "id": "i1",
         "name": "couscous",
         "amount": 1.5,
-        "unit": "cups",
+        "unit": "cup",
         "category": "grains"
       },
       {
         "id": "i2",
         "name": "canned chickpeas",
         "amount": 2,
-        "unit": "cans",
+        "unit": "can",
         "category": "pantry"
       },
       {
@@ -6488,7 +6535,7 @@
       {
         "id": "i6",
         "name": "olive oil",
-        "amount": 3,
+        "amount": 4,
         "unit": "tbsp",
         "category": "pantry"
       },
@@ -6501,59 +6548,82 @@
       },
       {
         "id": "i8",
-        "name": "cinnamon",
-        "amount": 0.25,
+        "name": "ground cumin",
+        "amount": 0.5,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i9",
-        "name": "vegetable broth",
-        "amount": 1.5,
-        "unit": "cups",
+        "name": "ground cinnamon",
+        "amount": 0.25,
+        "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i10",
+        "name": "vegetable broth",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
         "name": "lemon juice",
         "amount": 2,
         "unit": "tbsp",
         "category": "produce"
+      },
+      {
+        "id": "i12",
+        "name": "fresh parsley",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i13",
+        "name": "kosher salt",
+        "amount": 0.75,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Heat the oven to 425°F; toss chopped vegetables and drained chickpeas with oil, coriander, and cinnamon.",
-      "Roast until the vegetables brown and soften, about 25 minutes.",
-      "Pour hot broth over couscous, cover for 5 minutes, then fluff and top with vegetables and lemon."
+      "Heat the oven to 425°F. Cut the carrots into thin batons, the zucchini into thick half-moons and the bell pepper into bite-size pieces. Drain and pat the chickpeas dry.",
+      "Toss the vegetables and chickpeas with 2 tablespoons oil, coriander, cumin, cinnamon and half the salt. Arrange in single layers on two sheet pans so steam can escape. Roast for 20–25 minutes, turning once, until the vegetables are tender with browned edges.",
+      "Bring the broth to a boil, pour it over the couscous and cover for 5 minutes. Whisk the remaining oil with the lemon juice, chopped parsley and remaining salt.",
+      "Fluff the couscous with a fork and toss with most of the dressing while warm. Add the vegetables and chickpeas. Taste before adding the remaining dressing."
     ],
     "proteins": [
       {
         "name": "Lemon beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and oregano; sear separately in a hot skillet until cooked to your liking, then finish with lemon."
+        "instructions": "Season the beef with lemon zest and salt. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Lemon chicken",
         "amount": "1 lb",
-        "instructions": "Season chicken strips with salt and oregano; cook separately until the center reaches 165°F, then squeeze lemon over them."
+        "instructions": "Season the chicken with lemon zest and salt. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy chickpeas",
         "amount": "1 can",
-        "instructions": "Drain and dry chickpeas; fry separately in olive oil with paprika until crisp, then spoon over individual portions."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Allow 20–25 minutes for roasting. Prepare the couscous and dressing during that time."
   },
   {
     "id": "greek-lemon-potatoes-beans",
     "name": "Greek Lemon Potatoes and Beans",
     "bucket": "med",
     "bucketLabel": "Mediterranean",
-    "time": 25,
+    "time": 20,
     "servings": 4,
     "leftovers": true,
-    "description": "Roasted lemon potatoes and white beans make a bright, satisfying tray dinner.",
-    "source": "classic Greek lemon potato technique; vegetarian adaptation",
+    "description": "Golden oregano potatoes and creamy white beans soak up the lemon-garlic pan juices, with feta and parsley to finish.",
+    "source": "https://www.washingtonpost.com/recipes/lemon-potatoes-beans-and-feta/",
     "ingredients": [
       {
         "id": "i1",
@@ -6566,7 +6636,7 @@
         "id": "i2",
         "name": "canned cannellini beans",
         "amount": 2,
-        "unit": "cans",
+        "unit": "can",
         "category": "pantry"
       },
       {
@@ -6578,9 +6648,9 @@
       },
       {
         "id": "i4",
-        "name": "garlic",
+        "name": "garlic cloves",
         "amount": 4,
-        "unit": "cloves",
+        "unit": "clove",
         "category": "produce"
       },
       {
@@ -6599,41 +6669,57 @@
       },
       {
         "id": "i7",
-        "name": "feta",
+        "name": "vegetable broth",
+        "amount": 0.33,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "vegetarian-rennet feta",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
       },
       {
-        "id": "i8",
-        "name": "parsley",
+        "id": "i9",
+        "name": "fresh parsley",
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
+      },
+      {
+        "id": "i10",
+        "name": "kosher salt",
+        "amount": 0.75,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Heat the oven to 425°F and cut potatoes into small wedges.",
-      "Toss potatoes with oil, lemon juice, garlic, and oregano; roast about 25 minutes until tender.",
-      "Add drained beans to the pan and roast 8 minutes more. Finish with feta, parsley, and lemon zest."
+      "Heat the oven to 425°F. Cut potatoes into ¾-inch wedges. Spread them out in a wide rimmed metal pan, with space between them. Toss with oil, the juice of one lemon, broth, oregano and half the salt.",
+      "Roast for 20 minutes. Turn the wedges and roast until a knife goes through easily and the edges start to brown, about 10–15 minutes more.",
+      "Drain the beans and stir them into the pan juices with minced garlic. Roast for 6–8 minutes to warm the beans and mellow the garlic, adding a splash of water if the pan dries out.",
+      "Finish with parsley, crumbled feta, zest from the second lemon and a squeeze of its juice. Taste before adding more salt or lemon."
     ],
     "proteins": [
       {
         "name": "Lemon beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and oregano; sear separately in a hot skillet until cooked to your liking, then finish with lemon."
+        "instructions": "Season the beef with lemon zest and salt. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Lemon chicken",
         "amount": "1 lb",
-        "instructions": "Season chicken strips with salt and oregano; cook separately until the center reaches 165°F, then squeeze lemon over them."
+        "instructions": "Season the chicken with lemon zest and salt. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy chickpeas",
         "amount": "1 can",
-        "instructions": "Drain and dry chickpeas; fry separately in olive oil with paprika until crisp, then spoon over individual portions."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Allow about 40 minutes for roasting, with a turn and a short finish after you add the beans."
   },
   {
     "id": "vegetarian-stuffed-peppers",
@@ -6643,7 +6729,7 @@
     "time": 30,
     "servings": 4,
     "leftovers": true,
-    "description": "Peppers hold a savory rice, black bean, and corn filling under melted cheese.",
+    "description": "Roasted peppers hold a smoky black bean, brown rice and corn filling with lime and melted cheddar.",
     "source": "https://www.loveandlemons.com/vegetarian-stuffed-peppers/",
     "ingredients": [
       {
@@ -6665,7 +6751,7 @@
         "name": "frozen corn",
         "amount": 1,
         "unit": "cup",
-        "category": "pantry"
+        "category": "produce"
       },
       {
         "id": "i4",
@@ -6676,62 +6762,99 @@
       },
       {
         "id": "i5",
-        "name": "onion",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i6",
+        "name": "garlic cloves",
+        "amount": 3,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i7",
         "name": "tomato paste",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i7",
+        "id": "i8",
         "name": "chili powder",
         "amount": 2,
         "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i8",
-        "name": "cheddar",
+        "id": "i9",
+        "name": "ground cumin",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "vegetarian cheddar",
         "amount": 1,
         "unit": "cup",
         "category": "dairy"
       },
       {
-        "id": "i9",
+        "id": "i11",
         "name": "olive oil",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
+      },
+      {
+        "id": "i12",
+        "name": "lime",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i13",
+        "name": "cilantro",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i14",
+        "name": "kosher salt",
+        "amount": 0.75,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Cook the rice according to the package directions and heat the oven to 400°F.",
-      "Halve and seed peppers; soften onion in oil, then stir in tomato paste, chili powder, beans, corn, and cooked rice.",
-      "Fill peppers, top with cheese, and bake until peppers soften and cheese browns, about 25–30 minutes."
+      "Cook the brown rice according to the package. Heat the oven to 450°F. Halve the peppers lengthwise and remove the seeds. Rub with half the oil and a pinch of salt, then roast cut side up until just tender, 10–15 minutes. Tip out any pooled liquid.",
+      "Dice the onion and cook it in the remaining oil until soft. Stir in minced garlic, tomato paste, chili powder and cumin. Cook until the paste darkens slightly.",
+      "Stir in drained beans and the corn. Add about 2 cups cooked rice and a splash of water if the filling looks dry. Heat it through, then season with lime juice and most of the remaining salt. Taste before filling the peppers.",
+      "Fill the peppers, top with grated vegetarian cheddar, and return to the oven until the cheese bubbles, 8–10 minutes. Finish with chopped cilantro and any leftover lime."
     ],
     "proteins": [
       {
         "name": "Seared steak",
         "amount": "12 oz",
-        "instructions": "Season thin steak with salt and cumin; sear in a separate hot skillet for 3–4 minutes per side, rest, slice, and serve on individual plates."
+        "instructions": "Season the beef with lime zest and salt. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Lime chicken",
         "amount": "1 lb",
-        "instructions": "Season chicken strips with salt and chili powder; cook in a separate oiled skillet until the center reaches 165°F, then finish with lime."
+        "instructions": "Season the chicken with lime zest and salt. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy tofu",
         "amount": "14 oz",
-        "instructions": "Pat firm tofu dry, cube, season with cumin, and pan-fry separately in oil until crisp; add to individual portions."
+        "instructions": "Pat the tofu dry, cube it and pan-fry separately in neutral oil until golden. Season with salt and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Brown rice can cook while you prepare the peppers. Allow about 20–25 minutes of oven time across the two roasting stages."
   },
   {
     "id": "huevos-rancheros",
@@ -6832,8 +6955,8 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Smoky roasted sweet potato and black beans fill warm tortillas.",
-    "source": "classic vegetarian taco technique",
+    "description": "Smoky roasted sweet potatoes, cumin-lime black beans, a sharp cabbage slaw, and toasted pepitas.",
+    "source": "https://cookieandkate.com/sweet-potato-black-bean-tacos/",
     "ingredients": [
       {
         "id": "i1",
@@ -6865,7 +6988,7 @@
       },
       {
         "id": "i5",
-        "name": "cumin",
+        "name": "ground cumin",
         "amount": 1,
         "unit": "tsp",
         "category": "pantry"
@@ -6881,7 +7004,7 @@
         "id": "i7",
         "name": "red cabbage",
         "amount": 2,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
@@ -6893,34 +7016,57 @@
       },
       {
         "id": "i9",
-        "name": "greek yogurt",
+        "name": "plain Greek yogurt",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
+      },
+      {
+        "id": "i10",
+        "name": "garlic cloves",
+        "amount": 2,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i11",
+        "name": "pepitas",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i12",
+        "name": "kosher salt",
+        "amount": 0.75,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Heat the oven to 425°F; dice sweet potato small and toss with oil, paprika, and cumin.",
-      "Roast until browned and tender, about 25 minutes; warm beans and tortillas.",
-      "Fill tortillas with potato and beans, then add cabbage, lime, and yogurt."
+      "Heat the oven to 425°F. Dice the sweet potatoes into ½-inch pieces and toss with most of the oil, paprika, half the cumin and a pinch of salt. Spread out and roast 20–25 minutes until tender and browned.",
+      "Shred the cabbage. Toss with the juice of one lime and a pinch of salt, and let it soften slightly while the potatoes roast. Toast the pepitas in a dry skillet until they smell nutty and start to pop.",
+      "Warm the remaining oil in a saucepan. Stir in minced garlic and the remaining cumin until fragrant, then add the drained beans and a splash of water. Simmer about 5 minutes. Mash a few of the beans and finish with half the second lime and salt to taste.",
+      "Stir the remaining lime into the yogurt. Warm the tortillas, then fill with beans, sweet potatoes and slaw. Spoon on the yogurt and scatter the toasted pepitas."
     ],
     "proteins": [
       {
         "name": "Seared steak",
         "amount": "12 oz",
-        "instructions": "Season thin steak with salt and cumin; sear in a separate hot skillet for 3–4 minutes per side, rest, slice, and serve on individual plates."
+        "instructions": "Season the beef with lime zest and salt. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Lime chicken",
         "amount": "1 lb",
-        "instructions": "Season chicken strips with salt and chili powder; cook in a separate oiled skillet until the center reaches 165°F, then finish with lime."
+        "instructions": "Season the chicken with lime zest and salt. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy tofu",
         "amount": "14 oz",
-        "instructions": "Pat firm tofu dry, cube, season with cumin, and pan-fry separately in oil until crisp; add to individual portions."
+        "instructions": "Pat the tofu dry, cube it and pan-fry separately in neutral oil until golden. Season with salt and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Allow 20–25 minutes for roasting. Make the beans and slaw while the potatoes cook."
   },
   {
     "id": "elote-rice-bowls",
@@ -7028,14 +7174,14 @@
     "time": 30,
     "servings": 4,
     "leftovers": true,
-    "description": "Seasoned vegetables, rice, a fried egg, and gochujang make a generous bowl.",
+    "description": "Rice topped with individually seasoned vegetables and eggs, with a sweet-tart gochujang sauce to stir through at the table.",
     "source": "https://www.loveandlemons.com/bibimbap-recipe/",
     "ingredients": [
       {
         "id": "i1",
         "name": "short-grain white rice",
         "amount": 1.5,
-        "unit": "cups",
+        "unit": "cup",
         "category": "grains"
       },
       {
@@ -7047,7 +7193,7 @@
       },
       {
         "id": "i3",
-        "name": "spinach",
+        "name": "baby spinach",
         "amount": 5,
         "unit": "oz",
         "category": "produce"
@@ -7061,7 +7207,7 @@
       },
       {
         "id": "i5",
-        "name": "cucumber",
+        "name": "English cucumber",
         "amount": 1,
         "unit": null,
         "category": "produce"
@@ -7089,41 +7235,71 @@
       },
       {
         "id": "i9",
-        "name": "sesame oil",
+        "name": "toasted sesame oil",
+        "amount": 2,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "maple syrup",
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i10",
+        "id": "i11",
+        "name": "low-sodium soy sauce",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i12",
+        "name": "neutral oil",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
         "name": "sesame seeds",
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
+      },
+      {
+        "id": "i14",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Cook the rice; toss sliced cucumber with rice vinegar.",
-      "Sauté carrots, mushrooms, and spinach separately with a little sesame oil; fry eggs until whites set.",
-      "Arrange rice and vegetables in bowls, top with eggs, and finish with gochujang and sesame seeds."
+      "Cook the rice according to the package. Thinly slice the cucumber and toss it with 1 tablespoon rice vinegar and a pinch of salt. Set it aside.",
+      "Whisk the gochujang with the remaining vinegar, 1 teaspoon sesame oil, the maple syrup and 2 tablespoons water. Taste and thin with another splash of water if needed for drizzling.",
+      "Cut the carrots into matchsticks and slice the mushrooms. Sear the mushrooms in a little neutral oil until browned, then season them with soy sauce and set aside. Sauté the carrots separately until crisp-tender with a pinch of salt. Wilt the spinach in the pan and toss it with the remaining sesame oil and a pinch of salt.",
+      "Fry the eggs in the remaining neutral oil until the whites and yolks are firm. Arrange the drained cucumbers, cooked vegetables and eggs over the rice. Sprinkle with sesame seeds and serve the gochujang sauce for everyone to stir through."
     ],
     "proteins": [
       {
         "name": "Ginger beef",
         "amount": "12 oz",
-        "instructions": "Sear thin beef strips separately with ginger and soy sauce until cooked to your liking; serve over individual portions."
+        "instructions": "Season the beef with grated ginger and soy sauce. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Soy chicken",
         "amount": "1 lb",
-        "instructions": "Cook chicken strips separately in a hot oiled skillet with soy sauce until the center reaches 165°F; serve over individual portions."
+        "instructions": "Season the chicken with a little soy sauce. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy tofu",
         "amount": "14 oz",
-        "instructions": "Pat firm tofu dry, cube, and pan-fry separately in oil until golden; season with soy sauce and add to individual portions."
+        "instructions": "Pat the tofu dry, cube it and pan-fry separately in neutral oil until golden. Season with salt and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Cook the rice while you prepare and season the toppings."
   },
   {
     "id": "ginger-miso-eggplant-noodles",
