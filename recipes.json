@@ -3844,108 +3844,100 @@
     "name": "Pasta alla Norma",
     "bucket": "it",
     "bucketLabel": "Italian",
-    "time": 30,
+    "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Sicily's beloved eggplant pasta — cubes of eggplant fried until deeply golden, tossed with a garlicky tomato sauce, salty ricotta salata, and torn basil. One of the most iconic vegetarian pastas in the Italian repertoire.",
-    "source": "classic Sicilian technique",
+    "description": "Deeply browned eggplant, garlicky tomato sauce, fresh basil and salty ricotta salata cling to rigatoni.",
+    "source": "https://cookieandkate.com/pasta-alla-norma-recipe/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "rigatoni or penne, dry",
+        "name": "rigatoni",
         "amount": 12,
         "unit": "oz",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "medium eggplant, cut into ¾-inch cubes",
-        "amount": 1,
-        "unit": null,
+        "name": "eggplant",
+        "amount": 1.5,
+        "unit": "lb",
         "category": "produce"
       },
       {
         "id": "i3",
-        "name": "crushed tomatoes (28oz can)",
-        "amount": 1,
-        "unit": "can",
+        "name": "olive oil",
+        "amount": 4,
+        "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i4",
-        "name": "garlic cloves, minced",
-        "amount": 4,
-        "unit": null,
-        "category": "produce"
-      },
-      {
-        "id": "i5",
-        "name": "olive oil (for frying and sauce)",
-        "amount": 0.5,
-        "unit": "cup",
+        "name": "crushed tomatoes",
+        "amount": 28,
+        "unit": "oz",
         "category": "pantry"
       },
       {
-        "id": "i6",
-        "name": "vegetarian-rennet ricotta salata",
-        "amount": 0.75,
-        "unit": "cup",
-        "category": "dairy"
-      },
-      {
-        "id": "i7",
-        "name": "fresh basil, torn",
-        "amount": 0.5,
-        "unit": "cup",
+        "id": "i5",
+        "name": "garlic cloves",
+        "amount": 4,
+        "unit": "clove",
         "category": "produce"
       },
       {
-        "id": "i8",
+        "id": "i6",
         "name": "red pepper flakes",
         "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i9",
+        "id": "i7",
         "name": "kosher salt",
-        "amount": 1.5,
+        "amount": 1.25,
         "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i10",
-        "name": "black pepper",
+        "id": "i8",
+        "name": "vegetarian-rennet ricotta salata",
         "amount": 0.5,
-        "unit": "tsp",
-        "category": "pantry"
+        "unit": "cup",
+        "category": "dairy"
+      },
+      {
+        "id": "i9",
+        "name": "fresh basil",
+        "amount": 0.5,
+        "unit": "cup",
+        "category": "produce"
       }
     ],
     "steps": [
-      "Toss cubed eggplant with 1 tsp salt in a colander and let sit 10 minutes to draw out moisture, then pat dry with paper towels.",
-      "Bring a large pot of salted water to a boil. Heat ¼ cup olive oil in a large skillet over medium-high heat. Fry eggplant in a single layer (work in batches) 6–8 minutes, turning occasionally, until deeply golden and tender. Transfer to a paper-towel-lined plate.",
-      "Cook pasta until al dente. Reserve 1 cup pasta water before draining.",
-      "Add remaining olive oil to the same skillet over medium heat. Add garlic and red pepper flakes; cook 30 seconds until fragrant. Add crushed tomatoes and ½ tsp salt. Simmer 10 minutes until slightly thickened.",
-      "Return the eggplant to the sauce. Add drained pasta and ½ cup pasta water; toss to coat, adding more water as needed.",
-      "Off heat, stir in half the ricotta salata and half the basil. Plate and top with remaining ricotta salata, basil, and black pepper."
+      "Heat the oven to 425°F. Cut the eggplant into roughly 1-inch pieces. Toss with 3 tablespoons oil and ½ teaspoon salt, then spread in a single layer on rimmed sheet pans. Roast 25–30 minutes, turning halfway, until browned on two sides and soft inside.",
+      "While the eggplant roasts, heat the remaining oil in a skillet over medium-low. Add sliced garlic and chile flakes and stir until fragrant. Add the tomatoes and the remaining salt, then simmer uncovered until a spoon leaves a brief trail, about 15 minutes.",
+      "Boil the rigatoni in salted water until just shy of al dente. Reserve a cup of pasta water. Drain the pasta and toss it in the sauce over low heat for about a minute, adding pasta water a splash at a time until the sauce clings.",
+      "Turn off the heat and fold in most of the eggplant and torn basil. Finish with grated ricotta salata, the last of the basil, and the remaining browned eggplant."
     ],
     "proteins": [
       {
         "name": "Italian sausage, casings removed",
         "amount": "12 oz",
-        "instructions": "Brown and crumble in a separate skillet over medium heat, 7–8 min until cooked through. Spoon over each bowl."
+        "instructions": "Crumble and brown the sausage in a separate skillet. Cook pork sausage to 160°F or poultry sausage to 165°F. Drain and serve alongside."
       },
       {
         "name": "Chicken breast, thin-sliced",
         "amount": "1 lb",
-        "instructions": "Season with salt and pepper. Sear in an oiled skillet over medium-high heat 3–4 min per side until cooked through. Slice and lay over bowls."
+        "instructions": "Season the chicken with salt and black pepper. Sear in a separate oiled skillet until golden on both sides and 165°F in the center. Slice and serve alongside."
       },
       {
         "name": "Crispy pan-fried chickpeas",
         "amount": "1 can (15oz), drained",
-        "instructions": "Pat chickpeas dry. Pan-fry in 2 tbsp olive oil over medium-high heat 5–6 min, stirring occasionally, until golden and crisp. Spoon over each bowl."
+        "instructions": "Drain and pat the chickpeas dry. Pan-fry separately in a little olive oil until golden in spots, about 6 minutes. Season and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Allow 25–30 minutes for the eggplant to roast. Make the sauce and cook the pasta during roasting."
   },
   {
     "id": "pasta-primavera",
@@ -3955,75 +3947,75 @@
     "time": 30,
     "servings": 4,
     "leftovers": true,
-    "description": "Ina Garten's iconic loaded-vegetable pasta — asparagus, carrots, zucchini, bell pepper, and peas tossed in a light lemony cream sauce. One of the most requested Barefoot Contessa recipes for good reason.",
-    "source": "inspired by Barefoot Contessa (Ina Garten)",
+    "description": "Batch-seared asparagus, zucchini and peppers keep their bite. A light lemon sauce, peas and fresh basil brighten the pasta.",
+    "source": "https://www.loveandlemons.com/pasta-primavera/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "penne or fusilli, dry",
+        "name": "penne",
         "amount": 12,
         "unit": "oz",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "asparagus, trimmed and cut into 1-inch pieces",
+        "name": "asparagus",
         "amount": 1,
         "unit": "bunch",
         "category": "produce"
       },
       {
         "id": "i3",
-        "name": "zucchini, sliced into half-moons",
+        "name": "zucchini",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "carrots, thinly sliced",
+        "name": "carrots",
         "amount": 2,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "red bell pepper, thinly sliced",
+        "name": "red bell pepper",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i6",
-        "name": "frozen peas, thawed",
+        "name": "frozen peas",
         "amount": 1,
         "unit": "cup",
-        "category": "pantry"
+        "category": "produce"
       },
       {
         "id": "i7",
-        "name": "garlic cloves, minced",
+        "name": "garlic cloves",
         "amount": 3,
-        "unit": null,
+        "unit": "clove",
         "category": "produce"
       },
       {
         "id": "i8",
         "name": "heavy cream",
-        "amount": 0.75,
+        "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
       },
       {
         "id": "i9",
         "name": "vegetarian hard Italian-style cheese",
-        "amount": 0.75,
+        "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
       },
       {
         "id": "i10",
-        "name": "lemon (zest and juice)",
+        "name": "lemon",
         "amount": 1,
         "unit": null,
         "category": "produce"
@@ -4031,13 +4023,13 @@
       {
         "id": "i11",
         "name": "olive oil",
-        "amount": 2,
+        "amount": 3,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i12",
-        "name": "fresh basil, torn",
+        "name": "fresh basil",
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
@@ -4045,7 +4037,7 @@
       {
         "id": "i13",
         "name": "kosher salt",
-        "amount": 1.5,
+        "amount": 1,
         "unit": "tsp",
         "category": "pantry"
       },
@@ -4058,30 +4050,29 @@
       }
     ],
     "steps": [
-      "Bring a large pot of salted water to a boil. Cook pasta until al dente. Reserve 1 cup pasta water before draining.",
-      "While pasta cooks, heat olive oil in a large skillet over medium-high heat. Add asparagus, zucchini, and carrots; sauté 5–6 minutes until crisp-tender.",
-      "Add bell pepper and garlic; cook 2 minutes more. Add peas and cook 1 minute until warmed through.",
-      "Reduce heat to medium-low. Pour in cream and bring to a gentle simmer. Stir in vegetarian hard cheese until melted and the sauce is glossy.",
-      "Add drained pasta to the skillet along with lemon zest and juice. Toss to coat, adding pasta water as needed to loosen the sauce.",
-      "Season with salt and pepper. Finish with torn basil and extra vegetarian hard cheese."
+      "Bring salted water to a boil for the penne. Trim and cut the asparagus, slice the zucchini and carrots thinly, and slice the bell pepper. Cook the penne until just shy of al dente and save a cup of its water.",
+      "Heat 1 tablespoon oil in a wide skillet over medium-high. Sear the carrots and pepper until browned in spots but still crisp, about 4 minutes. Transfer to a plate. Add another tablespoon oil, sear the zucchini and asparagus in an uncrowded layer until golden in places, and transfer them to the plate.",
+      "Reduce the heat to medium-low. Stir minced garlic into the remaining oil for 30 seconds, then add the peas, cream and ¼ cup pasta water. Warm until the peas are hot. Toss in the pasta and vegetables. Add more pasta water if needed to lightly coat everything.",
+      "Off heat, add grated cheese, lemon zest, a squeeze of lemon juice, and torn basil. Taste and season with salt, black pepper and more lemon juice as needed."
     ],
     "proteins": [
       {
         "name": "Grilled chicken breast, sliced",
         "amount": "1 lb",
-        "instructions": "Season with salt and pepper. Grill or sear 4–5 min per side until cooked through. Slice and fan over bowls."
+        "instructions": "Season the chicken with salt and pepper. Grill or pan-sear separately until 165°F in the center. Rest briefly, slice, and serve alongside."
       },
       {
         "name": "Large shrimp (peeled, deveined)",
         "amount": "1 lb",
-        "instructions": "Season with salt and pepper. Sear in butter over medium-high heat 1–2 min per side until pink. Toss into finished pasta."
+        "instructions": "Season the peeled shrimp with salt and pepper. Sear in a separate skillet with butter until the flesh is pearly and opaque, about 1–2 minutes per side."
       },
       {
         "name": "Crispy pan-fried white beans",
         "amount": "1 can (15oz), drained",
-        "instructions": "Pat beans dry. Pan-fry in 2 tbsp olive oil over medium-high heat 5–6 min, stirring occasionally, until golden and crisp. Spoon over each bowl."
+        "instructions": "Drain and pat white beans dry. Pan-fry in a separate skillet with olive oil until the skins blister, about 5–6 minutes. Season and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Cook the pasta while you sear the vegetables."
   },
   {
     "id": "creamy-mushroom-pasta",
@@ -4337,51 +4328,51 @@
     "name": "Penne alla Vodka with Spinach",
     "bucket": "it",
     "bucketLabel": "Italian",
-    "time": 30,
+    "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "A silky tomato-cream sauce with a splash of vodka and a hit of red pepper flakes, tossed with penne and wilted spinach for a vegetable boost. Based on NYT Cooking's widely loved penne alla vodka.",
-    "source": "cooking.nytimes.com",
+    "description": "Tomato paste cooked until brick-red gives the vodka sauce depth. The penne finishes in the sauce with just-wilted spinach.",
+    "source": "https://www.seriouseats.com/pasta-with-vodka-sauce",
     "ingredients": [
       {
         "id": "i1",
-        "name": "penne, dry",
+        "name": "penne",
         "amount": 1,
         "unit": "lb",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "yellow onion, finely diced",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i3",
-        "name": "garlic cloves, minced",
-        "amount": 4,
-        "unit": null,
+        "name": "garlic cloves",
+        "amount": 3,
+        "unit": "clove",
         "category": "produce"
       },
       {
         "id": "i4",
         "name": "tomato paste",
-        "amount": 3,
+        "amount": 4,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i5",
-        "name": "crushed tomatoes (28oz can)",
-        "amount": 1,
-        "unit": "can",
+        "name": "crushed tomatoes",
+        "amount": 14,
+        "unit": "oz",
         "category": "pantry"
       },
       {
         "id": "i6",
         "name": "vodka",
-        "amount": 0.33,
+        "amount": 0.25,
         "unit": "cup",
         "category": "pantry"
       },
@@ -4395,7 +4386,7 @@
       {
         "id": "i8",
         "name": "vegetarian hard Italian-style cheese",
-        "amount": 0.75,
+        "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
       },
@@ -4409,14 +4400,14 @@
       {
         "id": "i10",
         "name": "red pepper flakes",
-        "amount": 0.5,
+        "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i11",
         "name": "olive oil",
-        "amount": 2,
+        "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
       },
@@ -4425,48 +4416,48 @@
         "name": "unsalted butter",
         "amount": 2,
         "unit": "tbsp",
-        "category": "pantry"
+        "category": "dairy"
       },
       {
         "id": "i13",
         "name": "kosher salt",
-        "amount": 1.5,
+        "amount": 1,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i14",
         "name": "black pepper",
-        "amount": 0.5,
+        "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       }
     ],
     "steps": [
-      "Bring a large pot of salted water to a boil. Cook pasta until al dente. Reserve 1 cup pasta water before draining.",
-      "Heat olive oil and butter in a large skillet over medium heat. Add onion and cook 4–5 minutes until softened. Add garlic and red pepper flakes; cook 1 minute.",
-      "Stir in tomato paste and cook 1–2 minutes until darkened. Add vodka and simmer 2–3 minutes until mostly evaporated.",
-      "Add crushed tomatoes and 1 tsp salt. Simmer 10 minutes, stirring occasionally, until slightly thickened.",
-      "Reduce heat to low. Stir in cream and vegetarian hard cheese until smooth. Add spinach and stir until wilted.",
-      "Add drained pasta and toss to coat, adding pasta water as needed to loosen the sauce. Season with salt and pepper; serve with extra vegetarian hard cheese."
+      "Dice the onion finely. Cook it in the oil and butter over medium heat until soft and lightly golden. Stir in minced garlic and pepper flakes until fragrant.",
+      "Add the tomato paste and cook, stirring, until brick-red and beginning to stick, about 3 minutes. Stir in the crushed tomatoes and half the salt. Simmer uncovered until the mixture mounds slightly on a spoon, about 10 minutes.",
+      "While the tomatoes reduce, cook the penne in salted water until 2 minutes shy of al dente. Reserve a cup of pasta water before draining.",
+      "Take the skillet off the burner to pour in the vodka, then return it to low heat and simmer gently for about 3 minutes. Stir in the cream and simmer just until the sauce coats a spoon.",
+      "Toss the penne in the sauce until al dente, loosening with pasta water as needed. Fold in the spinach in the last minute. Off heat, stir in the grated cheese and finish with black pepper and salt to taste."
     ],
     "proteins": [
       {
         "name": "Italian sausage, casings removed",
         "amount": "1 lb",
-        "instructions": "Brown and crumble in a separate skillet over medium heat, 7–8 min until cooked through. Stir into sauce or spoon over bowls."
+        "instructions": "Crumble and brown the sausage in a separate skillet. Cook pork sausage to 160°F or poultry sausage to 165°F. Drain and serve alongside."
       },
       {
         "name": "Chicken breast, thin-sliced",
         "amount": "1 lb",
-        "instructions": "Season with salt and pepper. Sear in an oiled skillet over medium-high heat 3–4 min per side until cooked through. Slice and lay over bowls."
+        "instructions": "Season the chicken with salt and pepper. Sear separately in a little oil until the center reaches 165°F. Slice and serve alongside."
       },
       {
         "name": "Crispy pan-fried white beans",
         "amount": "1 can (15oz), drained",
-        "instructions": "Pat beans dry. Pan-fry in 2 tbsp olive oil over medium-high heat 5–6 min, stirring occasionally, until golden and crisp. Spoon over each bowl."
+        "instructions": "Drain and dry the white beans, then pan-fry separately in olive oil until golden and crisp in spots. Season and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Allow about 10 minutes for the tomato sauce to reduce while the pasta cooks."
   },
   {
     "id": "stovetop-mac-and-cheese-broccoli",
@@ -4476,103 +4467,90 @@
     "time": 20,
     "servings": 4,
     "leftovers": true,
-    "description": "A one-pot, no-roux mac and cheese: the pasta finishes in milk so its starch thickens the sauce, then sharp cheddar melts straight in. Broccoli cooks in the same pot.",
-    "source": "classic American stovetop technique",
+    "description": "Starchy pasta water and evaporated milk make a glossy stovetop sauce. Sharp cheddar, mustard and crisp-tender broccoli balance its richness.",
+    "source": "https://www.seriouseats.com/ingredient-stovetop-mac-and-cheese-recipe",
     "ingredients": [
       {
         "id": "i1",
-        "name": "elbow macaroni, dry",
-        "amount": 12,
+        "name": "elbow macaroni",
+        "amount": 10,
         "unit": "oz",
         "category": "grains"
       },
       {
         "id": "i2",
         "name": "broccoli florets",
-        "amount": 4,
-        "unit": "cups",
+        "amount": 3,
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i3",
-        "name": "whole milk",
-        "amount": 2,
-        "unit": "cups",
+        "name": "evaporated milk",
+        "amount": 10,
+        "unit": "fl oz",
         "category": "dairy"
       },
       {
         "id": "i4",
-        "name": "sharp cheddar, shredded",
-        "amount": 8,
+        "name": "sharp vegetarian cheddar",
+        "amount": 10,
         "unit": "oz",
         "category": "dairy"
       },
       {
         "id": "i5",
-        "name": "unsalted butter",
-        "amount": 2,
-        "unit": "tbsp",
-        "category": "dairy"
-      },
-      {
-        "id": "i6",
-        "name": "dijon mustard",
+        "name": "Dijon mustard",
         "amount": 1,
         "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i7",
-        "name": "garlic powder",
-        "amount": 0.5,
-        "unit": "tsp",
-        "category": "pantry"
-      },
-      {
-        "id": "i8",
+        "id": "i6",
         "name": "smoked paprika",
         "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i9",
+        "id": "i7",
         "name": "kosher salt",
-        "amount": 1,
+        "amount": 0.5,
         "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i10",
+        "id": "i8",
         "name": "black pepper",
-        "amount": 0.5,
+        "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       }
     ],
     "steps": [
-      "Bring a large pot of salted water to a boil. Cook the macaroni 2 minutes less than the package directs, adding the broccoli for the last 2 minutes. Drain and set aside.",
-      "Return the pot to medium-low heat. Add the milk, butter, mustard, garlic powder and paprika and warm until steaming; do not boil.",
-      "Add the macaroni and broccoli back to the pot. Simmer gently 2–3 minutes, stirring, until the milk thickens slightly and the pasta is tender.",
-      "Take the pot off the heat. Stir in the cheddar a handful at a time until melted and glossy. Season with salt and pepper and serve right away."
+      "Put the macaroni in a wide saucepan with enough cold water to just cover it and half the salt. Bring to a boil, stirring often. Cook until the pasta is just shy of al dente and most of the water is absorbed. Add a splash of water if the pan dries before the pasta is ready.",
+      "While the macaroni cooks, cut the broccoli into bite-size florets. Steam in a covered skillet with a splash of water until bright green and just tender, about 3 minutes. Drain well and grate the cheddar.",
+      "Stir the evaporated milk, mustard and smoked paprika into the macaroni. Bring just to a gentle simmer and take the pan off the heat. Add the cheddar by handfuls, stirring each addition until melted. Return the pan briefly to low heat only if the cheese stops melting.",
+      "Fold in the drained broccoli. Taste for salt and pepper and serve while the sauce is glossy. Loosen leftovers with a little milk over low heat."
     ],
     "proteins": [
       {
         "name": "Bacon",
         "amount": "8 oz",
-        "instructions": "Lay strips in a cold skillet and cook over medium heat 8–10 min, turning, until crisp. Drain on paper towels, crumble, and scatter over each bowl."
+        "instructions": "Cook bacon in a separate skillet over medium heat, turning until crisp. Drain on paper towels and crumble for serving on the side."
       },
       {
         "name": "Chicken breast, thin-sliced",
         "amount": "1 lb",
-        "instructions": "Season with salt, pepper and smoked paprika. Sear in an oiled skillet over medium-high heat 3–4 min per side until cooked through. Slice and serve on top."
+        "instructions": "Season thin chicken slices with salt, pepper and paprika. Sear in a separate oiled skillet until 165°F in the center. Rest briefly and serve alongside."
       },
       {
         "name": "Crispy chickpeas",
         "amount": "1 can",
-        "instructions": "Drain, rinse and pat very dry. Pan-fry in 2 tbsp olive oil over medium-high heat 6–8 min until golden and crisp. Season with salt and spoon over each bowl."
+        "instructions": "Drain and dry the chickpeas. Pan-fry separately in olive oil until crisp, about 6–8 minutes, then season and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Steam and drain the broccoli while the macaroni cooks."
   },
   {
     "id": "lentil-sloppy-joes",
@@ -4727,73 +4705,73 @@
     "name": "Sweet Corn & Potato Chowder",
     "bucket": "am",
     "bucketLabel": "American",
-    "time": 30,
+    "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "A creamy chowder that gets its body from potatoes and a partial blend rather than lots of cream. Frozen corn makes it a year-round dinner.",
-    "source": "classic New England technique",
+    "description": "Browned corn adds a toasted edge to this creamy potato chowder. Most of the kernels and potatoes stay whole for texture.",
+    "source": "https://cookieandkate.com/vegetarian-corn-chowder-recipe/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "frozen corn kernels",
+        "name": "frozen corn",
         "amount": 4,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i2",
-        "name": "yukon gold potatoes, diced (½-inch)",
+        "name": "yukon gold potatoes",
         "amount": 1,
         "unit": "lb",
         "category": "produce"
       },
       {
         "id": "i3",
-        "name": "yellow onion, diced",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "celery stalks, diced",
+        "name": "celery",
         "amount": 2,
-        "unit": null,
+        "unit": "stalk",
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "garlic cloves, minced",
+        "name": "garlic cloves",
         "amount": 3,
-        "unit": null,
+        "unit": "clove",
         "category": "produce"
       },
       {
         "id": "i6",
+        "name": "olive oil",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i7",
         "name": "unsalted butter",
         "amount": 2,
         "unit": "tbsp",
         "category": "dairy"
       },
       {
-        "id": "i7",
-        "name": "all-purpose flour",
-        "amount": 2,
-        "unit": "tbsp",
-        "category": "pantry"
-      },
-      {
         "id": "i8",
         "name": "low-sodium vegetable broth",
         "amount": 3,
-        "unit": "cups",
+        "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i9",
         "name": "whole milk",
         "amount": 1.5,
-        "unit": "cups",
+        "unit": "cup",
         "category": "dairy"
       },
       {
@@ -4813,7 +4791,7 @@
       {
         "id": "i12",
         "name": "kosher salt",
-        "amount": 1,
+        "amount": 0.75,
         "unit": "tsp",
         "category": "pantry"
       },
@@ -4826,36 +4804,43 @@
       },
       {
         "id": "i14",
-        "name": "scallions, sliced",
+        "name": "scallions",
         "amount": 3,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i15",
+        "name": "lime",
+        "amount": 1,
         "unit": null,
         "category": "produce"
       }
     ],
     "steps": [
-      "Melt the butter in a large pot over medium heat. Add the onion and celery and cook 5 minutes until soft. Add the garlic, thyme and paprika; cook 1 minute.",
-      "Sprinkle in the flour and stir 1 minute. Slowly pour in the broth, stirring to keep it smooth.",
-      "Add the potatoes and salt. Bring to a boil, then simmer 10–12 minutes until the potatoes are tender.",
-      "Stir in the corn and milk and simmer 5 minutes without boiling.",
-      "Blend about a third of the soup with an immersion blender, or mash against the side of the pot, until creamy but still chunky. Season with pepper and top with scallions."
+      "Thaw and towel-dry 2 cups of corn. Sear it in the oil in a wide skillet over medium-high, letting it sit between stirs until spotted brown. Split it in half and keep one half for the topping.",
+      "Dice the onion, celery and potatoes while the corn browns. Soften the onion and celery with the butter in a soup pot. Stir in minced garlic, thyme and paprika until fragrant.",
+      "Add the potatoes, broth, salt and the unbrowned corn. Simmer until the potatoes are tender, about 12 minutes. Briefly pulse an immersion blender in one area of the pot two or three times, or mash roughly one cup of potatoes against the side. Keep most pieces intact.",
+      "Add the milk and half of the browned corn. Heat gently until steaming. Taste for salt and pepper and finish with a squeeze of lime. Top each bowl with the reserved browned corn and sliced scallions."
     ],
     "proteins": [
       {
         "name": "Bacon",
         "amount": "8 oz",
-        "instructions": "Lay strips in a cold skillet and cook over medium heat 8–10 min, turning, until crisp. Drain, crumble, and scatter over each bowl."
+        "instructions": "Cook bacon in a separate skillet until crisp, then drain and crumble it. Serve alongside."
       },
       {
         "name": "Shrimp, peeled and deveined",
         "amount": "1 lb",
-        "instructions": "Pat dry and season with salt and smoked paprika. Sear in 1 tbsp butter over medium-high heat 1–2 min per side until pink. Set on top of each bowl."
+        "instructions": "Pat the shrimp dry and season with salt and paprika. Sear separately in butter until the flesh is pearly and opaque, about 1–2 minutes per side."
       },
       {
         "name": "Cannellini beans",
         "amount": "1 can",
-        "instructions": "Drain and rinse. Warm in a small pan with 1 tbsp olive oil and a pinch of salt for 3–4 min, then stir into individual bowls."
+        "instructions": "Drain the beans and warm in a separate pan with a little olive oil and a pinch of salt for 3–4 minutes. Serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Allow about 12 minutes of gentle simmering for the potatoes."
   },
   {
     "id": "skillet-veggie-fajitas",
@@ -5863,12 +5848,12 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "A hearty vegetable, bean, and pasta soup that welcomes what is already in the fridge.",
+    "description": "An herb-scented tomato broth carries tender beans and vegetables. Basil pesto finishes each bowl, and the pasta stays firm for leftovers.",
     "source": "https://www.loveandlemons.com/minestrone-soup/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "onion",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
@@ -5884,7 +5869,7 @@
         "id": "i3",
         "name": "celery",
         "amount": 2,
-        "unit": "stalks",
+        "unit": "stalk",
         "category": "produce"
       },
       {
@@ -5896,41 +5881,76 @@
       },
       {
         "id": "i5",
+        "name": "garlic cloves",
+        "amount": 3,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i6",
         "name": "canned kidney beans",
         "amount": 1,
         "unit": "can",
         "category": "pantry"
       },
       {
-        "id": "i6",
+        "id": "i7",
         "name": "diced tomatoes (14oz can)",
         "amount": 1,
         "unit": "can",
         "category": "pantry"
       },
       {
-        "id": "i7",
-        "name": "vegetable broth",
-        "amount": 5,
-        "unit": "cups",
+        "id": "i8",
+        "name": "tomato paste",
+        "amount": 1,
+        "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i8",
+        "id": "i9",
+        "name": "vegetable broth",
+        "amount": 5,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
         "name": "ditalini",
         "amount": 1,
         "unit": "cup",
         "category": "grains"
       },
       {
-        "id": "i9",
+        "id": "i11",
         "name": "olive oil",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i10",
+        "id": "i12",
+        "name": "dried oregano",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i14",
+        "name": "vegetarian basil pesto",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i15",
         "name": "vegetarian hard Italian-style cheese",
         "amount": 0.25,
         "unit": "cup",
@@ -5938,27 +5958,29 @@
       }
     ],
     "steps": [
-      "Soften diced onion, carrots, and celery in olive oil.",
-      "Add zucchini, tomatoes, beans, and broth; simmer until the vegetables are nearly tender.",
-      "Add ditalini and simmer until al dente. Ladle into bowls and finish with vegetarian hard cheese."
+      "Dice the onion, carrots and celery. Warm the oil in a soup pot and cook the diced vegetables with half the salt until softened and lightly golden, about 7 minutes.",
+      "Stir in minced garlic, oregano and tomato paste until the paste darkens slightly. Add tomatoes and broth and simmer until the carrots are nearly tender, about 10 minutes.",
+      "Cook the ditalini separately in salted water until al dente, then drain. Dice the zucchini and add it to the soup along with the drained beans. Simmer just until the zucchini is tender, about 5 minutes. Taste the broth before adding the rest of the salt.",
+      "Divide the pasta among bowls and ladle the soup over it. Swirl a spoonful of vegetarian pesto into each bowl and finish with grated cheese. Refrigerate extra soup and pasta separately."
     ],
     "proteins": [
       {
         "name": "Seared beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and pepper; sear separately in a hot skillet until cooked to your liking, then serve over individual portions."
+        "instructions": "Season the beef strips with salt and pepper. Sear in a separate hot skillet until they reach 145°F and rest 3 minutes before serving alongside."
       },
       {
         "name": "Garlic shrimp",
         "amount": "1 lb",
-        "instructions": "Sauté peeled shrimp separately in olive oil with garlic until opaque and 145°F; add to individual portions."
+        "instructions": "Sauté peeled shrimp in a separate skillet with garlic and olive oil until the flesh is pearly and opaque. Serve alongside."
       },
       {
         "name": "Crispy white beans",
         "amount": "1 can",
-        "instructions": "Drain and dry white beans; pan-fry separately in olive oil until golden, season, and spoon over individual portions."
+        "instructions": "Drain and pat the white beans dry. Pan-fry in a separate skillet with olive oil until golden, then season and serve on the side."
       }
-    ]
+    ],
+    "timingNote": "Simmer the broth for about 15 minutes while you cook the pasta."
   },
   {
     "id": "pasta-aglio-e-olio",
@@ -6136,8 +6158,8 @@
     "time": 30,
     "servings": 4,
     "leftovers": true,
-    "description": "Pasta shells filled with creamy ricotta and spinach bake in tomato sauce.",
-    "source": "classic Italian-American stuffed shells technique",
+    "description": "Pasta shells cradle lemony spinach and ricotta beneath melted mozzarella. Drying the greens keeps the filling creamy and the marinara concentrated.",
+    "source": "https://www.loveandlemons.com/stuffed-shells-recipe/",
     "ingredients": [
       {
         "id": "i1",
@@ -6155,7 +6177,7 @@
       },
       {
         "id": "i3",
-        "name": "spinach",
+        "name": "baby spinach",
         "amount": 5,
         "unit": "oz",
         "category": "produce"
@@ -6164,12 +6186,12 @@
         "id": "i4",
         "name": "marinara sauce",
         "amount": 3,
-        "unit": "cups",
+        "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i5",
-        "name": "fresh mozzarella",
+        "name": "vegetarian-rennet mozzarella",
         "amount": 6,
         "unit": "oz",
         "category": "dairy"
@@ -6183,34 +6205,64 @@
       },
       {
         "id": "i7",
-        "name": "garlic",
+        "name": "garlic cloves",
         "amount": 2,
-        "unit": "cloves",
+        "unit": "clove",
         "category": "produce"
+      },
+      {
+        "id": "i8",
+        "name": "lemon",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i9",
+        "name": "dried oregano",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "red pepper flakes",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Heat the oven to 400°F and boil shells until just pliable.",
-      "Wilt spinach with garlic, squeeze dry, and combine with ricotta and vegetarian hard cheese.",
-      "Spread sauce in a baking dish, fill shells, top with remaining sauce and mozzarella, and bake until bubbling, about 25 minutes."
+      "Heat the oven to 400°F. Boil the shells until pliable but 2 minutes shy of the package time. Drain and spread them out to cool slightly.",
+      "Wilt the spinach in a covered skillet with a splash of water. Drain and cool, then squeeze it firmly in a clean towel until it stops dripping. Chop it and mix with ricotta, grated hard cheese, minced garlic, lemon zest, oregano, red pepper flakes and ¼ teaspoon salt. Taste and add the remaining salt if needed.",
+      "Spread half the marinara in a baking dish. Spoon filling into each shell and arrange them in one layer. Spoon over the remaining sauce and scatter grated mozzarella on top.",
+      "Cover and bake 15 minutes. Uncover and bake another 8–10 minutes, until the sauce bubbles at the edges and the cheese is melted. Let the shells settle for a few minutes before serving."
     ],
     "proteins": [
       {
         "name": "Seared beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and pepper; sear separately in a hot skillet until cooked to your liking, then serve over individual portions."
+        "instructions": "Season the beef strips with salt and pepper and sear in a separate skillet to 145°F. Rest 3 minutes and serve alongside the shells."
       },
       {
         "name": "Garlic shrimp",
         "amount": "1 lb",
-        "instructions": "Sauté peeled shrimp separately in olive oil with garlic until opaque and 145°F; add to individual portions."
+        "instructions": "Sauté the peeled shrimp separately with minced garlic and olive oil until pearly and opaque. Serve alongside."
       },
       {
         "name": "Crispy white beans",
         "amount": "1 can",
-        "instructions": "Drain and dry white beans; pan-fry separately in olive oil until golden, season, and spoon over individual portions."
+        "instructions": "Drain and pat the white beans dry. Pan-fry in a separate skillet with olive oil until the skins blister. Season and serve on the side."
       }
-    ]
+    ],
+    "timingNote": "Allow about 25 minutes to bake after the shells are filled."
   },
   {
     "id": "mujadara",
@@ -7081,7 +7133,7 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Eggplant, mushrooms, and noodles take on a savory ginger-miso glaze.",
+    "description": "Browned eggplant and mushrooms take up a glossy ginger-miso glaze. Edamame, spinach and scallions round out the soba bowl.",
     "source": "https://www.loveandlemons.com/ginger-miso-noodles-eggplant/",
     "ingredients": [
       {
@@ -7107,69 +7159,113 @@
       },
       {
         "id": "i4",
-        "name": "spinach",
+        "name": "baby spinach",
         "amount": 3,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "miso paste",
-        "amount": 2,
-        "unit": "tbsp",
-        "category": "pantry"
+        "name": "frozen edamame",
+        "amount": 1,
+        "unit": "cup",
+        "category": "produce"
       },
       {
         "id": "i6",
-        "name": "ginger",
-        "amount": 1,
-        "unit": "tbsp",
-        "category": "produce"
-      },
-      {
-        "id": "i7",
-        "name": "soy sauce",
+        "name": "white miso paste",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
+        "id": "i7",
+        "name": "fresh ginger",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "produce"
+      },
+      {
         "id": "i8",
-        "name": "sesame oil",
+        "name": "garlic cloves",
+        "amount": 2,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i9",
+        "name": "low-sodium soy sauce",
+        "amount": 1.5,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "rice vinegar",
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i9",
-        "name": "green onions",
+        "id": "i11",
+        "name": "maple syrup",
+        "amount": 2,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i12",
+        "name": "neutral oil",
+        "amount": 3,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
+        "name": "toasted sesame oil",
+        "amount": 2,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i14",
+        "name": "scallions",
         "amount": 3,
         "unit": null,
         "category": "produce"
+      },
+      {
+        "id": "i15",
+        "name": "sesame seeds",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Cook soba noodles according to the package directions.",
-      "Brown diced eggplant and mushrooms in sesame oil; add spinach and cook until wilted.",
-      "Whisk miso, grated ginger, soy sauce, and a splash of water; toss with vegetables and noodles. Finish with green onions."
+      "Whisk miso, grated ginger, minced garlic, soy sauce, vinegar, maple syrup and ¼ cup water. Cut the eggplant into ¾-inch cubes and thickly slice the mushrooms.",
+      "Heat 2 tablespoons neutral oil in a wide skillet over medium-high. Sear the eggplant in an uncrowded layer, turning occasionally, until well browned and soft inside. Transfer to a plate. Sear the mushrooms in the remaining oil until their moisture cooks off and their edges brown.",
+      "Meanwhile, cook the edamame and soba according to their packages. Drain both well. Rinse and drain the soba if the package calls for it.",
+      "Return the eggplant to the skillet and add the edamame, spinach and glaze. Toss over medium heat until the spinach wilts and the glaze coats the vegetables. Fold in the soba. Off heat, add sesame oil, sliced scallions and sesame seeds."
     ],
     "proteins": [
       {
         "name": "Ginger beef",
         "amount": "12 oz",
-        "instructions": "Sear thin beef strips separately with ginger and soy sauce until cooked to your liking; serve over individual portions."
+        "instructions": "Season the beef with ginger and soy sauce. Sear in a separate skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Soy chicken",
         "amount": "1 lb",
-        "instructions": "Cook chicken strips separately in a hot oiled skillet with soy sauce until the center reaches 165°F; serve over individual portions."
+        "instructions": "Season the chicken strips with soy sauce and pan-sear separately in neutral oil until 165°F in the center. Serve alongside."
       },
       {
         "name": "Crispy tofu",
         "amount": "14 oz",
-        "instructions": "Pat firm tofu dry, cube, and pan-fry separately in oil until golden; season with soy sauce and add to individual portions."
+        "instructions": "Pat tofu dry, cube it and pan-fry separately in oil until golden on several sides. Season with soy sauce and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Cook the noodles and edamame while you brown the vegetables."
   },
   {
     "id": "sesame-soba-peas",

@@ -11,7 +11,7 @@ const groups: string[][] = [
   ['dried rosemary'], ['tahini'], ['kimchi'], ['vegetarian kimchi', 'vegan kimchi'],
   // Keep products with a verified vegetarian label distinct from unrestricted pantry tags.
   ['vegetarian hard italian-style cheese'], ['vegetarian-rennet ricotta salata'],
-  ['vegetarian cheddar'], ['vegetarian-rennet halloumi', 'vegetarian halloumi'],
+  ['vegetarian cheddar', 'sharp vegetarian cheddar'], ['vegetarian-rennet halloumi', 'vegetarian halloumi'],
   ['vegetarian thai red curry paste', 'vegan thai red curry paste'],
   ['vegetarian hoisin sauce', 'vegan hoisin sauce'], ['kombu dashi', 'kelp dashi'],
   ['cumin seeds'], ['ground cardamom'], ['cayenne pepper'], ['ghee'], ['unsalted cashews'],
@@ -26,6 +26,8 @@ const groups: string[][] = [
   ['vegetarian sriracha', 'vegan sriracha'], ['vegetarian dry white wine', 'vegan dry white wine'],
   ['thai cooking tamarind purée', 'thai cooking tamarind puree', 'thai tamarind paste'],
   ['garlic powder'], ['apple cider vinegar'], ['bean sprouts'], ['fettuccine'], ['fresh thyme'],
+  ['rigatoni'], ['vodka'], ['evaporated milk'], ['vegetarian basil pesto', 'vegan basil pesto'],
+  ['vegetarian-rennet mozzarella', 'vegetarian mozzarella'],
   // Ingredients introduced by the expanded dinner, breakfast, and lunch catalog.
   ['apple', 'apples'], ['banana', 'bananas'], ['berries', 'mixed berries'],
   ['butter lettuce'], ['green cabbage'], ['kale'], ['frozen corn', 'corn kernels', 'frozen corn kernels'],
