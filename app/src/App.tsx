@@ -212,10 +212,25 @@ export default function App(props: PlannerProps) {
   const exportList = () => { const text = [`WMP — Week of ${dateLabel}`, '', ...selected.map(({ meal, recipe }) => `${recipe.name} · ${meal.servings} servings`), '', 'GROCERIES', ...groceries.map(i => `${i.status === 'covered' ? '[covered]' : '[ ]'} ${i.name}: ${amount(i.shortage)} ${i.unit} ${i.status === 'review' ? '(review needed)' : ''}`)].join('\n'); const url = URL.createObjectURL(new Blob([text], { type: 'text/plain' })); const a = document.createElement('a'); a.href = url; a.download = `wmp-${state.weekOf}.txt`; a.click(); URL.revokeObjectURL(url); };
   const shoppingItems = useMemo(() => buildShoppingList(groceries), [groceries]);
   const shoppingJson = useMemo(() => formatShoppingList(shoppingItems), [shoppingItems]);
-  const alexaParts = useMemo(() => buildAlexaParts(shoppingItems, { preferStoreBrand: storeBrand }), [shoppingItems, storeBrand]);
-  const [copiedPart, setCopiedPart] = useState<number | null>(null);
+  const alexaParts = useMemo(() => {
+    const toBuy = groceries.filter(item => item.status === 'needed' && !bought.includes(item.id));
+    return buildAlexaParts(buildShoppingList(toBuy), { preferStoreBrand: storeBrand });
+  }, [groceries, bought, storeBrand]);
+  const [alexaCopyStatus, setAlexaCopyStatus] = useState('');
+  const alexaFields = useRef<Record<number, HTMLTextAreaElement | null>>({});
   const canShare = typeof navigator !== 'undefined' && typeof navigator.share === 'function';
-  const copyPart = async (index: number) => { try { await navigator.clipboard.writeText(alexaParts[index]); setCopiedPart(index); setTimeout(() => setCopiedPart(null), 2000); } catch { /* Select the text to copy it by hand. */ } };
+  const copyPart = async (index: number) => {
+    const label = alexaParts.length > 1 ? `Part ${index + 1}` : 'Grocery list';
+    setAlexaCopyStatus('');
+    try {
+      await navigator.clipboard.writeText(alexaParts[index]);
+      setAlexaCopyStatus(`${label} copied. Paste it into Alexa for Shopping.`);
+    } catch {
+      alexaFields.current[index]?.focus();
+      alexaFields.current[index]?.select();
+      setAlexaCopyStatus('Text selected. Press Command+C or Ctrl+C to copy.');
+    }
+  };
   const sharePart = async (index: number) => { try { await navigator.share({ text: alexaParts[index] }); } catch { /* Sharing was cancelled or is unavailable. */ } };
   const dislikeRecipe = (entry: LibraryEntry) => { const already = disliked.includes(entry.id); setDisliked(entry.id, !already); if (!already) { setDetail(null); setUndo({ message: `Won’t suggest ${entry.name} again.`, restore: () => setDisliked(entry.id, false) }); } };
   const copyJson = async () => { try { await navigator.clipboard.writeText(shoppingJson); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { jsonRef.current?.select(); } };
@@ -328,7 +343,36 @@ export default function App(props: PlannerProps) {
             <div className="shopping-actions"><label><input type="checkbox" aria-label={`Already have enough ${item.name} ${item.unit} for this plan`} checked={item.status === 'covered'} onChange={e => setHave(item, e.target.checked)} /> Already have</label><label><input type="checkbox" aria-label={`Bought ${item.name} ${item.unit}`} checked={bought.includes(item.id)} onChange={e => markBought(item.id, e.target.checked)} /> Bought</label></div>
           </article>)}</div>)}</div></section>)}
           {bought.length > 0 && <details className="completed-shopping"><summary>{groceries.filter(item => bought.includes(item.id)).length} items bought</summary><p>Shopping progress only. Inventory stays unchanged.</p>{groceries.filter(item => bought.includes(item.id)).map(item => <p key={item.id}>{item.name} · {item.unit}<button className="text-button" onClick={() => markBought(item.id, false)}>Undo bought {item.name}</button></p>)}</details>}
-          {needed.length + review.length > 0 && <details className="grocery-group shopping-json no-print"><summary>Export shopping list</summary><label className="json-option"><input type="checkbox" checked={storeBrand} onChange={e => setStoreBrand(e.target.checked)} /> Prefer store brand</label><p className="section-note">{alexaParts.length > 1 ? `Alexa takes about 500 characters at a time, so your list is split into ${alexaParts.length} parts. Paste them one after another.` : 'Copy this into Alexa.'}</p>{alexaParts.map((part, index) => <div className="alexa-part" key={index}><div className="alexa-part-bar"><strong>{alexaParts.length > 1 ? `Part ${index + 1} of ${alexaParts.length}` : 'Shopping list'}</strong><small>{part.length} characters</small></div><textarea readOnly aria-label={alexaParts.length > 1 ? `Alexa list part ${index + 1} of ${alexaParts.length}` : 'Alexa shopping list'} value={part} rows={Math.min(12, part.split('\n').length + 1)} onFocus={e => e.currentTarget.select()} /><div className="json-actions"><button className="button secondary compact" onClick={() => void copyPart(index)}>{copiedPart === index ? 'Copied ✓' : 'Copy'}</button>{canShare && <button className="button secondary compact" onClick={() => void sharePart(index)}>Share</button>}</div></div>)}<button className="button secondary compact" onClick={exportList}>Download readable list</button><details><summary>Advanced: Shopping list JSON</summary><div className="json-actions"><button className="button secondary compact" onClick={copyJson}>{copied ? 'Copied' : 'Copy JSON'}</button><button className="button secondary compact" onClick={downloadJson}>Download JSON</button></div><textarea ref={jsonRef} readOnly aria-label="Shopping list JSON" value={shoppingJson} rows={12} onFocus={e => e.currentTarget.select()} /></details></details>}
+          {needed.length + review.length > 0 && <details className="grocery-group shopping-json no-print" onToggle={() => setAlexaCopyStatus('')}>
+            <summary>Export shopping list</summary>
+            <label className="json-option"><input type="checkbox" checked={storeBrand} onChange={e => { setStoreBrand(e.target.checked); setAlexaCopyStatus(''); }} /> Prefer store brand</label>
+            {alexaParts.length > 1 && <p className="section-note">Paste each part into Alexa for Shopping separately, in order.</p>}
+            {alexaParts.length === 0 && <p className="section-note">No items ready to copy for Alexa.</p>}
+            {alexaParts.map((part, index) => {
+              const multipleParts = alexaParts.length > 1;
+              return <div className="alexa-part" key={index}>
+                <div className="alexa-part-bar">
+                  <strong>{multipleParts ? `Part ${index + 1} of ${alexaParts.length}` : 'Shopping list'}</strong>
+                  <small>{part.length} characters</small>
+                </div>
+                <textarea ref={field => { alexaFields.current[index] = field; }} readOnly aria-label={multipleParts ? `Alexa list part ${index + 1}` : 'Alexa shopping list'} value={part} rows={Math.min(12, part.split('\n').length + 1)} onFocus={e => e.currentTarget.select()} />
+                <div className="json-actions">
+                  <button className="button secondary compact" onClick={() => void copyPart(index)}>{multipleParts ? `Copy part ${index + 1} for Alexa` : 'Copy grocery list for Alexa'}</button>
+                  {canShare && <button className="button secondary compact" onClick={() => void sharePart(index)}>Share</button>}
+                </div>
+              </div>;
+            })}
+            <div role="status" className={alexaCopyStatus ? 'section-note' : undefined}>{alexaCopyStatus}</div>
+            <button className="button secondary compact" onClick={exportList}>Download readable list</button>
+            <details>
+              <summary>Advanced: Shopping list JSON</summary>
+              <div className="json-actions">
+                <button className="button secondary compact" onClick={copyJson}>{copied ? 'Copied' : 'Copy JSON'}</button>
+                <button className="button secondary compact" onClick={downloadJson}>Download JSON</button>
+              </div>
+              <textarea ref={jsonRef} readOnly aria-label="Shopping list JSON" value={shoppingJson} rows={12} onFocus={e => e.currentTarget.select()} />
+            </details>
+          </details>}
         </section>}
         </fieldset>
       </main>
