@@ -1,5 +1,3 @@
-import type { Recipe } from './types.ts';
-
 export interface RecipePreferences { favorites: string[]; disliked: string[] }
 
 // Reads a saved list of recipe IDs, ignoring anything that is not a string.
@@ -7,8 +5,15 @@ export function readIdList(value: unknown): string[] {
   return Array.isArray(value) ? [...new Set(value.filter((id): id is string => typeof id === 'string'))] : [];
 }
 
+export function readRecipePreferences(metadata: Record<string, unknown> | undefined): RecipePreferences {
+  return {
+    favorites: readIdList(metadata?.favorite_recipes),
+    disliked: readIdList(metadata?.disliked_recipes),
+  };
+}
+
 // Recipes that should still be suggested, randomized and planned from.
-export function withoutDisliked(recipes: Recipe[], disliked: string[]): Recipe[] {
+export function withoutDisliked<T extends { id: string }>(recipes: T[], disliked: string[]): T[] {
   if (!disliked.length) return recipes;
   const hidden = new Set(disliked);
   return recipes.filter(recipe => !hidden.has(recipe.id));

@@ -121,7 +121,8 @@ main { max-width: 1512px; margin: 0 auto; padding: 34px 56px 64px; }
 .library-body small { font-size: 12px; color: var(--muted); }
 .library-body .recipe-title { font-size: 18px; }
 .library-body p { font-size: 13px; color: var(--muted); line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-.library-actions { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: auto; padding-top: 10px; }
+.library-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: auto; padding-top: 10px; }
+.library-actions .dislike-button { margin-left: auto; }
 .favorite-button { display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border: 1px solid var(--border-strong); border-radius: 50%; background: transparent; color: var(--muted); }
 .favorite-button:hover { background: #edf0e5; }
 .favorite-button[aria-pressed=true] { color: #b8452f; border-color: #e3b9ae; background: #fbeee9; }

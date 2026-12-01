@@ -5,7 +5,7 @@ import AuthPanel from './AuthPanel';
 import { supabase } from './supabase';
 import { loadCloudPlanner, saveCloudPlanner, normalizeWeek, CloudValidationError, type CloudSnapshot } from './cloud';
 import type { PlannerState } from './types';
-import { applyDislike, readIdList } from './preferences';
+import { applyDislike, readRecipePreferences, type RecipePreferences } from './preferences';
 
 export default function ConnectedApp() {
   const [session, setSession] = useState<Session | null>(null);
@@ -63,24 +63,51 @@ function CloudPlanner({ client, session }: { client: SupabaseClient; session: Se
     const { error } = await client.auth.signOut({ scope: 'local' });
     if (error) { setMessage(`Sign-out failed: ${error.message}`); setFailed(true); }
   }
-  const [favorites, setFavorites] = useState<string[]>(() => { const saved: unknown = session.user.user_metadata?.favorite_recipes; return Array.isArray(saved) ? saved.filter((id): id is string => typeof id === 'string') : []; });
-  async function toggleFavorite(id: string) {
-    const previous = favorites;
-    const next = previous.includes(id) ? previous.filter(x => x !== id) : [...previous, id];
-    setFavorites(next);
-    const { error } = await client.auth.updateUser({ data: { favorite_recipes: next } });
-    if (error) { setFavorites(previous); setMessage(`Favorite not saved: ${error.message}`); }
+  const [preferences, setPreferences] = useState(() => readRecipePreferences(session.user.user_metadata));
+  const [preferencesSaving, setPreferencesSaving] = useState(false);
+  const [preferenceError, setPreferenceError] = useState('');
+  const preferenceLock = useRef(false);
+  const savedPreferences = useRef(preferences);
+  useEffect(() => {
+    if (preferenceLock.current) return;
+    const updated = readRecipePreferences(session.user.user_metadata);
+    savedPreferences.current = updated;
+    setPreferences(updated);
+  }, [session.user.user_metadata]);
+  async function saveRecipePreferences(next: RecipePreferences): Promise<boolean> {
+    if (preferenceLock.current) return false;
+    const current = savedPreferences.current;
+    const data = {
+      ...(JSON.stringify(next.favorites) !== JSON.stringify(current.favorites) ? { favorite_recipes: next.favorites } : {}),
+      ...(JSON.stringify(next.disliked) !== JSON.stringify(current.disliked) ? { disliked_recipes: next.disliked } : {}),
+    };
+    if (!Object.keys(data).length) return true;
+    preferenceLock.current = true;
+    setPreferencesSaving(true);
+    setPreferenceError('');
+    // Hiding a favorite updates both lists together under the same account.
+    try {
+      const { data: { user }, error } = await client.auth.updateUser({ data });
+      if (error) throw error;
+      const saved = user ? readRecipePreferences(user.user_metadata) : next;
+      savedPreferences.current = saved;
+      setPreferences(saved);
+      return true;
+    } catch (error) {
+      setPreferenceError(`Recipe preference could not be saved. ${error instanceof Error ? error.message : 'Try again.'}`);
+      return false;
+    } finally {
+      preferenceLock.current = false;
+      setPreferencesSaving(false);
+    }
   }
-  const [disliked, setDislikedIds] = useState<string[]>(() => readIdList(session.user.user_metadata?.disliked_recipes));
-  const preferences = useRef({ favorites, disliked });
-  preferences.current = { favorites, disliked };
-  // Saved in the account like favorites. Setting, not toggling, keeps a late Undo correct.
-  async function setDisliked(id: string, value: boolean) {
-    const previous = preferences.current;
-    const next = applyDislike(previous, id, value);
-    preferences.current = next; setDislikedIds(next.disliked); setFavorites(next.favorites);
-    const { error } = await client.auth.updateUser({ data: { disliked_recipes: next.disliked, favorite_recipes: next.favorites } });
-    if (error) { preferences.current = previous; setDislikedIds(previous.disliked); setFavorites(previous.favorites); setMessage(`Preference not saved: ${error.message}`); }
+  function toggleFavorite(id: string) {
+    const current = savedPreferences.current;
+    if (current.disliked.includes(id)) return;
+    const favorites = current.favorites.includes(id)
+      ? current.favorites.filter(favorite => favorite !== id)
+      : [...current.favorites, id];
+    void saveRecipePreferences({ ...current, favorites });
   }
   async function saveStoreBrand(value: boolean) {
     setStoreBrand(value);
@@ -111,6 +138,7 @@ function CloudPlanner({ client, session }: { client: SupabaseClient; session: Se
     cloudMessage={message} cloudError={failed} onReload={() => setReload(n => n + 1)}
     onWeekChange={date => setWeek(normalizeWeek(date))}
     preferStoreBrand={storeBrand} onPreferStoreBrand={value => void saveStoreBrand(value)}
-    favorites={favorites} onToggleFavorite={id => void toggleFavorite(id)}
-    dislikedRecipes={disliked} onSetDisliked={(id, value) => void setDisliked(id, value)} />;
+    preferencesSaving={preferencesSaving} preferenceError={preferenceError}
+    favorites={preferences.favorites} onToggleFavorite={toggleFavorite}
+    dislikedRecipes={preferences.disliked} onSetDisliked={(id, value) => saveRecipePreferences(applyDislike(savedPreferences.current, id, value))} />;
 }

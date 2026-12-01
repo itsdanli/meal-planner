@@ -46,8 +46,10 @@ interface PlannerProps {
   onPreferStoreBrand?: (value: boolean) => void;
   favorites?: string[];
   dislikedRecipes?: string[];
-  onSetDisliked?: (id: string, disliked: boolean) => void;
+  onSetDisliked?: (id: string, disliked: boolean) => Promise<boolean>;
   onToggleFavorite?: (id: string) => void;
+  preferencesSaving?: boolean;
+  preferenceError?: string;
 }
 export default function App(props: PlannerProps) {
   const [state, setPlannerState] = useState<PlannerState>(() => props.initialState ?? loadPlanner());
@@ -56,7 +58,15 @@ export default function App(props: PlannerProps) {
   const recipes = libraryRecipes;
   const [localDisliked, setLocalDisliked] = useState<string[]>(() => { try { return readIdList(JSON.parse(localStorage.getItem(DISLIKED_KEY) || '[]')); } catch { return []; } });
   const disliked = props.dislikedRecipes ?? localDisliked;
-  const setDisliked = (id: string, value: boolean) => { if (props.onSetDisliked) return props.onSetDisliked(id, value); setLocalDisliked(previous => { const next = applyDislike({ favorites: [], disliked: previous }, id, value).disliked; try { localStorage.setItem(DISLIKED_KEY, JSON.stringify(next)); } catch { /* The choice still applies for this visit. */ } return next; }); };
+  const setDisliked = async (id: string, value: boolean) => {
+    if (props.onSetDisliked) return props.onSetDisliked(id, value);
+    setLocalDisliked(previous => {
+      const next = applyDislike({ favorites: [], disliked: previous }, id, value).disliked;
+      try { localStorage.setItem(DISLIKED_KEY, JSON.stringify(next)); } catch { /* The choice still applies for this visit. */ }
+      return next;
+    });
+    return true;
+  };
   // Recipes the user did not like stay available for meals already planned, but are not suggested again.
   const activeRecipes = useMemo(() => withoutDisliked(planningRecipes, disliked), [disliked]);
   const leaveEdits = () => !dirty || window.confirm('You have unsaved changes. Discard them?');
@@ -74,7 +84,7 @@ export default function App(props: PlannerProps) {
     return state.meals[0]?.servings ?? 4;
   });
   const setTonightServings = (value: number) => { setTonightServingsValue(value); try { localStorage.setItem(householdKey, String(value)); } catch { /* Applies for this visit. */ } };
-  const [undo, setUndo] = useState<{ message: string; restore: () => void } | null>(null);
+  const [undo, setUndo] = useState<{ message: string; restore: () => void; recipePreference?: string } | null>(null);
   const setState = (change: PlannerState | ((previous: PlannerState) => PlannerState)) => { setUndo(null); setPlannerState(change); };
   const changeWithUndo = (message: string, change: (previous: PlannerState) => PlannerState) => {
     const previous = structuredClone(state);
@@ -232,7 +242,18 @@ export default function App(props: PlannerProps) {
     }
   };
   const sharePart = async (index: number) => { try { await navigator.share({ text: alexaParts[index] }); } catch { /* Sharing was cancelled or is unavailable. */ } };
-  const dislikeRecipe = (entry: LibraryEntry) => { const already = disliked.includes(entry.id); setDisliked(entry.id, !already); if (!already) { setDetail(null); setUndo({ message: `Won’t suggest ${entry.name} again.`, restore: () => setDisliked(entry.id, false) }); } };
+  const restoreRecipe = async (id: string) => {
+    if (await setDisliked(id, false)) setUndo(current => current?.recipePreference === id ? null : current);
+  };
+  const dislikeRecipe = async (entry: LibraryEntry) => {
+    if (!await setDisliked(entry.id, true)) return;
+    setDetail(current => current?.id === entry.id ? null : current);
+    setUndo({
+      message: `${entry.name} is now hidden.`,
+      recipePreference: entry.id,
+      restore: () => { void restoreRecipe(entry.id); },
+    });
+  };
   const copyJson = async () => { try { await navigator.clipboard.writeText(shoppingJson); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { jsonRef.current?.select(); } };
   const downloadJson = () => { const url = URL.createObjectURL(new Blob([shoppingJson], { type: 'application/json' })); const a = document.createElement('a'); a.href = url; a.download = 'shopping-list.json'; a.click(); URL.revokeObjectURL(url); };
   const pickerServings = replacing ? state.meals.find(meal => meal.id === replacing)?.servings ?? tonightServings : tonightServings;
@@ -284,6 +305,7 @@ export default function App(props: PlannerProps) {
       </section>
       <main id="main-content">
         {cloud && props.cloudMessage && props.cloudError && <div className="cloud-notice" role="alert">{props.cloudMessage}<button className="button secondary compact" onClick={() => { if (leaveEdits()) props.onReload?.(); }}>Reload saved data</button></div>}
+        {props.preferenceError && !detail && <p className="cloud-notice" role="alert">{props.preferenceError}</p>}
         {!cloud && saveError && <div className="cloud-notice" role="alert">Changes could not be saved in this browser. Keep this tab open and export your list.</div>}
         <fieldset key={view} className="planner-editing" disabled={props.saving}>
         {view === 'week' && <>
@@ -312,7 +334,7 @@ export default function App(props: PlannerProps) {
           <div className="suggestions"><CookTonight recipes={dinnerRecipes} pantry={state.pantry} servings={tonightServings} onServings={setTonightServings} onAdd={addRecipe} onPantry={() => setView('pantry')} compact onSeeAll={() => setView('tonight')} /></div>
         </>}
         {view === 'tonight' && <CookTonight recipes={dinnerRecipes} pantry={state.pantry} servings={tonightServings} onServings={setTonightServings} onAdd={addRecipe} onPantry={() => setView('pantry')} />}
-        {view === 'recipes' && <RecipeBrowser recipes={planningRecipes} disliked={disliked} onSetDisliked={setDisliked} plannedIds={state.meals.map(m => m.recipeId)} favorites={props.favorites} onToggleFavorite={props.onToggleFavorite} onOpen={openDetail} onAdd={addRecipe} onPlanFavorites={planFromFavorites} />}
+        {view === 'recipes' && <RecipeBrowser recipes={planningRecipes} disliked={disliked} preferencesSaving={props.preferencesSaving} onSetDisliked={(entry, value) => value ? dislikeRecipe(entry) : restoreRecipe(entry.id)} plannedIds={state.meals.map(m => m.recipeId)} favorites={props.favorites} onToggleFavorite={props.onToggleFavorite} onOpen={openDetail} onAdd={addRecipe} onPlanFavorites={planFromFavorites} />}
         {view === 'pantry' && <section>
           <div className="section-heading"><h2>What’s in your kitchen?</h2><button className="button secondary compact" onClick={() => setView('tonight')}>Cook tonight</button></div>
           <p className="section-note">Optional: tag the ingredients you have. Amounts can wait until you plan your meals.</p>
@@ -377,7 +399,7 @@ export default function App(props: PlannerProps) {
         </fieldset>
       </main>
     </div>
-    {undo && !modalOpen && <div className="undo-toast" role="status"><span>{undo.message}</span><button disabled={props.saving} onClick={() => { undo.restore(); setUndo(null); }}>Undo</button><button aria-label="Dismiss notification" onClick={() => setUndo(null)}>×</button></div>}
+    {undo && !modalOpen && <div className="undo-toast" role="status"><span>{undo.message}</span><button disabled={props.saving || (!!undo.recipePreference && props.preferencesSaving)} onClick={() => { undo.restore(); if (!undo.recipePreference) setUndo(null); }}>Undo</button><button aria-label="Dismiss notification" onClick={() => setUndo(null)}>×</button></div>}
     {picker && <div className="modal-backdrop no-print" onMouseDown={e => { if (e.target === e.currentTarget) setPicker(false); }}><section className="modal" role="dialog" aria-modal="true" aria-labelledby="picker-title" onClick={e => e.stopPropagation()} onKeyDown={e => { if (e.key === 'Escape') setPicker(false); }}><div className="section-heading"><h2 id="picker-title">{replacing ? `Replace ${selected.find(item => item.meal.id === replacing)?.recipe.name ?? 'meal'}` : `Add ${mealType}`}</h2><button className="close-button" aria-label="Close recipe picker" onClick={() => setPicker(false)}>×</button></div><input className="search-input" autoFocus placeholder="Search recipes or ingredients" aria-label="Search recipes" value={search} onChange={e => setSearch(e.target.value)} /><label className="picker-sort">Sort recipes <select aria-label="Sort recipes" value={pickerMode} onChange={e => setPickerMode(e.target.value as 'pantry' | 'all')}><option value="all">Library order</option><option value="pantry" disabled={!suggestions.length}>Fewest missing ingredients</option></select></label>{pickerMode === 'pantry' && <><p className="picker-hint">Based on your tags. Check quantities and any protein add-ons before cooking; the grocery list checks the whole week.</p><label className="suggestion-filter">Show <select value={suggestionFilter} onChange={e => setSuggestionFilter(e.target.value as SuggestionGroup | 'all')}><option value="all">All matches</option>{(Object.entries(suggestionGroupLabel) as [SuggestionGroup, string][]).map(([key, label]) => <option value={key} key={key}>{label} ({suggestions.filter(s => s.group === key).length})</option>)}</select></label></>}<label><input type="checkbox" checked={readyOnly} onChange={e => setReadyOnly(e.target.checked)} /> Show meals ready to cook · quantities verified for {pickerServings} servings</label><p role="status">{pickerResults.length} search results</p>{!pickerResults.length && <div className="empty-state"><p>{search.trim() ? `No recipes match “${search}”.` : 'No recipes match these filters.'}</p><button className="button secondary compact" onClick={() => { setSearch(''); setReadyOnly(false); setSuggestionFilter('all'); setPickerMode('all'); }}>Clear search and filters</button></div>}<div className="recipe-results">{pickerMode === 'pantry' && suggestionFilter !== 'all' && !suggestions.some(s => s.group === suggestionFilter) && <p className="empty-state">No recipes in this group yet. Try all matches or add more kitchen items.</p>}{pickerResults.map(item => { const r = item.recipe; const sg = 'coverage' in item ? item : undefined; return <article key={r.id}><div><small>{r.bucketLabel} · {r.time} min{sg && <> · <span className="match-have">{suggestionGroupLabel[sg.group]} · {matchLabel(sg)}</span></>}</small><h3>{r.name}</h3><p>{sg ? missingLabel(sg) : r.description}</p></div><button className="button secondary compact" onClick={() => addRecipe(r)}>{replacing ? 'Replace meal' : '+ Add'}</button></article>; })}</div></section></div>}
     {detail && (() => { const planned = selected.find(item => item.meal.id === detailMealId);
       const servings = planned?.meal.servings ?? detailServings;
@@ -385,7 +407,12 @@ export default function App(props: PlannerProps) {
       const scale = detail.recipe ? servings / detail.recipe.servings : 1;
       const protein = proteinIndex === undefined ? undefined : detail.recipe?.proteins?.[proteinIndex];
       const image = recipeImage(detail.id); const favorite = !!props.favorites?.includes(detail.id); return <div className="modal-backdrop no-print" onMouseDown={e => { if (e.target === e.currentTarget) setDetail(null); }}><section className="modal recipe-detail" role="dialog" aria-modal="true" aria-labelledby="detail-title" onClick={e => e.stopPropagation()} onKeyDown={e => { if (e.key === 'Escape') setDetail(null); }}>
-      <div className="section-heading"><h2 id="detail-title">{detail.name}</h2><div className="detail-actions">{detail.recipe && props.onToggleFavorite && <button className="favorite-button" aria-pressed={favorite} aria-label={favorite ? 'Remove from favorites' : 'Add to favorites'} onClick={() => props.onToggleFavorite?.(detail.id)}><Heart filled={favorite} /></button>}{detail.recipe && <button className="text-button muted dislike-button" aria-pressed={disliked.includes(detail.id)} onClick={() => disliked.includes(detail.id) ? setDisliked(detail.id, false) : dislikeRecipe(detail)}>{disliked.includes(detail.id) ? 'Show again' : 'Didn’t like it'}</button>}<button autoFocus className="close-button" aria-label="Close recipe" onClick={() => setDetail(null)}>×</button></div></div>
+      <div className="section-heading"><h2 id="detail-title">{detail.name}</h2><div className="detail-actions">
+        {detail.recipe && props.onToggleFavorite && !disliked.includes(detail.id) && <button className="favorite-button" disabled={props.preferencesSaving} aria-pressed={favorite} aria-label={favorite ? 'Remove from favorites' : 'Add to favorites'} onClick={() => props.onToggleFavorite?.(detail.id)}><Heart filled={favorite} /></button>}
+        <button className="text-button muted dislike-button" disabled={props.preferencesSaving} onClick={() => disliked.includes(detail.id) ? void restoreRecipe(detail.id) : void dislikeRecipe(detail)}>{disliked.includes(detail.id) ? 'Show again' : 'Didn’t like it'}</button>
+        <button autoFocus className="close-button" aria-label="Close recipe" onClick={() => setDetail(null)}>×</button>
+      </div></div>
+      {props.preferenceError && <p className="cloud-notice" role="alert">{props.preferenceError}</p>}
       {image && <figure className="detail-photo"><img src={image.url} alt="" /><figcaption>Photo of a similar dish: <a href={image.sourceUrl} target="_blank" rel="noreferrer">{image.author}, {image.license}, Wikimedia Commons</a></figcaption></figure>}
       <p>{detail.recipe ? `${detail.recipe.time} min${detail.recipe.timingNote ? ' active' : ''} · Serves ${servings}` : detail.facts.join(' · ')}</p>
       {typeof detail.recipe?.timingNote === 'string' && <p>{detail.recipe.timingNote}</p>}
