@@ -135,182 +135,62 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Fajita-spiced peppers and onions over rice with pinto beans and all your favorite toppings. A complete weeknight bowl.",
-    "source": "original based on classic technique",
+    "description": "Cumin-scented pinto beans, charred peppers and cilantro-lime rice bring flavor to every layer, with avocado and pico on top.",
+    "source": "https://cookieandkate.com/black-bean-burrito-bowl-recipe/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "long-grain white rice (microwave packet, 8.8oz)",
+        "name": "microwave long-grain white rice",
         "amount": 2,
-        "unit": "packets",
+        "unit": "packet",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "pinto beans (15oz can), drained and rinsed",
-        "amount": 1,
+        "name": "canned pinto beans",
+        "amount": 2,
         "unit": "can",
         "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "bell peppers (red, yellow, or orange), sliced",
-        "amount": 3,
+        "name": "red bell pepper",
+        "amount": 2,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "large yellow onion, sliced",
+        "name": "green bell pepper",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "fajita or taco seasoning",
-        "amount": 2,
-        "unit": "tbsp",
-        "category": "pantry"
+        "name": "yellow onion",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
       },
       {
         "id": "i6",
+        "name": "garlic cloves",
+        "amount": 2,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i7",
         "name": "olive oil",
-        "amount": 2,
+        "amount": 3,
         "unit": "tbsp",
-        "category": "pantry"
-      },
-      {
-        "id": "i7",
-        "name": "shredded Mexican cheese blend",
-        "amount": 1,
-        "unit": "cup",
-        "category": "dairy"
-      },
-      {
-        "id": "i8",
-        "name": "sour cream or Greek yogurt",
-        "amount": 0.5,
-        "unit": "cup",
-        "category": "dairy"
-      },
-      {
-        "id": "i9",
-        "name": "fresh salsa or pico de gallo",
-        "amount": 1,
-        "unit": "cup",
-        "category": "produce"
-      },
-      {
-        "id": "i10",
-        "name": "avocado, sliced",
-        "amount": 2,
-        "unit": null,
-        "category": "produce"
-      },
-      {
-        "id": "i11",
-        "name": "fresh lime juice",
-        "amount": 1,
-        "unit": "tbsp",
-        "category": "produce"
-      },
-      {
-        "id": "i12",
-        "name": "fresh cilantro (optional)",
-        "amount": 0.25,
-        "unit": "cup",
-        "category": "produce"
-      }
-    ],
-    "steps": [
-      "Heat olive oil in a large skillet over medium-high. Add peppers and onion with fajita seasoning. Cook 7–8 minutes tossing occasionally until softened and lightly charred.",
-      "Warm beans in a small saucepan over medium heat with a splash of water and a pinch of salt, 4–5 minutes.",
-      "Cook rice packets in microwave per package directions (usually 90 seconds).",
-      "Build bowls: rice base, then peppers and onions, beans, cheese, salsa, avocado, and sour cream. Finish with lime juice."
-    ],
-    "proteins": [
-      {
-        "name": "Chicken breast (sliced)",
-        "amount": "1 lb",
-        "instructions": "Slice thin. Toss with fajita seasoning. Cook in same skillet as peppers 6–7 min. Remove before cooking veg, or cook alongside."
-      },
-      {
-        "name": "Ground beef 80/20",
-        "amount": "1 lb",
-        "instructions": "Brown in a separate skillet over medium-high, breaking up, 8–10 min. Drain fat. Season with 1 tsp cumin, 1 tsp chili powder."
-      },
-      {
-        "name": "Chorizo (Mexican-style)",
-        "amount": "8 oz",
-        "instructions": "Remove casing. Brown in skillet over medium 7–8 min, breaking up. Drain excess fat."
-      }
-    ]
-  },
-  {
-    "id": "shakshuka",
-    "name": "Shakshuka",
-    "bucket": "med",
-    "bucketLabel": "Mediterranean",
-    "time": 25,
-    "servings": 4,
-    "leftovers": false,
-    "description": "Eggs poached in a rich, spiced tomato and bell pepper sauce. Based on the widely praised Kitchn recipe with 14oz crushed tomatoes and harissa.",
-    "source": "thekitchn.com",
-    "ingredients": [
-      {
-        "id": "i1",
-        "name": "crushed tomatoes (14oz can)",
-        "amount": 1,
-        "unit": "can",
-        "category": "pantry"
-      },
-      {
-        "id": "i2",
-        "name": "large eggs",
-        "amount": 6,
-        "unit": null,
-        "category": "dairy"
-      },
-      {
-        "id": "i3",
-        "name": "large yellow onion, diced (about 1½ cups)",
-        "amount": 1,
-        "unit": null,
-        "category": "produce"
-      },
-      {
-        "id": "i4",
-        "name": "medium red bell pepper, diced (about 1 cup)",
-        "amount": 1,
-        "unit": null,
-        "category": "produce"
-      },
-      {
-        "id": "i5",
-        "name": "garlic cloves, coarsely chopped",
-        "amount": 2,
-        "unit": null,
-        "category": "produce"
-      },
-      {
-        "id": "i6",
-        "name": "tomato paste",
-        "amount": 2,
-        "unit": "tbsp",
-        "category": "pantry"
-      },
-      {
-        "id": "i7",
-        "name": "harissa paste (optional but recommended)",
-        "amount": 1,
-        "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i8",
         "name": "ground cumin",
-        "amount": 1,
+        "amount": 2,
         "unit": "tsp",
         "category": "pantry"
       },
@@ -324,14 +204,154 @@
       {
         "id": "i10",
         "name": "kosher salt",
+        "amount": 0.75,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "lime",
+        "amount": 2,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i12",
+        "name": "cilantro",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i13",
+        "name": "pico de gallo",
         "amount": 1,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i14",
+        "name": "avocado",
+        "amount": 2,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i15",
+        "name": "plain Greek yogurt",
+        "amount": 0.5,
+        "unit": "cup",
+        "category": "dairy"
+      }
+    ],
+    "steps": [
+      "Slice the peppers and onion. Heat 2 tablespoons of oil in a wide skillet over medium-high. Cook the peppers and half the onion, letting them sit undisturbed briefly between turns so the edges char. Work in two batches if crowded. Season with paprika, 1 teaspoon cumin and half the salt.",
+      "Dice the rest of the onion and cook it in the remaining oil in a small saucepan until softened. Add minced garlic, the rest of the cumin and the remaining salt. Stir for 30 seconds, then add the drained beans and ⅓ cup water. Simmer for 5 minutes, mashing a few beans to thicken the liquid. Squeeze in half a lime.",
+      "Warm the rice packets according to their directions. Fluff with chopped cilantro and the juice of one lime. Divide among bowls and add beans, charred vegetables, avocado, pico and yogurt. Serve with the remaining lime cut into wedges."
+    ],
+    "proteins": [
+      {
+        "name": "Chicken breast (sliced)",
+        "amount": "1 lb",
+        "instructions": "Season the sliced chicken with cumin, paprika and salt. Sear in a separately oiled skillet until browned and 165°F in the center. Serve alongside."
+      },
+      {
+        "name": "Ground beef 80/20",
+        "amount": "1 lb",
+        "instructions": "Brown the beef in a separate skillet, breaking it up, until it reaches 160°F. Drain, season with cumin, chili powder and salt, and serve alongside."
+      },
+      {
+        "name": "Chorizo (Mexican-style)",
+        "amount": "8 oz",
+        "instructions": "Remove the casing and crumble the chorizo into a separate skillet. Cook until browned and 160°F, drain excess fat, and serve alongside."
+      }
+    ]
+  },
+  {
+    "id": "shakshuka",
+    "name": "Shakshuka",
+    "bucket": "med",
+    "bucketLabel": "Mediterranean",
+    "time": 25,
+    "servings": 4,
+    "leftovers": false,
+    "description": "Eggs gently set in a thick tomato and pepper sauce seasoned with harissa, toasted cumin and smoked paprika. Feta and herbs finish the skillet.",
+    "source": "https://www.thekitchn.com/shakshuka-recipe-23678408",
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "crushed tomatoes",
+        "amount": 28,
+        "unit": "oz",
+        "category": "pantry"
+      },
+      {
+        "id": "i2",
+        "name": "large eggs",
+        "amount": 6,
+        "unit": null,
+        "category": "dairy"
+      },
+      {
+        "id": "i3",
+        "name": "yellow onion",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i4",
+        "name": "red bell pepper",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i5",
+        "name": "garlic cloves",
+        "amount": 3,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i6",
+        "name": "tomato paste",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "harissa paste",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "ground cumin",
+        "amount": 1.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "smoked paprika",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "kosher salt",
+        "amount": 0.75,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i11",
         "name": "black pepper",
-        "amount": 0.5,
+        "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       },
@@ -344,65 +364,57 @@
       },
       {
         "id": "i13",
-        "name": "fresh lemon juice (½ medium lemon)",
-        "amount": 2,
+        "name": "lemon juice",
+        "amount": 1,
         "unit": "tbsp",
         "category": "produce"
       },
       {
         "id": "i14",
-        "name": "water (to rinse can)",
-        "amount": 0.25,
-        "unit": "cup",
-        "category": "pantry"
-      },
-      {
-        "id": "i15",
-        "name": "crumbled feta cheese",
+        "name": "vegetarian-rennet feta",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
       },
       {
-        "id": "i16",
-        "name": "fresh cilantro or flat-leaf parsley, chopped",
-        "amount": 3,
-        "unit": "tbsp",
+        "id": "i15",
+        "name": "cilantro",
+        "amount": 0.25,
+        "unit": "cup",
         "category": "produce"
       },
       {
-        "id": "i17",
-        "name": "pita or crusty bread, for serving",
+        "id": "i16",
+        "name": "pita bread",
         "amount": 4,
-        "unit": "pieces",
+        "unit": null,
         "category": "grains"
       }
     ],
     "steps": [
-      "Heat olive oil in a large deep skillet over medium heat. Add onion and bell pepper and cook stirring occasionally 6–8 minutes until translucent and softened.",
-      "Add garlic, tomato paste, and harissa. Cook stirring until tomato paste darkens slightly, about 2 minutes.",
-      "Add crushed tomatoes. Pour ¼ cup water into the empty can, swirl, and add to the skillet. Add lemon juice, cumin, paprika, salt, and pepper. Stir to combine.",
-      "Simmer over medium-low, stirring often, for 15 minutes until sauce thickens.",
-      "Use a spoon to make 6 wells in the sauce. Crack one egg into each well. Cover and cook 4–8 minutes depending on how set you like the yolks.",
-      "Remove from heat. Top with feta, fresh herbs, and extra red pepper flakes if desired. Serve immediately with pita."
+      "Dice the onion and pepper. Heat the oil in a wide, deep skillet over medium and cook the vegetables with half the salt until soft and golden at the edges, about 7 minutes.",
+      "Mince the garlic and stir it into the vegetables with the cumin and paprika for 20 seconds. Add tomato paste and harissa and stir until the paste darkens a shade, about 2 minutes.",
+      "Add crushed tomatoes and the remaining salt and pepper. Simmer uncovered, stirring occasionally, until a spoon drawn across the pan leaves a brief trail, about 12–15 minutes. Taste and brighten with lemon juice.",
+      "Make six wells in the sauce and crack one egg into each. Cover and cook gently until the whites and yolks are firm, about 8–10 minutes. Finish with crumbled feta and chopped cilantro. Serve with warmed pita."
     ],
     "proteins": [
       {
         "name": "Merguez sausage",
         "amount": "8 oz",
-        "instructions": "Slice into rounds. Brown in a separate pan 5–6 min. Add directly to your bowl on top of the shakshuka."
+        "instructions": "Brown merguez in a separate skillet until cooked through to 160°F for lamb or beef sausage, or 165°F for poultry sausage. Slice and serve alongside."
       },
       {
         "name": "Ground lamb",
         "amount": "0.5 lb",
-        "instructions": "Brown in separate pan with a pinch of cumin and salt 7–8 min. Spoon onto your portion before adding eggs to the sauce, or serve alongside."
+        "instructions": "Brown the ground lamb in a separate pan, breaking it up. Season with salt and cumin and cook to 160°F. Serve alongside."
       },
       {
         "name": "Halloumi (pan-fried)",
         "amount": "8 oz block",
-        "instructions": "Slice ¼-inch thick. Cook in a dry nonstick skillet 1–2 min per side until golden. Lay over the top of your portion."
+        "instructions": "Slice the halloumi and sear in a separate, lightly oiled skillet until golden on both sides, 1–2 minutes per side. Serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Allow about 15 minutes for the sauce to reduce and another 8–10 minutes for the eggs to set."
   },
   {
     "id": "greek-grain-bowl",
@@ -412,115 +424,135 @@
     "time": 20,
     "servings": 4,
     "leftovers": true,
-    "description": "Nutty farro with cucumber, cherry tomatoes, kalamata olives, and feta in a bright lemon-herb dressing.",
-    "source": "classic Mediterranean technique",
+    "description": "Warm farro and spiced chickpeas soak up an oregano-lemon dressing. Cucumber, olives, roasted peppers and feta add crunch and brine.",
+    "source": "https://cookieandkate.com/greek-farro-salad-recipe/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "quick-cook farro (10-minute packet, 8.5oz)",
-        "amount": 2,
-        "unit": "packets",
+        "name": "quick-cooking farro",
+        "amount": 1.25,
+        "unit": "cup",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "cherry tomatoes, halved",
-        "amount": 2,
-        "unit": "cups",
-        "category": "produce"
+        "name": "canned chickpeas",
+        "amount": 1,
+        "unit": "can",
+        "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "English cucumber, diced",
+        "name": "cherry tomatoes",
+        "amount": 2,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i4",
+        "name": "English cucumber",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
-        "id": "i4",
-        "name": "kalamata olives, pitted and halved",
+        "id": "i5",
+        "name": "kalamata olives",
         "amount": 0.5,
         "unit": "cup",
         "category": "pantry"
       },
       {
-        "id": "i5",
-        "name": "crumbled feta cheese",
+        "id": "i6",
+        "name": "vegetarian-rennet feta",
         "amount": 0.75,
         "unit": "cup",
         "category": "dairy"
       },
       {
-        "id": "i6",
-        "name": "roasted red peppers (jarred), sliced",
+        "id": "i7",
+        "name": "jarred roasted red peppers",
         "amount": 0.5,
         "unit": "cup",
         "category": "pantry"
-      },
-      {
-        "id": "i7",
-        "name": "fresh flat-leaf parsley, chopped",
-        "amount": 0.5,
-        "unit": "cup",
-        "category": "produce"
       },
       {
         "id": "i8",
-        "name": "extra-virgin olive oil",
-        "amount": 3,
+        "name": "fresh parsley",
+        "amount": 0.5,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i9",
+        "name": "olive oil",
+        "amount": 4,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i9",
-        "name": "fresh lemon juice (1 large lemon)",
+        "id": "i10",
+        "name": "lemon juice",
         "amount": 3,
         "unit": "tbsp",
         "category": "produce"
       },
       {
-        "id": "i10",
+        "id": "i11",
         "name": "dried oregano",
         "amount": 1,
         "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i11",
-        "name": "garlic clove, minced",
+        "id": "i12",
+        "name": "ground cumin",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
+        "name": "garlic cloves",
         "amount": 1,
-        "unit": null,
+        "unit": "clove",
         "category": "produce"
       },
       {
-        "id": "i12",
-        "name": "kosher salt and black pepper",
-        "amount": 1,
+        "id": "i14",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i15",
+        "name": "black pepper",
+        "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       }
     ],
     "steps": [
-      "Cook farro packets per package directions (usually 10 minutes in boiling water). Drain and spread out briefly to cool.",
-      "While farro cooks, whisk together olive oil, lemon juice, oregano, garlic, salt, and pepper in a large bowl.",
-      "Add farro to the dressing bowl and toss. Add tomatoes, cucumber, olives, roasted peppers, and parsley. Toss again.",
-      "Divide into bowls and top generously with crumbled feta. Serve warm or at room temperature."
+      "Cook the farro according to the package until chewy and tender. Whisk 3 tablespoons oil with lemon juice, oregano, grated garlic, half the salt and the pepper.",
+      "Drain and dry the chickpeas. Heat the remaining oil in a skillet and sauté the chickpeas with cumin and the remaining salt until hot and lightly golden, about 5 minutes.",
+      "Drain the farro and toss it with half the dressing while still warm. Chop the tomatoes, cucumber, olives, roasted peppers and parsley. Fold them into the farro with the chickpeas and enough remaining dressing to coat. Taste, then top with crumbled feta."
     ],
     "proteins": [
       {
         "name": "Chicken thighs (boneless)",
         "amount": "1 lb",
-        "instructions": "Season with salt, pepper, and oregano. Cook in oiled skillet over medium-high 5–6 min per side. Rest 5 min, slice, and lay over your bowl."
+        "instructions": "Season boneless thighs with salt, pepper and oregano. Sear in a separate oiled skillet to 165°F, rest briefly, slice and serve alongside."
       },
       {
         "name": "Lamb loin chops",
         "amount": "4 chops",
-        "instructions": "Season with salt, pepper, garlic powder. Cook in a hot cast iron 3–4 min per side for medium. Rest before slicing."
+        "instructions": "Season the chops with salt, pepper and garlic powder. Sear in a separate hot skillet to 145°F, rest 3 minutes and serve alongside."
       },
       {
         "name": "Shrimp (large, peeled)",
         "amount": "1 lb",
-        "instructions": "Toss with olive oil, oregano, lemon zest, salt, pepper. Sear in hot skillet 1–2 min per side."
+        "instructions": "Toss peeled shrimp with oil, lemon zest, oregano and salt. Sear separately until the flesh is pearly and opaque, about 1–2 minutes per side."
       }
     ]
   },
@@ -675,19 +707,19 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Golden pan-seared zucchini and wilted spinach tossed in a silky lemon-ricotta sauce with plenty of parmesan and cracked pepper. A creamy, vegetable-forward weeknight pasta with real sauce, not just oil.",
-    "source": "inspired by Half Baked Harvest's creamy lemon ricotta pasta technique",
+    "description": "Golden zucchini and wilted spinach fold into lemon-ricotta pasta. Gradually adding starchy pasta water keeps the sauce silky and bright.",
+    "source": "https://www.sugarsalted.com/lemon-ricotta-zucchini-pasta/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "spaghetti or linguine, dry",
+        "name": "spaghetti",
         "amount": 12,
         "unit": "oz",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "medium zucchini, sliced into half-moons",
+        "name": "zucchini",
         "amount": 3,
         "unit": null,
         "category": "produce"
@@ -701,9 +733,9 @@
       },
       {
         "id": "i4",
-        "name": "garlic cloves, minced",
+        "name": "garlic cloves",
         "amount": 4,
-        "unit": null,
+        "unit": "clove",
         "category": "produce"
       },
       {
@@ -716,20 +748,20 @@
       {
         "id": "i6",
         "name": "vegetarian hard Italian-style cheese",
-        "amount": 1,
+        "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
       },
       {
         "id": "i7",
-        "name": "lemon (zest and juice)",
+        "name": "lemon",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i8",
-        "name": "extra-virgin olive oil",
+        "name": "olive oil",
         "amount": 3,
         "unit": "tbsp",
         "category": "pantry"
@@ -737,13 +769,13 @@
       {
         "id": "i9",
         "name": "red pepper flakes",
-        "amount": 0.5,
+        "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i10",
-        "name": "fresh basil, torn",
+        "name": "fresh basil",
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
@@ -764,28 +796,27 @@
       }
     ],
     "steps": [
-      "Bring a large pot of well-salted water to a boil. Cook pasta until just shy of al dente. Reserve 1½ cups pasta water before draining.",
-      "While pasta cooks, heat olive oil in a large skillet over medium-high heat. Add zucchini in a single layer and cook 4–5 minutes per side until golden. Season with salt and pepper.",
-      "Add garlic and red pepper flakes to the skillet; cook 30 seconds until fragrant. Reduce heat to medium-low.",
-      "In a bowl, whisk together ricotta, 1 cup pasta water, vegetarian hard cheese, lemon zest, and lemon juice until smooth and creamy.",
-      "Add the drained pasta and the ricotta mixture to the skillet with the zucchini. Toss over low heat, adding more pasta water as needed, until the sauce coats the noodles in a silky, clingy layer.",
-      "Add spinach and toss just until wilted, about 1 minute. Taste and adjust salt, pepper, and lemon. Finish with torn basil and extra vegetarian hard cheese."
+      "Bring a large pot of water to a boil. Salt it and cook the spaghetti until just shy of al dente. Reserve 1½ cups pasta water before draining.",
+      "Slice the zucchini into ¼-inch half-moons. In a wide skillet, heat 1 tablespoon oil over medium-high. Brown half the zucchini in a single layer, about 3–4 minutes before turning and another minute or two after. Transfer to a plate and repeat with the second tablespoon oil and the remaining zucchini.",
+      "Reduce the heat. Add the last tablespoon oil, minced garlic and pepper flakes to the skillet. Stir until fragrant, then wilt the spinach in the pan. Turn off the heat.",
+      "Beat ricotta, grated hard cheese, lemon zest, 1 tablespoon lemon juice and black pepper in a bowl. Whisk in ¼ cup warm pasta water. Toss the pasta with the spinach, ricotta mixture and zucchini off heat. Add more pasta water a splash at a time until the sauce just coats the strands.",
+      "Taste for lemon and salt. Finish with torn basil and serve while the sauce is loose and glossy."
     ],
     "proteins": [
       {
         "name": "Large shrimp (peeled, deveined)",
         "amount": "1 lb",
-        "instructions": "Season with salt, pepper, and a pinch of lemon zest. Sear in butter and garlic in a separate pan, 1–2 min per side until pink. Pile on top of your portion."
+        "instructions": "Season the shrimp with salt, pepper and lemon zest. Sear with butter and garlic in a separate skillet until the flesh is pearly and opaque. Serve on the side."
       },
       {
         "name": "Italian sausage (removed from casing)",
         "amount": "8 oz",
-        "instructions": "Brown and crumble in a separate skillet over medium heat, 7–8 min until cooked through. Drain and spoon onto your portion."
+        "instructions": "Crumble and brown the Italian sausage in a separate skillet. Cook to 160°F for pork sausage or 165°F for poultry sausage. Drain and serve separately."
       },
       {
         "name": "Crispy pan-fried white beans",
         "amount": "1 can (15oz), drained",
-        "instructions": "Pat beans dry. Pan-fry in 2 tbsp olive oil over medium-high heat 5–6 min, stirring occasionally, until golden and crisp. Spoon over each bowl."
+        "instructions": "Drain and pat the white beans dry. Pan-fry separately in oil until the skins blister, about 5–6 minutes. Season with salt and serve on the side."
       }
     ]
   },
@@ -2334,35 +2365,35 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Crisp-tender broccoli, peppers, snap peas, and carrots tossed in a glossy homemade teriyaki glaze. Based on Cookie + Kate's vegetable teriyaki technique with a fresh ginger-garlic base.",
-    "source": "cookieandkate.com",
+    "description": "Vegetables seared in batches stay snappy under a thin ginger-teriyaki glaze. Edamame makes the rice bowl filling on its own.",
+    "source": "https://cookieandkate.com/veggie-teriyaki-stir-fry-recipe/",
     "ingredients": [
       {
         "id": "i1",
         "name": "jasmine rice",
         "amount": 1.5,
-        "unit": "cups",
+        "unit": "cup",
         "category": "grains"
       },
       {
         "id": "i2",
         "name": "broccoli florets",
-        "amount": 4,
-        "unit": "cups",
+        "amount": 3,
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i3",
-        "name": "red bell pepper, sliced",
+        "name": "red bell pepper",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "snap peas or green beans",
+        "name": "snap peas",
         "amount": 1.5,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
@@ -2374,58 +2405,58 @@
       },
       {
         "id": "i6",
-        "name": "garlic cloves, minced",
-        "amount": 3,
-        "unit": null,
+        "name": "frozen edamame",
+        "amount": 1.5,
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i7",
-        "name": "fresh ginger, grated",
+        "name": "garlic cloves",
+        "amount": 3,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i8",
+        "name": "fresh ginger",
         "amount": 1,
         "unit": "tbsp",
         "category": "produce"
       },
       {
-        "id": "i8",
+        "id": "i9",
         "name": "low-sodium soy sauce",
-        "amount": 0.33,
+        "amount": 0.25,
         "unit": "cup",
         "category": "pantry"
       },
       {
-        "id": "i9",
-        "name": "maple syrup or honey",
-        "amount": 3,
-        "unit": "tbsp",
-        "category": "pantry"
-      },
-      {
         "id": "i10",
-        "name": "rice vinegar",
+        "name": "maple syrup",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i11",
+        "name": "rice vinegar",
+        "amount": 1.5,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i12",
         "name": "toasted sesame oil",
         "amount": 2,
         "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i12",
-        "name": "cornstarch",
-        "amount": 1,
-        "unit": "tbsp",
-        "category": "pantry"
-      },
-      {
         "id": "i13",
-        "name": "water",
-        "amount": 0.25,
-        "unit": "cup",
+        "name": "cornstarch",
+        "amount": 2,
+        "unit": "tsp",
         "category": "pantry"
       },
       {
@@ -2437,41 +2468,40 @@
       },
       {
         "id": "i15",
-        "name": "toasted sesame seeds",
+        "name": "sesame seeds",
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i16",
-        "name": "scallions, sliced",
+        "name": "scallions",
         "amount": 3,
         "unit": null,
         "category": "produce"
       }
     ],
     "steps": [
-      "Cook rice per package directions.",
-      "Whisk soy sauce, maple syrup, vinegar, sesame oil, cornstarch, and water in a small bowl. Set the sauce aside.",
-      "Heat neutral oil in a large wok or skillet over medium-high. Add broccoli; stir-fry 2 minutes. Add bell pepper, carrots, and snap peas; stir-fry 3–4 minutes until crisp-tender.",
-      "Add garlic and ginger; cook 30 seconds. Pour in the sauce and toss to coat. Simmer 1 minute until glossy and thickened.",
-      "Serve over rice. Finish with sesame seeds and scallions."
+      "Start the rice and cook the edamame according to its package. Drain the edamame well. Whisk soy sauce, maple syrup, vinegar, cornstarch and ¼ cup cold water.",
+      "Cut the broccoli small and slice the pepper. Heat half the neutral oil in a wide skillet or wok over medium-high. Sear the broccoli and pepper until charred in spots and still crisp, about 4 minutes. Transfer them to a plate.",
+      "Heat the remaining neutral oil and stir-fry the snap peas and carrots until crisp-tender. Add minced garlic and grated ginger for 30 seconds. Return the broccoli and pepper to the pan and add the edamame.",
+      "Whisk the sauce again, pour it in, and toss just until it glosses the vegetables, about 1 minute. Off heat, add sesame oil. Serve over rice with scallions and sesame seeds."
     ],
     "proteins": [
       {
         "name": "Chicken thighs (boneless, skinless, cubed)",
         "amount": "1 lb",
-        "instructions": "Toss with 1 tbsp cornstarch and a pinch of salt. Pan-fry in oiled skillet 6–7 min until golden. Add to stir-fry with the sauce."
+        "instructions": "Toss cubed thighs with cornstarch and salt. Sear in a separately oiled skillet to 165°F. Serve alongside."
       },
       {
         "name": "Shrimp (large, peeled)",
         "amount": "1 lb",
-        "instructions": "Quick-sauté in 1 tbsp oil 1–2 min per side until pink. Add to the stir-fry at the very end."
+        "instructions": "Sear peeled shrimp separately in neutral oil until their flesh is pearly and opaque, about 1–2 minutes per side. Serve alongside."
       },
       {
         "name": "Tofu (extra-firm, cubed)",
         "amount": "14 oz",
-        "instructions": "Toss with 1 tbsp cornstarch and a pinch of salt. Pan-fry 8–10 min until crispy on all sides. Toss with the sauce."
+        "instructions": "Dry and cube the tofu, toss with cornstarch and salt, and pan-fry separately for 8–10 minutes until golden. Serve alongside."
       }
     ]
   },
@@ -2775,8 +2805,8 @@
     "time": 30,
     "servings": 4,
     "leftovers": true,
-    "description": "Flour tortillas stuffed with sautéed broccoli, bell pepper, spinach, and black beans in a red enchilada sauce, topped with melted Monterey Jack. Cookie & Kate's most popular Mexican recipe.",
-    "source": "cookieandkate.com",
+    "description": "Black beans and sautéed vegetables are rolled with cheese and a spoonful of smoky red sauce inside each tortilla, then baked until bubbling.",
+    "source": "https://cookieandkate.com/vegetarian-enchiladas-recipe/",
     "ingredients": [
       {
         "id": "i1",
@@ -2787,28 +2817,28 @@
       },
       {
         "id": "i2",
-        "name": "black beans (15oz can), drained and rinsed",
+        "name": "canned black beans",
         "amount": 1,
         "unit": "can",
         "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "broccoli florets, chopped small",
+        "name": "broccoli florets",
         "amount": 3,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "red bell pepper, diced",
+        "name": "red bell pepper",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "red onion, chopped",
+        "name": "red onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
@@ -2822,85 +2852,127 @@
       },
       {
         "id": "i7",
-        "name": "shredded Monterey Jack cheese",
+        "name": "vegetarian Monterey Jack",
         "amount": 1.5,
-        "unit": "cups",
+        "unit": "cup",
         "category": "dairy"
       },
       {
         "id": "i8",
-        "name": "red enchilada sauce (15oz can or homemade)",
-        "amount": 2,
-        "unit": "cups",
+        "name": "olive oil",
+        "amount": 5,
+        "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i9",
-        "name": "olive oil",
-        "amount": 2,
+        "name": "all-purpose flour",
+        "amount": 3,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i10",
-        "name": "ground cumin",
+        "name": "chili powder",
         "amount": 1,
-        "unit": "tsp",
+        "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i11",
-        "name": "ground cinnamon",
-        "amount": 0.25,
+        "name": "ground cumin",
+        "amount": 2,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i12",
-        "name": "kosher salt",
+        "name": "garlic powder",
         "amount": 0.5,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i13",
-        "name": "fresh cilantro, for serving",
+        "name": "dried oregano",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i14",
+        "name": "ground cinnamon",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i15",
+        "name": "kosher salt",
+        "amount": 0.75,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i16",
+        "name": "tomato paste",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i17",
+        "name": "vegetable broth",
+        "amount": 2,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i18",
+        "name": "apple cider vinegar",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i19",
+        "name": "cilantro",
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
       },
       {
-        "id": "i14",
-        "name": "sour cream or Greek yogurt, for serving",
+        "id": "i20",
+        "name": "plain Greek yogurt",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
       }
     ],
     "steps": [
-      "Preheat oven to 400°F. Lightly grease a 9x13 baking dish and spread ½ cup enchilada sauce on the bottom.",
-      "Heat olive oil in a large skillet over medium. Add onion with a pinch of salt; cook 5 minutes. Add broccoli and bell pepper, cover, and cook 8–9 minutes until broccoli is bright green and just tender.",
-      "Add cumin and cinnamon; stir 30 seconds. Add spinach in handfuls and stir until wilted, 2 minutes. Transfer to a bowl and stir in black beans and ¼ cup cheese.",
-      "Warm tortillas 30 seconds in the microwave to make them pliable. Spoon ½ cup filling down the center of each, roll tightly, and place seam-side down in the baking dish.",
-      "Pour remaining enchilada sauce over the top and sprinkle with remaining cheese. Bake 20 minutes until bubbly and cheese is melted. Let rest 5 minutes, then top with cilantro and serve with sour cream."
+      "Heat the oven to 400°F. Dice the onion and pepper, cut the broccoli small, and drain the beans. In a wide skillet, warm 2 tablespoons oil and cook the onion, broccoli and pepper with ¼ teaspoon salt until tender-crisp. Add half the cumin and the cinnamon, then wilt the spinach. Remove from heat.",
+      "For the sauce, heat the remaining oil in a saucepan. Whisk in the flour, chili powder, the remaining cumin, garlic powder, oregano and remaining salt. Stir for about 30 seconds, then whisk in the tomato paste. Gradually add the broth, whisking smooth. Simmer until it lightly coats a spoon, about 5 minutes. Remove from heat and stir in the vinegar.",
+      "Spread about ½ cup sauce in a 9-by-13-inch baking dish. Fold the cooked vegetables together with the beans, ¼ cup grated cheese and ¼ cup sauce. Taste the filling. Warm the tortillas briefly, fill them evenly, roll and arrange seam-side down.",
+      "Pour the remaining sauce over the tortillas and sprinkle with the remaining cheese. Bake about 20 minutes until the edges bubble. Rest 5 minutes. Finish with yogurt and chopped cilantro."
     ],
     "proteins": [
       {
         "name": "Rotisserie chicken, shredded",
         "amount": "1.5 cups",
-        "instructions": "Stir shredded chicken into the filling before rolling. It heats through during the 20-minute bake."
+        "instructions": "Warm the shredded rotisserie chicken separately with a splash of broth until it reaches 165°F. Serve beside the enchiladas."
       },
       {
         "name": "Ground beef or turkey",
         "amount": "0.5 lb",
-        "instructions": "Brown in a separate skillet over medium-high 7–8 min, breaking up. Season with cumin, chili powder, and salt. Mix into the filling."
+        "instructions": "Brown the ground meat in a separate pan, breaking it up. Season with cumin and chili powder. Cook ground beef to 160°F or ground turkey to 165°F, and serve alongside."
       },
       {
         "name": "Chorizo (Mexican-style)",
         "amount": "6 oz",
-        "instructions": "Remove casing. Brown in skillet over medium 6–7 min, breaking up. Drain fat. Stir into filling before rolling."
+        "instructions": "Remove the casing. Crumble the chorizo into a separate skillet, brown to 160°F, drain, and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Allow about 20 minutes to bake and 5 minutes to rest after assembly."
   },
   {
     "id": "spiced-lentil-soup",
@@ -3229,8 +3301,8 @@
     "time": 25,
     "servings": 4,
     "leftovers": false,
-    "description": "Classic Thai stir-fried rice noodles in a tangy tamarind-soy sauce with bean sprouts, egg, and crushed peanuts. Adapted vegetarian-first from the widely praised Serious Eats pad thai technique, with a soy-based sauce in place of fish sauce.",
-    "source": "seriouseats.com",
+    "description": "Chewy rice noodles and egg take up a tart-sweet tamarind sauce, with bean sprouts, peanuts and fresh lime added at the end.",
+    "source": "https://www.foodnetwork.com/recipes/food-network-kitchen/vegetarian-pad-thai-7183115",
     "ingredients": [
       {
         "id": "i1",
@@ -3241,30 +3313,30 @@
       },
       {
         "id": "i2",
-        "name": "tamarind paste or concentrate",
-        "amount": 3,
+        "name": "Thai cooking tamarind purée",
+        "amount": 4,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i3",
         "name": "low-sodium soy sauce",
-        "amount": 4,
+        "amount": 3,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i4",
-        "name": "brown sugar or palm sugar",
-        "amount": 2,
+        "name": "brown sugar",
+        "amount": 2.5,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i5",
-        "name": "sriracha or sambal oelek",
-        "amount": 1,
-        "unit": "tbsp",
+        "name": "vegetarian sriracha",
+        "amount": 2,
+        "unit": "tsp",
         "category": "pantry"
       },
       {
@@ -3276,14 +3348,14 @@
       },
       {
         "id": "i7",
-        "name": "garlic cloves, minced",
+        "name": "garlic cloves",
         "amount": 3,
-        "unit": null,
+        "unit": "clove",
         "category": "produce"
       },
       {
         "id": "i8",
-        "name": "shallots, thinly sliced",
+        "name": "shallots",
         "amount": 2,
         "unit": null,
         "category": "produce"
@@ -3292,12 +3364,12 @@
         "id": "i9",
         "name": "bean sprouts",
         "amount": 2,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i10",
-        "name": "green onions, sliced (white and green parts separated)",
+        "name": "scallions",
         "amount": 4,
         "unit": null,
         "category": "produce"
@@ -3311,51 +3383,43 @@
       },
       {
         "id": "i12",
-        "name": "roasted peanuts, roughly chopped",
+        "name": "roasted peanuts",
         "amount": 0.33,
         "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i13",
-        "name": "fresh lime wedges, for serving",
-        "amount": 2,
+        "name": "lime",
+        "amount": 1,
         "unit": null,
         "category": "produce"
-      },
-      {
-        "id": "i14",
-        "name": "dried red chili flakes, for serving",
-        "amount": 0.5,
-        "unit": "tsp",
-        "category": "pantry"
       }
     ],
     "steps": [
-      "Soak rice noodles in room-temperature water for 30 minutes until pliable but not fully soft. Drain well.",
-      "Stir together tamarind, soy sauce, brown sugar, and sriracha in a small bowl until sugar dissolves. Set aside.",
-      "Heat 2 tbsp oil in a large wok or skillet over high heat until smoking. Add shallots and white parts of green onions; stir-fry 1 minute. Add garlic and cook 30 seconds.",
-      "Add drained noodles and the sauce. Toss and stir-fry 2–3 minutes until noodles are tender and sauce is absorbed. Push noodles to one side.",
-      "Add remaining 1 tbsp oil to the empty side. Crack in eggs and scramble 30 seconds, then fold into noodles before fully set.",
-      "Add bean sprouts and toss everything together 30 seconds — they should stay crisp. Plate and top with peanuts, green onion tops, lime wedges, and chili flakes."
+      "Soak the noodles in room-temperature water until they bend easily without cracking but still feel firm. Start checking at 25 minutes and allow longer for thick noodles. Drain well.",
+      "Use a pourable Thai cooking tamarind purée. Stir it with soy sauce, sugar, sriracha and 2 tablespoons water until the sugar dissolves. Taste for a rounded balance of tart, salty and sweet before cooking. If the purée is exceptionally sour, start with 3 tablespoons and add the rest to taste.",
+      "Slice the shallots and scallions and mince the garlic. Heat 2 tablespoons oil in a wide skillet or wok over medium-high. Stir-fry the shallots and scallion whites for about 1 minute, then add garlic and cook briefly. Add noodles and sauce and toss until the strands are flexible and tender with a little chew. If the pan dries before they soften, add water 1 tablespoon at a time.",
+      "Push the noodles aside. Add the remaining oil and scramble the eggs on the open side until set. Toss with the noodles and bean sprouts, and cook until the sprouts are steaming while still crisp. Finish with scallion greens, chopped peanuts and lime wedges."
     ],
     "proteins": [
       {
         "name": "Large shrimp (peeled, deveined)",
         "amount": "1 lb",
-        "instructions": "Season with salt. Stir-fry in 1 tbsp oil over high heat 1–2 min per side until pink. Remove, then add back in with the bean sprouts at the end."
+        "instructions": "Season peeled shrimp with salt. Sear separately in oil until the flesh is pearly and opaque, 1–2 minutes per side. Serve alongside."
       },
       {
         "name": "Chicken breast, thinly sliced",
         "amount": "1 lb",
-        "instructions": "Toss with 1 tsp soy sauce. Stir-fry in oiled wok over high heat 4–5 min until cooked through. Remove then add back at the end."
+        "instructions": "Toss the thin chicken slices with soy sauce. Sear separately in a lightly oiled skillet until the pieces reach 165°F. Serve alongside."
       },
       {
         "name": "Extra-firm tofu, cubed and pressed",
         "amount": "14 oz",
-        "instructions": "Pat dry. Toss with 1 tsp soy sauce and 1 tbsp cornstarch. Pan-fry in 2 tbsp oil 8–10 min until crispy. Add with the bean sprouts."
+        "instructions": "Pat the tofu dry, toss with soy sauce and cornstarch, and pan-fry separately in oil until crisp. Serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Soak the noodles in advance. The recipe uses pourable Thai tamarind, sometimes labeled concentrate. Use a Thai cooking product in place of thick, highly concentrated paste."
   },
   {
     "id": "egg-fried-rice",
@@ -4027,40 +4091,40 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "A rich, garlicky mushroom pasta finished with white wine, cream, and a flurry of parmesan and thyme. Inspired by Half Baked Harvest's wildly popular creamy mushroom pasta.",
-    "source": "halfbakedharvest.com",
+    "description": "Deeply browned mushrooms, thyme and a wine deglaze give the creamy sauce depth. Save some crisp mushrooms for the top.",
+    "source": "https://www.bonappetit.com/recipe/creamy-pasta-with-crispy-mushrooms",
     "ingredients": [
       {
         "id": "i1",
-        "name": "pappardelle or fettuccine, dry",
+        "name": "fettuccine",
         "amount": 12,
         "unit": "oz",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "cremini mushrooms, sliced",
+        "name": "cremini mushrooms",
         "amount": 1,
         "unit": "lb",
         "category": "produce"
       },
       {
         "id": "i3",
-        "name": "shallot, minced (or small onion)",
+        "name": "shallots",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "garlic cloves, minced",
-        "amount": 4,
-        "unit": null,
+        "name": "garlic cloves",
+        "amount": 3,
+        "unit": "clove",
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "dry white wine (or extra broth)",
+        "name": "vegetarian dry white wine",
         "amount": 0.5,
         "unit": "cup",
         "category": "pantry"
@@ -4068,29 +4132,29 @@
       {
         "id": "i6",
         "name": "low-sodium vegetable broth",
-        "amount": 1,
+        "amount": 0.5,
         "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i7",
         "name": "heavy cream",
-        "amount": 0.75,
+        "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
       },
       {
         "id": "i8",
         "name": "vegetarian hard Italian-style cheese",
-        "amount": 0.75,
+        "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
       },
       {
         "id": "i9",
-        "name": "fresh thyme leaves (or 1 tsp dried)",
-        "amount": 1,
-        "unit": "tbsp",
+        "name": "fresh thyme",
+        "amount": 2,
+        "unit": "tsp",
         "category": "produce"
       },
       {
@@ -4112,17 +4176,24 @@
         "name": "unsalted butter",
         "amount": 2,
         "unit": "tbsp",
-        "category": "pantry"
+        "category": "dairy"
       },
       {
         "id": "i13",
+        "name": "lemon juice",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "produce"
+      },
+      {
+        "id": "i14",
         "name": "kosher salt",
-        "amount": 1.5,
+        "amount": 1,
         "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i14",
+        "id": "i15",
         "name": "black pepper",
         "amount": 0.5,
         "unit": "tsp",
@@ -4130,28 +4201,26 @@
       }
     ],
     "steps": [
-      "Bring a large pot of salted water to a boil. Cook pasta until al dente. Reserve 1 cup pasta water before draining.",
-      "Heat olive oil and butter in a large skillet over medium-high heat. Add mushrooms in a single layer; cook undisturbed 4–5 minutes until deeply browned, then stir and cook 2 minutes more.",
-      "Add shallot and garlic; cook 2 minutes until softened. Pour in white wine and simmer 2 minutes, scraping up any browned bits.",
-      "Add broth and bring to a simmer. Stir in cream, vegetarian hard cheese, and thyme. Simmer 3–4 minutes until slightly thickened.",
-      "Add drained pasta and spinach; toss over low heat until spinach wilts and pasta is coated, adding pasta water as needed.",
-      "Season with salt and pepper. Serve immediately with extra vegetarian hard cheese."
+      "Cook the fettuccine in salted water until 1 minute shy of al dente. Reserve 1 cup pasta water, then drain.",
+      "Thickly slice the mushrooms. Heat 1 tablespoon oil in a wide skillet over medium-high; add half the mushrooms in a single layer. Let them sit until deeply browned on one side, then turn and brown the other side. Transfer to a plate and repeat with the remaining oil and mushrooms. Season them lightly.",
+      "Lower the heat to medium. Melt the butter and cook minced shallot until soft. Add minced garlic and thyme for 30 seconds. Pour in the wine and scrape up the browned bits. Reduce until the pan is nearly dry, then add broth and cream and simmer just until lightly thickened.",
+      "Return most of the mushrooms to the pan. Add the pasta and spinach and toss until the spinach wilts, using pasta water a splash at a time until the sauce clings to the noodles. Off heat, add the grated cheese and lemon juice. Taste for salt and pepper and finish with the reserved mushrooms."
     ],
     "proteins": [
       {
         "name": "Italian sausage, casings removed",
         "amount": "12 oz",
-        "instructions": "Brown and crumble in a separate skillet over medium heat, 7–8 min until cooked through. Stir into finished pasta or spoon on top."
+        "instructions": "Brown and crumble the sausage in a separate skillet. Cook to 160°F for pork or 165°F for poultry, then drain and serve alongside."
       },
       {
         "name": "Chicken thighs, boneless skinless, sliced",
         "amount": "1 lb",
-        "instructions": "Season with salt and pepper. Sear in an oiled skillet over medium-high heat 5–6 min per side until cooked through. Slice and lay over bowls."
+        "instructions": "Season the boneless chicken thighs with salt and pepper. Sear separately to 165°F, rest briefly, slice and serve alongside."
       },
       {
         "name": "Crispy pan-fried tofu",
         "amount": "14 oz, extra-firm, cubed and pressed",
-        "instructions": "Pan-fry in 2 tbsp oil over medium-high heat 8–10 min, turning, until crisp on all sides. Season with salt and spoon over bowls."
+        "instructions": "Pat tofu dry, cube and sear separately in hot oil until crisp on several sides, about 8–10 minutes. Season and serve alongside."
       }
     ]
   },
