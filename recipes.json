@@ -1347,33 +1347,33 @@
     "time": 20,
     "servings": 4,
     "leftovers": false,
-    "description": "Crispy naan topped with hummus, roasted vegetables, and feta. Ready in the time it takes to heat an oven.",
-    "source": "classic Mediterranean flatbread technique",
+    "description": "Pre-toasted naan holds roasted peppers, olives and feta. Lemon and herbs stirred into the hummus keep the flatbreads bright.",
+    "source": "https://www.themediterraneandish.com/15-minute-artichoke-garden-flatbread-pizza/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "store-bought naan (large, 4-pack)",
+        "name": "naan",
         "amount": 4,
-        "unit": "pieces",
+        "unit": null,
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "hummus (store-bought, 10oz tub)",
+        "name": "hummus",
         "amount": 1,
-        "unit": "tub",
+        "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "cherry tomatoes, halved",
-        "amount": 1.5,
-        "unit": "cups",
+        "name": "cherry tomatoes",
+        "amount": 1,
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "roasted red peppers (jarred), sliced",
+        "name": "jarred roasted red peppers",
         "amount": 0.75,
         "unit": "cup",
         "category": "pantry"
@@ -1382,26 +1382,26 @@
         "id": "i5",
         "name": "baby spinach",
         "amount": 2,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i6",
-        "name": "crumbled feta cheese",
+        "name": "vegetarian-rennet feta",
         "amount": 0.75,
         "unit": "cup",
         "category": "dairy"
       },
       {
         "id": "i7",
-        "name": "kalamata olives, sliced",
+        "name": "kalamata olives",
         "amount": 0.25,
         "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i8",
-        "name": "extra-virgin olive oil",
+        "name": "olive oil",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
@@ -1422,41 +1422,40 @@
       },
       {
         "id": "i11",
-        "name": "fresh lemon juice",
+        "name": "lemon juice",
         "amount": 1,
         "unit": "tbsp",
         "category": "produce"
       },
       {
         "id": "i12",
-        "name": "fresh basil or flat-leaf parsley",
+        "name": "fresh basil",
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
       }
     ],
     "steps": [
-      "Preheat oven to 425°F. Place naan on a baking sheet.",
-      "Spread hummus evenly over each naan, leaving a small border. Layer with spinach, cherry tomatoes, roasted peppers, and olives.",
-      "Top with crumbled feta. Drizzle with olive oil and sprinkle with oregano and red pepper flakes.",
-      "Bake 10–12 minutes until the edges are golden and crispy and the feta is slightly golden.",
-      "Remove from oven. Finish with a squeeze of fresh lemon juice and torn fresh basil or parsley."
+      "Heat the oven to 425°F. Brush the naan with half the oil and toast on a sheet pan for 4 minutes. Halve and blot the tomatoes, and drain and pat dry the roasted peppers and olives.",
+      "Wilt the spinach briefly in a skillet. Let it cool slightly and squeeze out the liquid. Stir lemon juice and half the oregano into the hummus and spread it on the toasted naan.",
+      "Top with the spinach, tomatoes, sliced peppers, olives and crumbled feta. Drizzle with the remaining oil and sprinkle with the remaining oregano and red pepper flakes.",
+      "Bake until the flatbread edges are crisp, about 7–9 minutes. Finish with torn basil."
     ],
     "proteins": [
       {
         "name": "Rotisserie chicken (shredded)",
         "amount": "1 cup",
-        "instructions": "Scatter shredded chicken over the hummus before adding vegetables. It heats through during the 10-12 min bake."
+        "instructions": "Warm the shredded rotisserie chicken in a separate skillet with a splash of water to 165°F. Serve alongside the flatbreads."
       },
       {
         "name": "Gyro-style beef or lamb strips",
         "amount": "0.5 lb",
-        "instructions": "Slice thin. Season with cumin, oregano, garlic powder, salt. Sear in hot skillet 3–4 min. Arrange on your naan after baking."
+        "instructions": "Season the beef with salt and pepper. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Merguez sausage, sliced",
         "amount": "8 oz",
-        "instructions": "Brown slices in skillet 4–5 min. Scatter over your flatbread after baking."
+        "instructions": "Crumble or slice into a separate skillet and cook to 160°F for pork or beef sausage or 165°F for poultry sausage. Drain and serve alongside."
       }
     ]
   },
@@ -1468,68 +1467,68 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "A bright one-skillet orzo finished with butter, parmesan, lemon, and wilted spinach. Inspired by the highly rated Half Baked Harvest lemon butter orzo.",
-    "source": "halfbakedharvest.com",
+    "description": "Toasted orzo simmers with creamy white beans and spinach, then gets a glossy lemon-butter finish off the heat.",
+    "source": "https://www.eatingwell.com/one-pot-white-bean-spinach-sun-dried-tomato-orzo-with-lemon-feta-8415910",
     "ingredients": [
       {
         "id": "i1",
-        "name": "orzo pasta",
+        "name": "orzo",
         "amount": 1.5,
-        "unit": "cups",
+        "unit": "cup",
         "category": "grains"
       },
       {
         "id": "i2",
         "name": "low-sodium vegetable broth",
-        "amount": 3.5,
-        "unit": "cups",
+        "amount": 3,
+        "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i3",
+        "name": "canned cannellini beans",
+        "amount": 1,
+        "unit": "can",
+        "category": "pantry"
+      },
+      {
+        "id": "i4",
         "name": "unsalted butter",
-        "amount": 4,
+        "amount": 3,
         "unit": "tbsp",
         "category": "dairy"
       },
       {
-        "id": "i4",
-        "name": "garlic cloves, minced",
+        "id": "i5",
+        "name": "garlic cloves",
         "amount": 4,
-        "unit": null,
+        "unit": "clove",
         "category": "produce"
       },
       {
-        "id": "i5",
+        "id": "i6",
         "name": "baby spinach",
         "amount": 5,
         "unit": "oz",
         "category": "produce"
       },
       {
-        "id": "i6",
-        "name": "lemon (zest and juice)",
+        "id": "i7",
+        "name": "lemon",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
-        "id": "i7",
+        "id": "i8",
         "name": "vegetarian hard Italian-style cheese",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
       },
       {
-        "id": "i8",
-        "name": "olive oil",
-        "amount": 1,
-        "unit": "tbsp",
-        "category": "pantry"
-      },
-      {
         "id": "i9",
-        "name": "crushed red pepper flakes",
+        "name": "red pepper flakes",
         "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
@@ -1537,54 +1536,45 @@
       {
         "id": "i10",
         "name": "kosher salt",
-        "amount": 1,
+        "amount": 0.5,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i11",
         "name": "black pepper",
-        "amount": 0.5,
+        "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i12",
-        "name": "fresh dill or parsley, chopped",
-        "amount": 2,
-        "unit": "tbsp",
-        "category": "produce"
-      },
-      {
-        "id": "i13",
-        "name": "crumbled feta (optional)",
+        "name": "fresh parsley",
         "amount": 0.25,
         "unit": "cup",
-        "category": "dairy"
+        "category": "produce"
       }
     ],
     "steps": [
-      "Melt 2 tbsp butter with olive oil in a large skillet over medium heat. Add garlic and red pepper flakes; cook 30 seconds until fragrant.",
-      "Add orzo and toast 1–2 minutes, stirring. Pour in broth and lemon zest. Bring to a simmer, cover, and cook 12–15 minutes, stirring occasionally, until orzo is tender and most of the liquid is absorbed.",
-      "Stir in spinach a handful at a time; let it wilt 1–2 minutes.",
-      "Off heat, stir in the remaining 2 tbsp butter, lemon juice, and vegetarian hard cheese until creamy. Season with salt and pepper.",
-      "Top with feta and fresh herbs. Serve immediately."
+      "Melt 1 tablespoon butter in a wide saucepan. Stir in the orzo for about 2 minutes, until some grains turn pale gold. Add minced garlic and pepper flakes for 30 seconds.",
+      "Pour in the broth, bring to a simmer and stir often. After about 7 minutes, fold in the drained beans. Keep stirring until the orzo is almost tender. Add hot water ¼ cup at a time only if the pan dries out too early.",
+      "Fold in the spinach and cook just until wilted. Turn off the heat and mix in the remaining butter, grated cheese, lemon zest and a squeeze of juice. Taste for salt, pepper and lemon and finish with parsley."
     ],
     "proteins": [
       {
         "name": "Chicken thighs (boneless, skinless)",
         "amount": "1 lb",
-        "instructions": "Season with salt, pepper, and lemon zest. Sear in oiled skillet 5–6 min per side until 165°F. Slice and serve over orzo."
+        "instructions": "Season the chicken with salt and pepper. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Shrimp (large, peeled)",
         "amount": "1 lb",
-        "instructions": "Toss with olive oil, minced garlic, and a pinch of salt. Sauté in hot skillet 1–2 min per side until pink and curled."
+        "instructions": "Pat the peeled shrimp dry. Sauté separately in olive oil with minced garlic and a pinch of salt until pearly and opaque. Serve alongside."
       },
       {
         "name": "Tofu (extra-firm, cubed)",
         "amount": "14 oz",
-        "instructions": "Press, then pat dry. Toss with 1 tbsp olive oil and 1 tsp salt. Pan-fry 8–10 min, turning, until golden on all sides."
+        "instructions": "Pat the tofu dry, cube it and pan-fry separately in neutral oil until golden. Season with salt and serve alongside."
       }
     ]
   },
@@ -1973,69 +1963,69 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "One-pot pasta with cannellini beans, sun-dried tomatoes, garlic, and lacinato kale, finished with lemon and parmesan. Inspired by the highly rated Bon Appétit Tuscan-style pasta technique.",
-    "source": "bonappetit.com",
+    "description": "Cannellini beans, kale and sun-dried tomatoes make a savory sauce that clings to short pasta, finished with lemon.",
+    "source": "https://www.budgetbytes.com/sun-dried-tomato-kale-and-white-bean-skillet/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "short pasta (rigatoni, penne, or fusilli)",
+        "name": "penne",
         "amount": 12,
         "unit": "oz",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "cannellini beans (15oz can), drained and rinsed",
+        "name": "canned cannellini beans",
         "amount": 1,
         "unit": "can",
         "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "lacinato kale, stems removed, leaves chopped",
+        "name": "kale",
         "amount": 1,
         "unit": "bunch",
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "yellow onion, diced",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "garlic cloves, sliced",
-        "amount": 5,
-        "unit": null,
+        "name": "garlic cloves",
+        "amount": 4,
+        "unit": "clove",
         "category": "produce"
       },
       {
         "id": "i6",
-        "name": "sun-dried tomatoes in oil, chopped",
+        "name": "oil-packed sun-dried tomatoes",
         "amount": 0.33,
         "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i7",
-        "name": "low-sodium broth",
-        "amount": 4,
-        "unit": "cups",
+        "name": "low-sodium vegetable broth",
+        "amount": 1,
+        "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i8",
         "name": "olive oil",
-        "amount": 3,
+        "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i9",
-        "name": "crushed red pepper flakes",
-        "amount": 0.5,
+        "name": "red pepper flakes",
+        "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       },
@@ -2048,14 +2038,14 @@
       },
       {
         "id": "i11",
-        "name": "lemon, zested and juiced",
+        "name": "lemon",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i12",
-        "name": "fresh basil, torn",
+        "name": "fresh basil",
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
@@ -2063,33 +2053,32 @@
       {
         "id": "i13",
         "name": "kosher salt",
-        "amount": 1.5,
+        "amount": 0.5,
         "unit": "tsp",
         "category": "pantry"
       }
     ],
     "steps": [
-      "Heat olive oil in a Dutch oven over medium. Add onion with a pinch of salt; cook 5 minutes.",
-      "Stir in garlic, red pepper flakes, and sun-dried tomatoes; cook 1 minute.",
-      "Add pasta, beans, and broth. Bring to a boil, then reduce to a strong simmer. Cook uncovered 10–12 minutes, stirring frequently, until pasta is al dente and the broth has thickened.",
-      "Stir in kale; cook 3–4 minutes until wilted and tender. Add a splash of broth or water if the pan gets dry.",
-      "Off heat, stir in vegetarian hard cheese, lemon zest, and lemon juice. Season to taste. Top with basil and extra vegetarian hard cheese."
+      "Boil the penne in salted water until just shy of al dente. Save a cup of pasta water before draining.",
+      "While the pasta cooks, soften diced onion in oil. Add sliced garlic, chopped drained tomatoes and chile flakes and stir until fragrant.",
+      "Remove the kale stems and slice the leaves. Add kale, drained beans and broth. Simmer until the kale is tender, crushing a few beans against the skillet to thicken the sauce.",
+      "Toss the penne into the skillet and add pasta water by the splash until the sauce clings. Off heat, finish with grated cheese, lemon zest, a squeeze of lemon, fresh basil and salt to taste."
     ],
     "proteins": [
       {
         "name": "Italian sausage links, sliced",
         "amount": "12 oz",
-        "instructions": "Brown slices in a separate skillet over medium 6–8 min until caramelized. Stir into pasta at the end."
+        "instructions": "Crumble or slice into a separate skillet and cook to 160°F for pork or beef sausage or 165°F for poultry sausage. Drain and serve alongside."
       },
       {
         "name": "Chicken thighs (boneless, skinless)",
         "amount": "1 lb",
-        "instructions": "Season with salt, pepper, garlic powder. Sear 5 min per side. Rest, then slice and serve over the pasta."
+        "instructions": "Season the chicken with salt and pepper. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "White beans (extra 15oz can)",
         "amount": "1 can",
-        "instructions": "For a heartier vegetarian version, add a second drained can of cannellini with the kale."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
     ]
   },
@@ -2101,54 +2090,54 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Spicy Roman tomato pasta with lots of garlic, chili, and olive oil, given a vegetable boost with sautéed bell pepper and wilted spinach. Based on the classic Bon Appétit arrabbiata.",
-    "source": "bonappetit.com",
+    "description": "Calabrian chile and gently cooked garlic warm a concentrated tomato sauce, with red pepper, spinach and parsley.",
+    "source": "https://www.thekitchn.com/penne-arrabbiata-23743787",
     "ingredients": [
       {
         "id": "i1",
-        "name": "spaghetti or penne",
+        "name": "penne",
         "amount": 1,
         "unit": "lb",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "whole peeled tomatoes (28oz can), crushed by hand",
-        "amount": 1,
-        "unit": "can",
+        "name": "crushed tomatoes",
+        "amount": 28,
+        "unit": "oz",
         "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "garlic cloves, thinly sliced",
+        "name": "garlic cloves",
         "amount": 6,
-        "unit": null,
+        "unit": "clove",
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "red bell pepper, diced",
+        "name": "red bell pepper",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "Calabrian chili paste (or 1 tsp crushed red pepper flakes)",
-        "amount": 1,
-        "unit": "tbsp",
+        "name": "Calabrian chili paste",
+        "amount": 2,
+        "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i6",
         "name": "olive oil",
-        "amount": 0.33,
+        "amount": 0.25,
         "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i7",
-        "name": "fresh parsley, chopped",
+        "name": "fresh parsley",
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
@@ -2170,44 +2159,35 @@
       {
         "id": "i10",
         "name": "kosher salt",
-        "amount": 2,
-        "unit": "tsp",
-        "category": "pantry"
-      },
-      {
-        "id": "i11",
-        "name": "black pepper",
-        "amount": 0.5,
+        "amount": 1,
         "unit": "tsp",
         "category": "pantry"
       }
     ],
     "steps": [
-      "Bring a large pot of well-salted water to a boil. Cook pasta 1 minute less than package directions for al dente.",
-      "Meanwhile, heat olive oil in a large skillet over medium-low. Add garlic and chili paste; cook 3–4 minutes, stirring, until garlic is fragrant and just golden — don't let it burn.",
-      "Add the diced bell pepper and cook 4–5 minutes, stirring occasionally, until just softened.",
-      "Add crushed tomatoes with their juices and 1 tsp salt. Simmer 8–10 minutes until thickened, smashing any large pieces.",
-      "Reserve 1 cup pasta water, then drain pasta. Add pasta to the skillet with ½ cup pasta water. Toss vigorously 1–2 minutes over medium heat, adding more pasta water as needed, until the sauce coats every strand.",
-      "Add spinach and toss just until wilted, about 1 minute.",
-      "Off heat, stir in half the parsley and half the cheese. Plate and top with the rest of the parsley, cheese, and a drizzle of olive oil."
+      "Cook the penne in salted water until just shy of al dente. Reserve a cup of pasta water.",
+      "Slice the garlic and dice the red pepper. Warm garlic gently in olive oil until pale gold. Stir in the chile paste, then the pepper. Cook until the pepper softens.",
+      "Add tomatoes and half the salt and simmer uncovered until thick enough to leave a brief trail when stirred, about 12–15 minutes. Taste for heat and salt.",
+      "Toss the penne in the sauce with a splash of pasta water and wilt the spinach in the last minute. Off heat, finish with parsley and grated vegetarian hard cheese."
     ],
     "proteins": [
       {
         "name": "Shrimp (large, peeled)",
         "amount": "1 lb",
-        "instructions": "Sauté shrimp in 1 tbsp olive oil with a clove of garlic 1–2 min per side until pink. Toss with the finished pasta."
+        "instructions": "Pat the peeled shrimp dry. Sauté separately in olive oil with minced garlic and a pinch of salt until pearly and opaque. Serve alongside."
       },
       {
         "name": "Italian sausage, casings removed",
         "amount": "12 oz",
-        "instructions": "Brown sausage in the sauce skillet 6–8 min, breaking up. Add the garlic and chili, then proceed with the sauce."
+        "instructions": "Crumble or slice into a separate skillet and cook to 160°F for pork or beef sausage or 165°F for poultry sausage. Drain and serve alongside."
       },
       {
         "name": "Chickpeas (15oz can), drained",
         "amount": "1 can",
-        "instructions": "For a vegetarian version: toast chickpeas in 1 tbsp olive oil with a pinch of salt 4–5 min until lightly crisp. Toss with pasta."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Simmer the sauce while the pasta cooks."
   },
   {
     "id": "korean-rice-bowls",
@@ -2513,33 +2493,33 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Ramen noodles and a mountain of spring vegetables tossed in a punchy tahini-orange-soy sauce with edamame and sesame. Inspired by The Kitchn's springy noodle stir-fry — bold, glossy, and loaded.",
-    "source": "thekitchn.com",
+    "description": "Charred snap peas, peppers and asparagus stay crisp under a concentrated orange-tahini dressing.",
+    "source": "https://www.thekitchn.com/springy-noodle-stir-fry-recipe-23316765",
     "ingredients": [
       {
         "id": "i1",
-        "name": "ramen or lo mein noodles (10–12 oz)",
+        "name": "plain ramen noodles",
         "amount": 10,
         "unit": "oz",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "snap peas, trimmed",
+        "name": "snap peas",
         "amount": 2,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i3",
-        "name": "asparagus, trimmed and sliced on diagonal into 1-inch pieces",
+        "name": "asparagus",
         "amount": 1,
         "unit": "bunch",
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "red bell pepper, thinly sliced",
+        "name": "red bell pepper",
         "amount": 1,
         "unit": null,
         "category": "produce"
@@ -2553,51 +2533,51 @@
       },
       {
         "id": "i6",
-        "name": "frozen shelled edamame, thawed",
+        "name": "frozen edamame",
         "amount": 1,
         "unit": "cup",
-        "category": "pantry"
+        "category": "produce"
       },
       {
         "id": "i7",
         "name": "tahini",
-        "amount": 0.5,
+        "amount": 0.33,
         "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i8",
-        "name": "fresh orange juice (from 2 oranges)",
-        "amount": 1,
+        "name": "orange juice",
+        "amount": 0.25,
         "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i9",
         "name": "low-sodium soy sauce",
-        "amount": 0.25,
-        "unit": "cup",
+        "amount": 3,
+        "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i10",
-        "name": "fresh ginger, finely grated",
+        "name": "fresh ginger",
         "amount": 1,
         "unit": "tbsp",
         "category": "produce"
       },
       {
         "id": "i11",
-        "name": "garlic cloves, minced",
+        "name": "garlic cloves",
         "amount": 2,
-        "unit": null,
+        "unit": "clove",
         "category": "produce"
       },
       {
         "id": "i12",
-        "name": "sriracha",
-        "amount": 1,
-        "unit": "tbsp",
+        "name": "vegetarian sriracha",
+        "amount": 2,
+        "unit": "tsp",
         "category": "pantry"
       },
       {
@@ -2609,48 +2589,40 @@
       },
       {
         "id": "i14",
-        "name": "toasted sesame seeds",
+        "name": "sesame seeds",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i15",
-        "name": "green onions, sliced",
+        "name": "scallions",
         "amount": 4,
         "unit": null,
         "category": "produce"
-      },
-      {
-        "id": "i16",
-        "name": "kosher salt",
-        "amount": 0.5,
-        "unit": "tsp",
-        "category": "pantry"
       }
     ],
     "steps": [
-      "Bring a large pot of salted water to a boil. Cook noodles per package directions. Reserve ¼ cup pasta water, then drain.",
-      "Whisk together tahini, orange juice, soy sauce, ginger, garlic, and sriracha in a large bowl until smooth. Season with salt. Add edamame and half the vegetables (snap peas, carrots); toss to coat in the sauce.",
-      "Heat neutral oil in a large wok or skillet over medium-high until shimmering. Add remaining vegetables (asparagus, bell pepper) with a pinch of salt. Stir-fry 3–4 minutes until lightly charred and crisp-tender.",
-      "Add drained noodles and the sauce bowl contents to the wok. Toss everything together over medium-high heat 1–2 minutes, adding a splash of reserved pasta water to loosen the sauce into a glossy coat.",
-      "Pile into bowls. Top with sesame seeds, green onions, and extra sriracha to taste."
+      "Cook the ramen without any seasoning packet and prepare the edamame according to its package. Drain both well.",
+      "Whisk tahini, soy sauce, sriracha, grated ginger and minced garlic. Stir in the orange juice a little at a time. If needed, thin with warm water a tablespoon at a time, just until the sauce flows.",
+      "Heat half the oil in a large skillet. Sear the trimmed asparagus and sliced peppers until charred in spots and remove them. Use the remaining oil to quickly char the snap peas and carrots in an uncrowded layer.",
+      "Return the vegetables to the pan and add the edamame and noodles. Turn off the heat and toss with enough sauce to coat. Top with sesame seeds and sliced scallions."
     ],
     "proteins": [
       {
         "name": "Large shrimp (peeled, deveined)",
         "amount": "1 lb",
-        "instructions": "Toss with a pinch of salt and sesame oil. Sear in a hot oiled skillet 1–2 min per side until pink. Add over noodles at the end."
+        "instructions": "Pat the peeled shrimp dry. Sauté separately in olive oil with minced garlic and a pinch of salt until pearly and opaque. Serve alongside."
       },
       {
         "name": "Chicken breast, thinly sliced",
         "amount": "1 lb",
-        "instructions": "Season with salt and a splash of soy sauce. Stir-fry in oiled wok over medium-high 5–6 min until cooked through. Toss with the noodles."
+        "instructions": "Season the chicken with salt and pepper. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Extra-firm tofu, cubed and pressed",
         "amount": "14 oz",
-        "instructions": "Pat dry. Pan-fry in 2 tbsp oil over medium-high 8–10 min, turning until golden on all sides. Toss in with noodles at the end."
+        "instructions": "Pat the tofu dry, cube it and pan-fry separately in neutral oil until golden. Season with salt and serve alongside."
       }
     ]
   },
@@ -7451,7 +7423,7 @@
     "time": 20,
     "servings": 4,
     "leftovers": true,
-    "description": "Soba, peas, basil, and sesame oil make a fast, fragrant noodle dinner.",
+    "description": "Peas and edamame add substance to soba tossed with lemon, sesame and torn basil. A little vegetarian hard cheese rounds out the finish.",
     "source": "https://www.loveandlemons.com/sesame-basil-soba-noodles/",
     "ingredients": [
       {
@@ -7464,47 +7436,54 @@
       {
         "id": "i2",
         "name": "frozen peas",
-        "amount": 2,
-        "unit": "cups",
-        "category": "pantry"
+        "amount": 1,
+        "unit": "cup",
+        "category": "produce"
       },
       {
         "id": "i3",
-        "name": "basil",
+        "name": "frozen edamame",
         "amount": 1,
         "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "soy sauce",
+        "name": "fresh basil",
+        "amount": 0.5,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i5",
+        "name": "low-sodium soy sauce",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i5",
-        "name": "sesame oil",
-        "amount": 1.5,
+        "id": "i6",
+        "name": "toasted sesame oil",
+        "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i6",
+        "id": "i7",
         "name": "vegetarian hard Italian-style cheese",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
       },
       {
-        "id": "i7",
+        "id": "i8",
         "name": "lemon juice",
         "amount": 2,
         "unit": "tbsp",
         "category": "produce"
       },
       {
-        "id": "i8",
+        "id": "i9",
         "name": "sesame seeds",
         "amount": 1,
         "unit": "tbsp",
@@ -7512,25 +7491,25 @@
       }
     ],
     "steps": [
-      "Cook soba according to the package directions, adding peas during the last minute; drain.",
-      "Toss warm noodles and peas with sesame oil, soy sauce, lemon juice, basil, and vegetarian hard cheese.",
-      "Divide into bowls and finish with sesame seeds."
+      "Toast the sesame seeds in a dry skillet until fragrant. Cook and drain the soba according to the package. Prepare the edamame according to its package, adding the peas for the last minute, then drain well.",
+      "Whisk soy sauce, lemon juice and sesame oil. Toss the noodles with the peas, edamame and most of the dressing.",
+      "Tear in basil and add the grated hard cheese and sesame seeds. Taste before adding the remaining dressing."
     ],
     "proteins": [
       {
         "name": "Ginger beef",
         "amount": "12 oz",
-        "instructions": "Sear thin beef strips separately with ginger and soy sauce until cooked to your liking; serve over individual portions."
+        "instructions": "Season the beef with salt and pepper. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Soy chicken",
         "amount": "1 lb",
-        "instructions": "Cook chicken strips separately in a hot oiled skillet with soy sauce until the center reaches 165°F; serve over individual portions."
+        "instructions": "Season the chicken with salt and pepper. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy tofu",
         "amount": "14 oz",
-        "instructions": "Pat firm tofu dry, cube, and pan-fry separately in oil until golden; season with soy sauce and add to individual portions."
+        "instructions": "Pat the tofu dry, cube it and pan-fry separately in neutral oil until golden. Season with salt and serve alongside."
       }
     ]
   },
@@ -7542,15 +7521,15 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Crisp tofu and mushrooms tuck into lettuce cups with a savory sauce.",
-    "source": "classic lettuce-wrap technique; vegetarian adaptation",
+    "description": "Browned tofu and mushrooms go into crisp lettuce cups with lime, scallions and roasted peanuts.",
+    "source": "https://www.bbcgoodfood.com/premium/tofu-lettuce-cups-peanut-lime-dressing",
     "ingredients": [
       {
         "id": "i1",
         "name": "firm tofu",
         "amount": 14,
         "unit": "oz",
-        "category": "dairy"
+        "category": "produce"
       },
       {
         "id": "i2",
@@ -7575,14 +7554,14 @@
       },
       {
         "id": "i5",
-        "name": "green onions",
+        "name": "scallions",
         "amount": 3,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i6",
-        "name": "soy sauce",
+        "name": "low-sodium soy sauce",
         "amount": 3,
         "unit": "tbsp",
         "category": "pantry"
@@ -7596,39 +7575,60 @@
       },
       {
         "id": "i8",
-        "name": "ginger",
+        "name": "fresh ginger",
         "amount": 1,
         "unit": "tbsp",
         "category": "produce"
       },
       {
         "id": "i9",
-        "name": "sesame oil",
-        "amount": 1,
+        "name": "neutral oil",
+        "amount": 2,
         "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "toasted sesame oil",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "lime",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i12",
+        "name": "roasted peanuts",
+        "amount": 0.25,
+        "unit": "cup",
         "category": "pantry"
       }
     ],
     "steps": [
-      "Pat tofu dry and crumble it; finely chop mushrooms, carrots, and scallions.",
-      "Brown tofu and mushrooms in sesame oil, then add carrots and ginger.",
-      "Stir in soy sauce and vinegar; spoon into washed lettuce leaves and top with scallions."
+      "Pat the tofu very dry and crumble it. Finely dice the mushrooms and carrots. Separate and dry the lettuce leaves.",
+      "Heat half the neutral oil in a wide skillet. Spread the tofu out and cook without stirring until it browns on the underside, then turn and brown it in spots. Transfer to a plate. Brown the mushrooms in the remaining oil, then briefly stir in carrots and grated ginger.",
+      "Return the tofu and stir in soy sauce and vinegar. Toss until the liquid clings to the filling. Off heat, add sesame oil and a squeeze of lime. Fill the lettuce cups and finish with scallions and chopped peanuts."
     ],
     "proteins": [
       {
         "name": "Ginger beef",
         "amount": "12 oz",
-        "instructions": "Sear thin beef strips separately with ginger and soy sauce until cooked to your liking; serve over individual portions."
+        "instructions": "Season the beef with salt and pepper. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Soy chicken",
         "amount": "1 lb",
-        "instructions": "Cook chicken strips separately in a hot oiled skillet with soy sauce until the center reaches 165°F; serve over individual portions."
+        "instructions": "Season the chicken with salt and pepper. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy tofu",
         "amount": "14 oz",
-        "instructions": "Pat firm tofu dry, cube, and pan-fry separately in oil until golden; season with soy sauce and add to individual portions."
+        "instructions": "Pat the tofu dry, cube it and pan-fry separately in neutral oil until golden. Season with salt and serve alongside."
       }
     ]
   },
@@ -7731,8 +7731,8 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Broccoli and sharp cheddar make a creamy, comforting bowl.",
-    "source": "classic broccoli cheddar soup technique",
+    "description": "Sharp cheddar melts into a creamy broccoli broth, with a little Dijon and plenty of tender broccoli pieces.",
+    "source": "https://cookieandkate.com/broccoli-cheese-soup-recipe/",
     "ingredients": [
       {
         "id": "i1",
@@ -7743,7 +7743,7 @@
       },
       {
         "id": "i2",
-        "name": "onion",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
@@ -7757,67 +7757,88 @@
       },
       {
         "id": "i4",
-        "name": "butter",
+        "name": "unsalted butter",
         "amount": 3,
         "unit": "tbsp",
         "category": "dairy"
       },
       {
         "id": "i5",
-        "name": "flour",
+        "name": "all-purpose flour",
         "amount": 3,
         "unit": "tbsp",
-        "category": "grains"
+        "category": "pantry"
       },
       {
         "id": "i6",
         "name": "vegetable broth",
         "amount": 3,
-        "unit": "cups",
+        "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i7",
-        "name": "milk",
+        "name": "whole milk",
         "amount": 2,
-        "unit": "cups",
+        "unit": "cup",
         "category": "dairy"
       },
       {
         "id": "i8",
-        "name": "cheddar",
+        "name": "sharp vegetarian cheddar",
         "amount": 2,
-        "unit": "cups",
+        "unit": "cup",
         "category": "dairy"
       },
       {
         "id": "i9",
+        "name": "Dijon mustard",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "black pepper",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i12",
         "name": "bread",
         "amount": 4,
-        "unit": "slices",
+        "unit": "slice",
         "category": "grains"
       }
     ],
     "steps": [
-      "Soften onion and carrots in butter, then stir in flour for 1 minute.",
-      "Gradually whisk in broth and milk; add chopped broccoli and simmer until tender.",
-      "Turn off heat and stir in cheddar until melted; serve with bread."
+      "Chop the broccoli and finely dice the onion and carrots. Soften the onion and carrots in butter with half the salt. Stir in the flour and cook for 1 minute.",
+      "Whisk in broth gradually, then the milk. Add the broccoli and gently simmer until the stems are tender. Mash or briefly blend a small portion if you prefer a thicker soup.",
+      "Off heat, stir in mustard and grated cheddar by handfuls until smooth. Taste before adding more salt, then finish with black pepper and toasted bread."
     ],
     "proteins": [
       {
         "name": "Seared beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and pepper; cook separately in a hot skillet until done to your liking and serve alongside."
+        "instructions": "Season the beef with salt and pepper. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Paprika chicken",
         "amount": "1 lb",
-        "instructions": "Season chicken strips with paprika and salt; cook separately in a skillet until the center reaches 165°F, then serve alongside."
+        "instructions": "Season the chicken with salt and pepper. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy chickpeas",
         "amount": "1 can",
-        "instructions": "Drain and dry chickpeas; pan-fry separately with olive oil and paprika until crisp, then serve on top."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
     ]
   },
@@ -7921,88 +7942,110 @@
     "time": 30,
     "servings": 4,
     "leftovers": true,
-    "description": "A creamy vegetable filling bakes beneath a golden puff pastry lid.",
-    "source": "classic vegetable pot pie technique",
+    "description": "A thyme-scented vegetable and white bean filling bubbles under a crisp puff pastry lid.",
+    "source": "https://www.thekitchn.com/vegetarian-skillet-pot-pie-22995387",
     "ingredients": [
       {
         "id": "i1",
         "name": "frozen mixed vegetables",
         "amount": 4,
-        "unit": "cups",
-        "category": "pantry"
+        "unit": "cup",
+        "category": "produce"
       },
       {
         "id": "i2",
-        "name": "onion",
+        "name": "canned cannellini beans",
+        "amount": 1,
+        "unit": "can",
+        "category": "pantry"
+      },
+      {
+        "id": "i3",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
-        "id": "i3",
-        "name": "butter",
+        "id": "i4",
+        "name": "unsalted butter",
         "amount": 3,
         "unit": "tbsp",
         "category": "dairy"
       },
       {
-        "id": "i4",
-        "name": "flour",
+        "id": "i5",
+        "name": "all-purpose flour",
         "amount": 3,
         "unit": "tbsp",
-        "category": "grains"
-      },
-      {
-        "id": "i5",
-        "name": "vegetable broth",
-        "amount": 1.5,
-        "unit": "cups",
         "category": "pantry"
       },
       {
         "id": "i6",
-        "name": "milk",
+        "name": "vegetable broth",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "whole milk",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
       },
       {
-        "id": "i7",
+        "id": "i8",
         "name": "puff pastry",
         "amount": 1,
         "unit": "sheet",
         "category": "grains"
       },
       {
-        "id": "i8",
+        "id": "i9",
         "name": "dried thyme",
         "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "kosher salt",
+        "amount": 0.75,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "black pepper",
+        "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       }
     ],
     "steps": [
-      "Heat the oven to 425°F; soften diced onion in butter in an oven-safe skillet.",
-      "Stir in flour, then gradually add broth and milk; simmer with vegetables and thyme until thick.",
-      "Cover with thawed pastry, cut a vent, and bake until deeply golden, about 25 minutes."
+      "Thaw the pastry as directed. Heat the oven to 425°F. Soften diced onion in butter in an oven-safe skillet with half the salt.",
+      "Stir in the flour and thyme for 1 minute. Gradually whisk in broth and milk. Add the frozen vegetables and drained white beans and simmer until hot and thick enough to coat a spoon. Taste for salt and pepper.",
+      "Lay the cold, pliable pastry over the hot filling and cut several steam vents. Bake on a rimmed sheet until the pastry is deeply golden and the filling bubbles at the vents, about 22–28 minutes. Rest for 5 minutes."
     ],
     "proteins": [
       {
         "name": "Seared beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and pepper; cook separately in a hot skillet until done to your liking and serve alongside."
+        "instructions": "Season the beef with salt and pepper. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Paprika chicken",
         "amount": "1 lb",
-        "instructions": "Season chicken strips with paprika and salt; cook separately in a skillet until the center reaches 165°F, then serve alongside."
+        "instructions": "Season the chicken with salt and pepper. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy chickpeas",
         "amount": "1 can",
-        "instructions": "Drain and dry chickpeas; pan-fry separately with olive oil and paprika until crisp, then serve on top."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Thaw the pastry according to its package. Allow about 25 minutes to bake after the filling is ready."
   },
   {
     "id": "black-bean-burgers",
@@ -8231,8 +8274,8 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Sweet seared cabbage and creamy beans become a filling one-pan supper.",
-    "source": "classic Mediterranean cabbage-and-bean technique",
+    "description": "Deeply seared cabbage and creamy white beans share a smoky, lemony pan sauce over crisp toast.",
+    "source": "https://boroughchef.com/2024/03/19/charred-cabbage-with-lemon-capers-white-bean-puree/",
     "ingredients": [
       {
         "id": "i1",
@@ -8245,21 +8288,21 @@
         "id": "i2",
         "name": "canned cannellini beans",
         "amount": 2,
-        "unit": "cans",
+        "unit": "can",
         "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "onion",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "garlic",
+        "name": "garlic cloves",
         "amount": 3,
-        "unit": "cloves",
+        "unit": "clove",
         "category": "produce"
       },
       {
@@ -8285,32 +8328,39 @@
       },
       {
         "id": "i8",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
         "name": "bread",
         "amount": 4,
-        "unit": "slices",
+        "unit": "slice",
         "category": "grains"
       }
     ],
     "steps": [
-      "Cut cabbage into thin ribbons and sear in olive oil until browned at the edges.",
-      "Add onion and garlic; cook until soft, then stir in paprika and drained beans.",
-      "Warm beans through, finish with lemon juice, and serve over toasted bread."
+      "Cut the cabbage into thick ribbons. Heat 1 tablespoon oil in a wide skillet and sear half the cabbage, leaving it undisturbed until it browns in spots. Turn, then transfer to a plate and repeat with the next tablespoon oil and remaining cabbage.",
+      "Soften diced onion in the remaining oil. Add minced garlic and paprika, then add the drained beans and ⅓ cup water. Scrape up the browned bits and crush a few beans to give the pan juices body.",
+      "Return the cabbage and cook until tender-crisp and coated. Finish off heat with lemon and salt. Serve over crisp toast."
     ],
     "proteins": [
       {
         "name": "Lemon beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and oregano; sear separately in a hot skillet until cooked to your liking, then finish with lemon."
+        "instructions": "Season the beef with salt and pepper. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Lemon chicken",
         "amount": "1 lb",
-        "instructions": "Season chicken strips with salt and oregano; cook separately until the center reaches 165°F, then squeeze lemon over them."
+        "instructions": "Season the chicken with salt and pepper. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy chickpeas",
         "amount": "1 can",
-        "instructions": "Drain and dry chickpeas; fry separately in olive oil with paprika until crisp, then spoon over individual portions."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
     ]
   },
@@ -8322,28 +8372,28 @@
     "time": 20,
     "servings": 4,
     "leftovers": true,
-    "description": "Large butter beans simmer in garlic tomato sauce and pile onto toast.",
-    "source": "classic Mediterranean butter-bean skillet technique",
+    "description": "Creamy butter beans sit in a garlicky tomato sauce thick enough to mound on crisp toast.",
+    "source": "https://www.foodnetwork.com/recipes/roasted-tomato-and-butter-bean-toasts-9842896",
     "ingredients": [
       {
         "id": "i1",
         "name": "canned butter beans",
         "amount": 2,
-        "unit": "cans",
+        "unit": "can",
         "category": "pantry"
       },
       {
         "id": "i2",
         "name": "crushed tomatoes",
-        "amount": 1,
-        "unit": "can",
+        "amount": 14,
+        "unit": "oz",
         "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "garlic",
+        "name": "garlic cloves",
         "amount": 4,
-        "unit": "cloves",
+        "unit": "clove",
         "category": "produce"
       },
       {
@@ -8356,22 +8406,22 @@
       {
         "id": "i5",
         "name": "red pepper flakes",
-        "amount": 0.5,
+        "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i6",
-        "name": "spinach",
+        "name": "baby spinach",
         "amount": 3,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i7",
         "name": "bread",
         "amount": 4,
-        "unit": "slices",
+        "unit": "slice",
         "category": "grains"
       },
       {
@@ -8380,28 +8430,42 @@
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
+      },
+      {
+        "id": "i9",
+        "name": "balsamic vinegar",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Warm garlic and chili flakes in olive oil; add tomatoes and simmer for 10 minutes.",
-      "Stir in drained butter beans and spinach until beans are hot and greens wilt.",
-      "Toast bread, spoon beans over it, and finish with vegetarian hard cheese."
+      "Slice the garlic and cook it gently in oil until pale gold. Add pepper flakes, tomatoes and half the salt. Simmer uncovered until the sauce thickens and briefly holds a trail when stirred.",
+      "Stir in drained butter beans. Crush a few against the skillet and simmer until the sauce clings to the beans and no watery liquid collects around them. Wilt in the spinach.",
+      "Toast the bread until crisp. Taste the bean mixture with a little balsamic and salt. Spoon onto the toast and finish with grated vegetarian hard cheese."
     ],
     "proteins": [
       {
         "name": "Lemon beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and oregano; sear separately in a hot skillet until cooked to your liking, then finish with lemon."
+        "instructions": "Season the beef with salt and pepper. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Lemon chicken",
         "amount": "1 lb",
-        "instructions": "Season chicken strips with salt and oregano; cook separately until the center reaches 165°F, then squeeze lemon over them."
+        "instructions": "Season the chicken with salt and pepper. Cook in a separate oiled skillet to 165°F, then slice and serve alongside."
       },
       {
         "name": "Crispy chickpeas",
         "amount": "1 can",
-        "instructions": "Drain and dry chickpeas; fry separately in olive oil with paprika until crisp, then spoon over individual portions."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
     ]
   },
@@ -8504,7 +8568,7 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Roasted broccoli and pepper meet spinach pasta in a light balsamic sauce.",
+    "description": "Roasted broccoli and red pepper meet garlicky spinach pasta with just enough balsamic to brighten the sauce.",
     "source": "https://cookieandkate.com/spinach-pasta-recipe/",
     "ingredients": [
       {
@@ -8530,7 +8594,7 @@
       },
       {
         "id": "i4",
-        "name": "spinach",
+        "name": "baby spinach",
         "amount": 5,
         "unit": "oz",
         "category": "produce"
@@ -8551,9 +8615,9 @@
       },
       {
         "id": "i7",
-        "name": "garlic",
+        "name": "garlic cloves",
         "amount": 3,
-        "unit": "cloves",
+        "unit": "clove",
         "category": "produce"
       },
       {
@@ -8562,30 +8626,38 @@
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
+      },
+      {
+        "id": "i9",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Heat the oven to 425°F; toss broccoli and pepper with oil and roast until browned, about 20 minutes.",
-      "Cook spaghetti, reserving 1 cup pasta water; wilt spinach and garlic in a skillet.",
-      "Toss pasta, roasted vegetables, balsamic vinegar, and enough pasta water to coat; finish with vegetarian hard cheese."
+      "Heat the oven to 425°F. Toss small broccoli florets and sliced pepper with 2 tablespoons oil and a pinch of salt. Roast in an uncrowded layer until browned, about 20 minutes.",
+      "Cook the pasta until just shy of al dente. Save a cup of its water. Soften minced garlic in the remaining oil and wilt the spinach.",
+      "Add spaghetti and roasted vegetables to the skillet with ¼ cup pasta water. Toss until evenly coated, adding water by the splash. Off heat, start with 1 tablespoon balsamic, then taste before adding more. Finish with grated vegetarian hard cheese."
     ],
     "proteins": [
       {
         "name": "Seared beef",
         "amount": "12 oz",
-        "instructions": "Season thin beef strips with salt and pepper; sear separately in a hot skillet until cooked to your liking, then serve over individual portions."
+        "instructions": "Season the beef with salt and pepper. Sear in a separately oiled skillet to 145°F, rest 3 minutes, and serve alongside."
       },
       {
         "name": "Garlic shrimp",
         "amount": "1 lb",
-        "instructions": "Sauté peeled shrimp separately in olive oil with garlic until opaque and 145°F; add to individual portions."
+        "instructions": "Pat the peeled shrimp dry. Sauté separately in olive oil with minced garlic and a pinch of salt until pearly and opaque. Serve alongside."
       },
       {
         "name": "Crispy white beans",
         "amount": "1 can",
-        "instructions": "Drain and dry white beans; pan-fry separately in olive oil until golden, season, and spoon over individual portions."
+        "instructions": "Drain and dry the legumes. Pan-fry separately in olive oil until golden and crisp, about 6–8 minutes. Season with salt and serve alongside."
       }
-    ]
+    ],
+    "timingNote": "Roast the vegetables while the pasta cooks."
   },
   {
     "id": "general-tsos-tofu",
