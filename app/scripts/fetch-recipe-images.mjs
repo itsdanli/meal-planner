@@ -31,8 +31,9 @@ async function query(params) {
     };
   }).filter(Boolean);
 }
-const usable = c => c.mime === 'image/jpeg' && c.width >= 800 && c.width >= c.height && allowed.test(c.license);
-const search = words => query({ generator: 'search', gsrsearch: `${words} filetype:bitmap`, gsrnamespace: '6', gsrlimit: '20' }).then(found => found.filter(usable));
+const usable = c => c.mime === 'image/jpeg' && c.width >= 800 && allowed.test(c.license);
+const search = words => query({ generator: 'search', gsrsearch: `${words} filetype:bitmap`, gsrnamespace: '6', gsrlimit: '20' })
+  .then(found => found.filter(candidate => usable(candidate) && candidate.width >= candidate.height));
 
 const manifest = existsSync(manifestPath) ? JSON.parse(readFileSync(manifestPath, 'utf8')) : {};
 const recipes = ['recipes.json', 'daytime-recipes.json', 'daytime-recipe-expansion.json', 'cocktails.json', 'smoker-recipes.json', 'smoothies.json']

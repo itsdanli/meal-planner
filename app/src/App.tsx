@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { planningRecipes, recipes as libraryRecipes } from './data';
 import { calculateGroceries, groceryIngredientName } from './grocery';
-import { createSamplePlanner, loadPlanner, savePlanner } from './storage';
-import type { GroceryItem, Meal, MealType, PantryEntry, PlannerState, Recipe } from './types';
+import { createSamplePlanner, loadGroceryRecipes, loadPlanner, savePlanner } from './storage';
+import type { GroceryItem, GroceryRecipe, Meal, MealType, PantryEntry, PlannerState, Recipe } from './types';
 import './styles.css';
 import PantryUnit from './PantryUnit';
 import SelectionTabs from './SelectionTabs';
@@ -99,7 +99,8 @@ export default function App(props: PlannerProps) {
   const rememberTrigger = () => { modalTrigger.current = document.activeElement as HTMLElement | null; };
   const openDetail = (entry: LibraryEntry, meal?: Meal) => { rememberTrigger(); setDetailMealId(meal?.id ?? null); setDetailServings(meal?.servings ?? entry.recipe?.servings ?? 4); setDetailProtein(meal?.proteinIndex); setDetail(entry); };
   const boughtKey = `wmp.bought:${props.account ?? 'local'}:${state.weekOf}`;
-  const requirementsKey = JSON.stringify(state.meals);
+  const groceryRecipes = state.groceryRecipes ?? [];
+  const requirementsKey = JSON.stringify([...state.meals, ...groceryRecipes]);
   const [bought, setBought] = useState<string[]>([]);
   useEffect(() => { try { const saved = JSON.parse(localStorage.getItem(boughtKey) ?? 'null'); setBought(saved?.requirements === requirementsKey && Array.isArray(saved.items) ? saved.items.filter((id: unknown) => typeof id === 'string') : []); } catch { setBought([]); } }, [boughtKey, requirementsKey]);
   const markBought = (id: string, checked: boolean) => {
@@ -152,7 +153,7 @@ export default function App(props: PlannerProps) {
     document.body.style.overflow = 'hidden';
     return () => { document.removeEventListener('keydown', handleKey); document.body.style.overflow = previousOverflow; if (shell) shell.inert = false; if (previous?.isConnected) previous.focus(); modalTrigger.current = null; };
   }, [modalOpen]);
-  const groceries = useMemo(() => calculateGroceries(recipes, state.meals, state.pantry), [state]);
+  const groceries = useMemo(() => calculateGroceries(recipes, [...state.meals, ...(state.groceryRecipes ?? [])], state.pantry), [state]);
   const needed = groceries.filter(i => i.status === 'needed');
   const review = groceries.filter(i => i.status === 'review');
   const covered = groceries.filter(i => i.status === 'covered');
@@ -183,6 +184,18 @@ export default function App(props: PlannerProps) {
   const planFromFavorites = (list: Recipe[]) => { changeWithUndo('Planned meals from favorites.', s => ({ ...s, pantry: clearConfirmation(s.pantry), meals: pickRandomRecipes(list, 3, s.meals.map(m => m.recipeId)).map(r => ({ id: uid(), recipeId: r.id, servings: tonightServings, recipeSnapshot: structuredClone(r) })) })); setView('week'); };
   const openPicker = (mode: 'pantry' | 'all', mealId: string | null = null) => { rememberTrigger(); setReplacing(mealId); setReadyOnly(false); setSearch(''); setPickerMode(suggestions.length ? mode : 'all'); setSuggestionFilter('all'); setPicker(true); };
   const clearConfirmation = (pantry: PantryEntry[]) => pantry.map(p => ({ ...p, confirmedEnough: false }));
+  const addGroceryRecipes = (list: Recipe[]) => {
+    const additions = list.map(recipe => ({ id: uid(), recipeId: recipe.id, recipeSnapshot: recipe, servings: recipe.servings }));
+    changeWithUndo(`Added ${additions.length} ${additions.length === 1 ? 'recipe' : 'recipes'} to groceries.`, previous => {
+      const current = previous.groceryRecipes ?? [];
+      const existingIds = new Set(current.map(item => item.recipeId));
+      return { ...previous, pantry: clearConfirmation(previous.pantry),
+        groceryRecipes: [...current, ...additions.filter(item => !existingIds.has(item.recipeId))] };
+    });
+    setView('groceries');
+  };
+  const updateGroceryRecipes = (change: (list: GroceryRecipe[]) => GroceryRecipe[]) => (previous: PlannerState) =>
+    ({ ...previous, pantry: clearConfirmation(previous.pantry), groceryRecipes: change(previous.groceryRecipes ?? []) });
   const updateMeal = (id: string, changes: Partial<Meal>) => setState(s => ({ ...s, pantry: clearConfirmation(s.pantry), meals: s.meals.map(m => m.id === id ? { ...m, ...changes } : m) }));
   const updatePantry = (id: string, changes: Partial<PantryEntry>) => setState(s => ({ ...s, pantry: s.pantry.map(p => p.id === id ? { ...p, ...changes, updatedAt: new Date().toISOString() } : p) }));
   const addPantry = (name: string) => {
@@ -207,17 +220,25 @@ export default function App(props: PlannerProps) {
     if (!date) return;
     const week = normalizeWeek(date);
     if (cloud) { if (leaveEdits()) props.onWeekChange?.(week); }
-    else setState(previous => ({ ...previous, weekOf: week, pantry: clearConfirmation(previous.pantry) }));
+    else if (week !== state.weekOf) {
+      const savedGroceryRecipes = loadGroceryRecipes(week);
+      setState(previous => ({ ...previous, weekOf: week, groceryRecipes: savedGroceryRecipes, pantry: clearConfirmation(previous.pantry) }));
+    }
   };
   const shiftWeek = (days: number) => { const date = new Date(`${state.weekOf}T12:00:00`); date.setDate(date.getDate() + days); changeWeek(`${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}-${String(date.getDate()).padStart(2, '0')}`); };
   const weekEnd = new Date(`${state.weekOf}T12:00:00`); weekEnd.setDate(weekEnd.getDate() + 6);
   const weekRange = `${new Date(`${state.weekOf}T12:00:00`).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}–${weekEnd.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' })}`;
   const currentWeek = normalizeWeek(new Date());
-  const chooseIngredient = (name: string, choice: string) => changeWithUndo(`Chose ${choice} for ${name}.`, previous => ({ ...previous, pantry: clearConfirmation(previous.pantry), meals: previous.meals.map(meal => {
-    const recipe = meal.recipeSnapshot ?? recipes.find(item => item.id === meal.recipeId);
-    if (!recipe) return meal;
-    return { ...meal, recipeSnapshot: { ...recipe, ingredients: recipe.ingredients.map(item => groceryIngredientName(item.name) === name ? { ...item, name: choice } : item) } };
-  }) }));
+  const chooseIngredient = (name: string, choice: string) => {
+    const reviseRecipe = (recipe: Recipe) => ({ ...recipe, ingredients: recipe.ingredients.map(item => groceryIngredientName(item.name) === name ? { ...item, name: choice } : item) });
+    changeWithUndo(`Chose ${choice} for ${name}.`, previous => ({ ...previous, pantry: clearConfirmation(previous.pantry),
+      meals: previous.meals.map(meal => {
+        const recipe = meal.recipeSnapshot ?? recipes.find(item => item.id === meal.recipeId);
+        return recipe ? { ...meal, recipeSnapshot: reviseRecipe(recipe) } : meal;
+      }),
+      groceryRecipes: previous.groceryRecipes?.map(item => ({ ...item, recipeSnapshot: reviseRecipe(item.recipeSnapshot) })),
+    }));
+  };
   const dateLabel = new Date(`${state.weekOf}T12:00:00`).toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
   const exportList = () => { const text = [`WMP — Week of ${dateLabel}`, '', ...selected.map(({ meal, recipe }) => `${recipe.name} · ${meal.servings} servings`), '', 'GROCERIES', ...groceries.map(i => `${i.status === 'covered' ? '[covered]' : '[ ]'} ${i.name}: ${amount(i.shortage)} ${i.unit} ${i.status === 'review' ? '(review needed)' : ''}`)].join('\n'); const url = URL.createObjectURL(new Blob([text], { type: 'text/plain' })); const a = document.createElement('a'); a.href = url; a.download = `wmp-${state.weekOf}.txt`; a.click(); URL.revokeObjectURL(url); };
   const shoppingItems = useMemo(() => buildShoppingList(groceries), [groceries]);
@@ -334,7 +355,7 @@ export default function App(props: PlannerProps) {
           <div className="suggestions"><CookTonight recipes={dinnerRecipes} pantry={state.pantry} servings={tonightServings} onServings={setTonightServings} onAdd={addRecipe} onPantry={() => setView('pantry')} compact onSeeAll={() => setView('tonight')} /></div>
         </>}
         {view === 'tonight' && <CookTonight recipes={dinnerRecipes} pantry={state.pantry} servings={tonightServings} onServings={setTonightServings} onAdd={addRecipe} onPantry={() => setView('pantry')} />}
-        {view === 'recipes' && <RecipeBrowser recipes={planningRecipes} disliked={disliked} preferencesSaving={props.preferencesSaving} onSetDisliked={(entry, value) => value ? dislikeRecipe(entry) : restoreRecipe(entry.id)} plannedIds={state.meals.map(m => m.recipeId)} favorites={props.favorites} onToggleFavorite={props.onToggleFavorite} onOpen={openDetail} onAdd={addRecipe} onPlanFavorites={planFromFavorites} />}
+        {view === 'recipes' && <RecipeBrowser key={state.weekOf} recipes={planningRecipes} disliked={disliked} preferencesSaving={props.preferencesSaving} onSetDisliked={(entry, value) => value ? dislikeRecipe(entry) : restoreRecipe(entry.id)} plannedIds={state.meals.map(m => m.recipeId)} favorites={props.favorites} onToggleFavorite={props.onToggleFavorite} onOpen={openDetail} onAdd={addRecipe} onPlanFavorites={planFromFavorites} groceryRecipeIds={groceryRecipes.map(item => item.recipeId)} onAddGroceries={addGroceryRecipes} />}
         {view === 'pantry' && <section>
           <div className="section-heading"><h2>What’s in your kitchen?</h2><button className="button secondary compact" onClick={() => setView('tonight')}>Cook tonight</button></div>
           <p className="section-note">Optional: tag the ingredients you have. Amounts can wait until you plan your meals.</p>
@@ -356,10 +377,20 @@ export default function App(props: PlannerProps) {
 
         </section>}
         {view === 'groceries' && <section>
-          {!groceries.length && <div className="empty-state">No meals planned yet.<br /><button className="button primary" onClick={() => { setView('week'); openPicker('pantry'); }}>Add a meal</button></div>}
-          <p className="section-note">For all {selected.length} planned meals · Already have confirms coverage for this plan only. Bought tracks this shopping trip and never changes pantry inventory.</p>
+          {!groceries.length && <div className="empty-state">No ingredients on this week’s list.<br /><button className="button primary" onClick={() => { setView('week'); openPicker('pantry'); }}>Add a meal</button></div>}
+          <div className="section-heading"><h2>Recipes added for shopping</h2><button className="button secondary compact" onClick={() => setView('recipes')}>Browse recipes</button></div>
+          {groceryRecipes.length > 0 && <ul className="grocery-recipes">{groceryRecipes.map(item => <li key={item.id}>
+            <strong>{item.recipeSnapshot.name}</strong>
+            <label>Servings <select value={item.servings} aria-label={`Servings for ${item.recipeSnapshot.name}`} onChange={e => {
+              const servings = Number(e.target.value);
+              setState(updateGroceryRecipes(list => list.map(recipe => recipe.id === item.id ? { ...recipe, servings } : recipe)));
+            }}>{Array.from({ length: 24 }, (_, i) => <option key={i + 1} value={i + 1}>{i + 1}</option>)}</select></label>
+            <button className="text-button muted" aria-label={`Remove ${item.recipeSnapshot.name} from groceries`} onClick={() => changeWithUndo(`Removed ${item.recipeSnapshot.name} from groceries.`,
+              updateGroceryRecipes(list => list.filter(recipe => recipe.id !== item.id)))}>Remove</button>
+          </li>)}</ul>}
+          <p className="section-note">Includes your planned meals and recipes added for shopping. Already have confirms coverage for this plan only. Bought tracks this shopping trip.</p>
           {groceryGroups.map(({ category, items }) => <section className="grocery-group" key={category}><h2>{category}</h2><div className="grocery-list">{[...new Set(items.map(item => item.name))].map(name => <div className="ingredient-group" key={name}><h3>{name}</h3>{ingredientOptions(name).length > 1 && <label>Choose ingredient <select aria-label={`Choose ingredient for ${name}`} value="" onChange={e => chooseIngredient(name, e.target.value)}><option value="" disabled>Choose one…</option>{ingredientOptions(name).map(choice => <option key={choice} value={choice}>{choice}</option>)}</select></label>}{items.filter(item => item.name === name).map(item => <article className={`grocery-item ${item.status} ${bought.includes(item.id) ? 'bought' : ''}`} key={item.id}>
-            <div className="grocery-name"><details><summary>Meal breakdown · {item.meals.length} {item.meals.length === 1 ? 'meal' : 'meals'}</summary><ul>{item.contributions?.map((source, index) => <li key={index}>{source.recipe}: {amount(source.amount)} {source.unit} {source.name}</li>)}</ul></details>
+            <div className="grocery-name"><details><summary>Recipe breakdown · {item.meals.length} {item.meals.length === 1 ? 'recipe' : 'recipes'}</summary><ul>{item.contributions?.map((source, index) => <li key={index}>{source.recipe}: {amount(source.amount)} {source.unit} {source.name}</li>)}</ul></details>
             {item.status === 'review' && <details className="amount-review"><summary>Check amount</summary>{item.reasons.map(reason => <p key={reason}>{reason}</p>)}{state.pantry.some(entry => entry.status !== 'out' && sameIngredient(entry.name, item.name)) && <p>You have {item.name} saved. Confirm you have {amount(item.needed)} {item.unit} for this plan.</p>}</details>}</div>
             <div className="grocery-quantity">{amount(item.status === 'covered' ? item.needed : item.shortage)} {item.unit || 'total'}<small>{item.status === 'covered' ? 'Covered for this plan' : item.covered > 0 ? `${amount(item.covered)} ${item.unit} from pantry` : 'Need to buy'}</small></div>
             <div className="shopping-actions"><label><input type="checkbox" aria-label={`Already have enough ${item.name} ${item.unit} for this plan`} checked={item.status === 'covered'} onChange={e => setHave(item, e.target.checked)} /> Already have</label><label><input type="checkbox" aria-label={`Bought ${item.name} ${item.unit}`} checked={bought.includes(item.id)} onChange={e => markBought(item.id, e.target.checked)} /> Bought</label></div>
@@ -413,7 +444,7 @@ export default function App(props: PlannerProps) {
         <button autoFocus className="close-button" aria-label="Close recipe" onClick={() => setDetail(null)}>×</button>
       </div></div>
       {props.preferenceError && <p className="cloud-notice" role="alert">{props.preferenceError}</p>}
-      {image && <figure className="detail-photo"><img src={image.url} alt="" /><figcaption>Photo of a similar dish: <a href={image.sourceUrl} target="_blank" rel="noreferrer">{image.author}, {image.license}, Wikimedia Commons</a></figcaption></figure>}
+      {image && <figure className="detail-photo"><img src={image.url} alt="" /><figcaption>Similar dish photographed by <a href={image.sourceUrl} target="_blank" rel="noreferrer">{image.author} on Wikimedia Commons</a>{image.license && <> · {image.licenseUrl ? <a href={image.licenseUrl} target="_blank" rel="noreferrer">{image.license}</a> : image.license}</>}</figcaption></figure>}
       <p>{detail.recipe ? `${detail.recipe.time} min${detail.recipe.timingNote ? ' active' : ''} · Serves ${servings}` : detail.facts.join(' · ')}</p>
       {typeof detail.recipe?.timingNote === 'string' && <p>{detail.recipe.timingNote}</p>}
       {detail.recipe && <div className="detail-quantities"><label>Servings <select aria-label="Recipe servings" value={servings} onChange={e => planned ? updateMeal(planned.meal.id, { servings: Number(e.target.value) }) : setDetailServings(Number(e.target.value))}>{Array.from({ length: 24 }, (_, i) => <option key={i + 1} value={i + 1}>{i + 1}</option>)}</select></label>
@@ -422,7 +453,7 @@ export default function App(props: PlannerProps) {
       <h3>Ingredients</h3><ul>{detail.ingredients.map(i => <li key={i.id}>{amount(i.amount === null ? null : i.amount * scale)} {i.unit} {i.name}</li>)}{protein && <li>{scaledProteinAmount(protein.amount, scale)} {protein.name}</li>}</ul>
       <h3>Method</h3>{detail.recipe && scale !== 1 && <p className="quantity-note">Ingredients above use {servings} servings. Amounts mentioned in these original method steps and protein instructions are for {detail.recipe.servings} servings; multiply ingredient amounts by {amount(scale)}. Keep cooking temperatures unchanged and check doneness.</p>}{protein && <p>{protein.instructions}</p>}<ol>{detail.steps.map((step, i) => <li key={i}>{step}</li>)}</ol>
       {(!detail.recipe ? detail.sections : []).map(group => <div key={group.title}><h3>{group.title}</h3><ul>{group.lines.map((line, i) => <li key={i}>{line}</li>)}</ul></div>)}
-      {typeof detail.recipe?.source === 'string' && detail.recipe.source.startsWith('https://') && <p><a href={detail.recipe.source} target="_blank" rel="noreferrer">Published recipe source</a></p>}
+      {(detail.recipe?.source ?? detail.source)?.startsWith('https://') && <p><a href={detail.recipe?.source ?? detail.source} target="_blank" rel="noreferrer">{detail.groceryRecipe ? 'Method reference' : 'Published recipe source'}</a></p>}
     </section></div>; })()}
     {resetConfirm && <div className="modal-backdrop no-print"><section className="modal small-modal" role="dialog" aria-modal="true" aria-labelledby="reset-title"><h2 id="reset-title">Reset sample data?</h2><p>This replaces the plan and pantry saved in this browser with the sample data.</p><div className="bottom-action"><button autoFocus className="button secondary" onClick={() => setResetConfirm(false)}>Cancel</button><button className="button primary" onClick={() => { setState(createSamplePlanner()); setResetConfirm(false); }}>Reset</button></div></section></div>}
     <RecipeSheet ref={sheetRef} weekLabel={dateLabel} meals={selected} sides={sheetSides} />

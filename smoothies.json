@@ -13,13 +13,13 @@
       "dairy-free"
     ],
     "ingredients": [
-      { "id": "i1", "name": "frozen banana", "amount": 1, "unit": null },
-      { "id": "i2", "name": "fresh spinach", "amount": 2, "unit": "cups" },
-      { "id": "i3", "name": "unsweetened almond milk", "amount": 1, "unit": "cup" },
-      { "id": "i4", "name": "frozen mango chunks", "amount": 0.5, "unit": "cup" },
-      { "id": "i5", "name": "fresh ginger, grated", "amount": 0.5, "unit": "tsp" },
-      { "id": "i6", "name": "hemp seeds (optional)", "amount": 1, "unit": "tbsp" },
-      { "id": "i7", "name": "maple syrup (optional)", "amount": 1, "unit": "tsp" }
+      { "id": "i1", "name": "frozen banana", "amount": 1, "unit": null, "category": "frozen" },
+      { "id": "i2", "name": "fresh spinach", "amount": 2, "unit": "cups", "category": "produce", "shoppingName": "spinach" },
+      { "id": "i3", "name": "unsweetened almond milk", "amount": 1, "unit": "cup", "category": "pantry" },
+      { "id": "i4", "name": "frozen mango chunks", "amount": 0.5, "unit": "cup", "category": "frozen" },
+      { "id": "i5", "name": "fresh ginger, grated", "amount": 0.5, "unit": "tsp", "category": "produce" },
+      { "id": "i6", "name": "hemp seeds (optional)", "amount": 1, "unit": "tbsp", "category": "pantry" },
+      { "id": "i7", "name": "maple syrup (optional)", "amount": 1, "unit": "tsp", "category": "pantry" }
     ],
     "steps": [
       "Pour the almond milk into the blender and add the spinach. Add frozen banana, mango and ginger plus the hemp seeds if using.",
@@ -40,12 +40,12 @@
       "gluten-free"
     ],
     "ingredients": [
-      { "id": "i1", "name": "frozen strawberries", "amount": 1, "unit": "cup" },
-      { "id": "i2", "name": "frozen banana", "amount": 0.5, "unit": null },
-      { "id": "i3", "name": "plain Greek yogurt", "amount": 0.5, "unit": "cup" },
-      { "id": "i4", "name": "vanilla protein powder", "amount": 1, "unit": "scoop" },
-      { "id": "i5", "name": "milk (dairy or oat)", "amount": 0.75, "unit": "cup" },
-      { "id": "i6", "name": "honey (optional)", "amount": 1, "unit": "tsp" }
+      { "id": "i1", "name": "frozen strawberries", "amount": 1, "unit": "cup", "category": "frozen" },
+      { "id": "i2", "name": "frozen banana", "amount": 0.5, "unit": null, "category": "frozen" },
+      { "id": "i3", "name": "plain Greek yogurt", "amount": 0.5, "unit": "cup", "category": "dairy" },
+      { "id": "i4", "name": "vanilla protein powder", "amount": 1, "unit": "scoop", "category": "pantry" },
+      { "id": "i5", "name": "milk (dairy or oat)", "amount": 0.75, "unit": "cup", "category": "dairy" },
+      { "id": "i6", "name": "honey (optional)", "amount": 1, "unit": "tsp", "category": "pantry" }
     ],
     "steps": [
       "Add everything except the honey to the blender. Start on low, then increase to high.",
@@ -62,14 +62,17 @@
     "servings": 2,
     "description": "Mango, pineapple, and coconut milk make this taste like a beach vacation in under 5 minutes. Bright, naturally sweet, and completely dairy-free.",
     "source": "cookieandkate.com",
-    "tags": ["vegan", "dairy-free"],
+    "tags": [
+      "vegan",
+      "dairy-free"
+    ],
     "ingredients": [
-      { "id": "i1", "name": "frozen mango chunks", "amount": 2, "unit": "cups" },
-      { "id": "i2", "name": "frozen pineapple chunks", "amount": 1, "unit": "cup" },
-      { "id": "i3", "name": "lite coconut milk", "amount": 0.75, "unit": "cup" },
-      { "id": "i4", "name": "fresh lime juice", "amount": 1, "unit": "tbsp" },
-      { "id": "i5", "name": "fresh ginger, grated", "amount": 0.5, "unit": "tsp" },
-      { "id": "i6", "name": "water or orange juice", "amount": 0.5, "unit": "cup" }
+      { "id": "i1", "name": "frozen mango chunks", "amount": 2, "unit": "cups", "category": "frozen" },
+      { "id": "i2", "name": "frozen pineapple chunks", "amount": 1, "unit": "cup", "category": "frozen" },
+      { "id": "i3", "name": "lite coconut milk", "amount": 0.75, "unit": "cup", "category": "pantry" },
+      { "id": "i4", "name": "fresh lime juice", "amount": 1, "unit": "tbsp", "category": "produce" },
+      { "id": "i5", "name": "fresh ginger, grated", "amount": 0.5, "unit": "tsp", "category": "produce" },
+      { "id": "i6", "name": "water or orange juice", "amount": 0.5, "unit": "cup", "category": "pantry" }
     ],
     "steps": [
       "Combine all ingredients in a blender.",
@@ -86,19 +89,69 @@
     "servings": 1,
     "description": "Deep purple, antioxidant-rich, and naturally sweet. Frozen açaí packs serious flavor and a smooth, sorbet-like texture without needing much else.",
     "source": "minimalistbaker.com",
-    "tags": ["vegan", "dairy-free", "antioxidant-rich"],
+    "tags": [
+      "vegan",
+      "dairy-free",
+      "antioxidant-rich"
+    ],
     "ingredients": [
-      { "id": "i1", "name": "frozen açaí packet (unsweetened)", "amount": 1, "unit": null },
-      { "id": "i2", "name": "frozen blueberries", "amount": 0.75, "unit": "cup" },
-      { "id": "i3", "name": "frozen banana", "amount": 0.5, "unit": null },
-      { "id": "i4", "name": "almond milk or coconut water", "amount": 0.5, "unit": "cup" },
-      { "id": "i5", "name": "almond butter", "amount": 1, "unit": "tbsp" },
-      { "id": "i6", "name": "honey or maple syrup (to taste)", "amount": 1, "unit": "tsp" }
+      { "id": "i1", "name": "frozen açaí packet (unsweetened)", "amount": 1, "unit": null, "category": "frozen" },
+      { "id": "i2", "name": "frozen blueberries", "amount": 0.75, "unit": "cup", "category": "frozen" },
+      { "id": "i3", "name": "frozen banana", "amount": 0.5, "unit": null, "category": "frozen" },
+      { "id": "i4", "name": "almond milk or coconut water", "amount": 0.5, "unit": "cup", "category": "pantry" },
+      { "id": "i5", "name": "almond butter", "amount": 1, "unit": "tbsp", "category": "pantry" },
+      { "id": "i6", "name": "honey or maple syrup (to taste)", "amount": 1, "unit": "tsp", "category": "pantry" }
     ],
     "steps": [
       "Break the frozen açaí packet into chunks and add to the blender with all other ingredients.",
       "Blend on high, starting slow and working up — açaí is thick. Stop and scrape the sides if needed.",
       "Blend until smooth and pour into a glass. Drink right away for the best texture."
+    ]
+  },
+  {
+    "id": "peanut-butter-banana-smoothie",
+    "name": "Peanut Butter Banana Smoothie",
+    "bucket": "protein",
+    "bucketLabel": "Protein",
+    "time": 5,
+    "servings": 1,
+    "description": "Frozen banana sweetens this creamy peanut butter smoothie, and plain Greek yogurt gives it a little tang.",
+    "tags": [
+      "vegetarian",
+      "gluten-free"
+    ],
+    "ingredients": [
+      { "id": "i1", "name": "milk", "amount": 0.75, "unit": "cup", "category": "dairy" },
+      { "id": "i2", "name": "frozen banana", "amount": 1, "unit": null, "category": "frozen" },
+      { "id": "i3", "name": "plain Greek yogurt", "amount": 0.5, "unit": "cup", "category": "dairy" },
+      { "id": "i4", "name": "peanut butter", "amount": 1.5, "unit": "tbsp", "category": "pantry" }
+    ],
+    "steps": [
+      "Pour the milk into the blender, then add the banana, yogurt and peanut butter.",
+      "Blend until creamy, adding another splash of milk if needed."
+    ]
+  },
+  {
+    "id": "blueberry-oat-smoothie",
+    "name": "Blueberry Oat Smoothie",
+    "bucket": "fruit",
+    "bucketLabel": "Fruit",
+    "time": 5,
+    "servings": 1,
+    "description": "Frozen blueberries, oats and a pinch of cinnamon give this smoothie a blueberry-muffin flavor.",
+    "tags": [
+      "vegetarian"
+    ],
+    "ingredients": [
+      { "id": "i1", "name": "milk", "amount": 0.75, "unit": "cup", "category": "dairy" },
+      { "id": "i2", "name": "frozen blueberries", "amount": 1, "unit": "cup", "category": "frozen" },
+      { "id": "i3", "name": "frozen banana", "amount": 0.5, "unit": null, "category": "frozen" },
+      { "id": "i4", "name": "rolled oats", "amount": 0.25, "unit": "cup", "category": "pantry" },
+      { "id": "i5", "name": "ground cinnamon", "amount": 0.25, "unit": "tsp", "category": "pantry" }
+    ],
+    "steps": [
+      "Add the milk, oats and cinnamon to the blender, followed by the frozen fruit.",
+      "Blend on high until no oat flecks remain. Thin with a splash of milk if needed."
     ]
   }
 ]

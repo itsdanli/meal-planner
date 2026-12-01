@@ -2,7 +2,7 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import { INGREDIENT_RULES_VERSION } from './ingredients';
 import { recipes } from './data';
 import { canonicalIngredient } from './grocery';
-import type { Meal, PantryEntry, PlannerState, Recipe } from './types';
+import type { GroceryRecipe, Meal, PantryEntry, PlannerState, Recipe } from './types';
 
 type SnapshotMeal = Meal & { recipeSnapshot: Recipe };
 export interface PantryRow {
@@ -14,6 +14,7 @@ export interface PantryRow {
 export interface CloudSnapshot {
   state: PlannerState; householdId: string; planId: string | null;
   planRevision: number | null; pantryRows: PantryRow[];
+  otherGroceryOverrides?: unknown[];
 }
 export class CloudValidationError extends Error {
   readonly requiresReload = false;
@@ -75,6 +76,18 @@ function readMeals(value: unknown): SnapshotMeal[] {
   }
   return serializeMeals(value as SnapshotMeal[]);
 }
+
+export function isGroceryRecipeList(value: unknown): value is GroceryRecipe[] {
+  return Array.isArray(value) && value.every(item => object(item) && isRecipeSnapshot(item.recipeSnapshot)
+    && text(item.id) && item.recipeId === item.recipeSnapshot.id
+    && finite(item.servings) && Number.isInteger(item.servings) && item.servings >= 1 && item.servings <= 24
+    && item.proteinIndex === undefined)
+    && new Set(value.map(item => item.recipeId)).size === value.length
+    && new Set(value.map(item => item.id)).size === value.length;
+}
+
+const isGroceryRecipeOverride = (value: unknown): value is { kind: 'recipe'; recipe: unknown } =>
+  object(value) && value.kind === 'recipe';
 
 export function validatePantry(pantry: PantryEntry[]): void {
   const ids = new Set<string>(); const keys = new Set<string>();
@@ -144,16 +157,23 @@ export async function loadCloudPlanner(client: SupabaseClient, userId: string, w
   const week = normalizeWeek(weekOf);
   const householdId = await findHousehold(client, userId);
   const [planResult, pantryResult] = await Promise.all([
-    client.from('weekly_plans').select('id,household_id,week_start,meals,revision').eq('household_id', householdId).eq('week_start', week).maybeSingle(),
+    client.from('weekly_plans').select('id,household_id,week_start,meals,grocery_overrides,revision').eq('household_id', householdId).eq('week_start', week).maybeSingle(),
     client.from('pantry_items').select('*').eq('household_id', householdId).order('label'),
   ]);
   if (planResult.error || pantryResult.error) throw new Error('Could not load saved planner data. Try again.');
   const plan = planResult.data;
   if (plan && (!text(plan.id) || plan.household_id !== householdId || plan.week_start !== week || !revision(plan.revision))) throw new Error('Saved plan data is invalid.');
   const meals = plan ? readMeals(plan.meals) : [];
+  const overrides: unknown = plan?.grocery_overrides ?? [];
+  if (!Array.isArray(overrides)) throw new Error('Saved grocery overrides are invalid.');
+  const groceryRecipes = overrides.filter(isGroceryRecipeOverride).map(value => value.recipe);
+  if (!isGroceryRecipeList(groceryRecipes)) throw new Error('Saved grocery recipes are invalid.');
+  const otherGroceryOverrides = overrides.filter(value => !isGroceryRecipeOverride(value));
   const pantryRows = parsePantryRows(pantryResult.data, householdId);
   return { householdId, planId: plan?.id ?? null, planRevision: plan?.revision ?? null, pantryRows,
-    state: { weekOf: week, meals, pantry: await hydratePantry(pantryRows, householdId, week, meals) } };
+    ...(otherGroceryOverrides.length ? { otherGroceryOverrides } : {}),
+    state: { weekOf: week, meals, ...(groceryRecipes.length ? { groceryRecipes } : {}),
+      pantry: await hydratePantry(pantryRows, householdId, week, [...meals, ...groceryRecipes]) } };
 }
 
 function same(left: unknown, right: unknown): boolean { return JSON.stringify(left) === JSON.stringify(right); }
@@ -166,10 +186,14 @@ function pantryPayload(item: PantryEntry, householdId: string, fingerprint: stri
 /** Per-row saves are not transactional; after any error the caller must reload. */
 export async function saveCloudPlanner(client: SupabaseClient, userId: string, state: PlannerState, baseline: CloudSnapshot): Promise<CloudSnapshot> {
   let week: string; let meals: SnapshotMeal[];
+  const groceryRecipes = state.groceryRecipes ?? [];
   try {
     week = normalizeWeek(state.weekOf);
     if (week !== baseline.state.weekOf) throw new Error('Load the selected week before saving.');
     meals = serializeMeals(state.meals);
+    if (!isGroceryRecipeList(groceryRecipes) || new Set([...meals, ...groceryRecipes].map(item => item.id)).size !== meals.length + groceryRecipes.length) {
+      throw new Error('A grocery recipe is invalid or duplicated.');
+    }
     validatePantry(state.pantry);
   } catch (error) {
     throw new CloudValidationError(error instanceof Error ? error.message : 'Check your plan and pantry values.');
@@ -178,9 +202,12 @@ export async function saveCloudPlanner(client: SupabaseClient, userId: string, s
     const householdId = await findHousehold(client, userId);
     if (householdId !== baseline.householdId) throw new Error('Your signed-in household changed.');
     const oldMeals = serializeMeals(baseline.state.meals);
-    const planChanged = !same(meals, oldMeals);
-    if (!baseline.planId || planChanged) {
-      const payload = { household_id: householdId, week_start: week, meals };
+    const groceriesChanged = !same(groceryRecipes, baseline.state.groceryRecipes ?? []);
+    if (!baseline.planId || !same(meals, oldMeals) || groceriesChanged) {
+      const payload = { household_id: householdId, week_start: week, meals,
+        ...(groceriesChanged ? { grocery_overrides: [...(baseline.otherGroceryOverrides ?? []),
+          ...groceryRecipes.map(recipe => ({ kind: 'recipe', recipe }))] } : {}),
+      };
       const query = baseline.planId
         ? client.from('weekly_plans').update(payload).eq('id', baseline.planId).eq('household_id', householdId).eq('revision', baseline.planRevision!)
         : client.from('weekly_plans').insert(payload);
@@ -201,7 +228,7 @@ export async function saveCloudPlanner(client: SupabaseClient, userId: string, s
         || prior.unit !== (item.quantity === undefined ? null : item.unit?.trim() || 'each')
         || prior.ingredient_key !== canonicalIngredient(item.name));
       const canConfirm = item.confirmedEnough && item.status === 'have' && item.quantity === undefined;
-      const fingerprint = canConfirm ? await coverageFingerprint(householdId, week, meals, canonicalIngredient(item.name)) : null;
+      const fingerprint = canConfirm ? await coverageFingerprint(householdId, week, [...meals, ...groceryRecipes], canonicalIngredient(item.name)) : null;
       const payload = pantryPayload(item, householdId, fingerprint);
       if (prior && Object.entries(payload).every(([key, value]) => same(prior[key as keyof PantryRow], value))) continue;
       const query = prior

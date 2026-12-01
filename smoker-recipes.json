@@ -15,13 +15,13 @@
     "description": "The fastest route to a full smoked chicken — splitting and flattening the bird cuts smoke time in half and delivers crispy skin and juicy meat throughout. A Traeger staple.",
     "source": "traeger.com",
     "ingredients": [
-      { "id": "i1", "name": "whole chicken (3.5–4 lbs)", "amount": 1, "unit": null },
-      { "id": "i2", "name": "olive oil", "amount": 2, "unit": "tbsp" },
-      { "id": "i3", "name": "kosher salt", "amount": 2, "unit": "tsp" },
-      { "id": "i4", "name": "black pepper", "amount": 1, "unit": "tsp" },
-      { "id": "i5", "name": "garlic powder", "amount": 1, "unit": "tsp" },
-      { "id": "i6", "name": "smoked paprika", "amount": 1, "unit": "tsp" },
-      { "id": "i7", "name": "onion powder", "amount": 0.5, "unit": "tsp" }
+      { "id": "i1", "name": "whole chicken (3.5–4 lbs)", "amount": 1, "unit": null, "category": "protein" },
+      { "id": "i2", "name": "olive oil", "amount": 2, "unit": "tbsp", "category": "pantry" },
+      { "id": "i3", "name": "kosher salt", "amount": 2, "unit": "tsp", "category": "pantry" },
+      { "id": "i4", "name": "black pepper", "amount": 1, "unit": "tsp", "category": "pantry" },
+      { "id": "i5", "name": "garlic powder", "amount": 1, "unit": "tsp", "category": "pantry" },
+      { "id": "i6", "name": "smoked paprika", "amount": 1, "unit": "tsp", "category": "pantry" },
+      { "id": "i7", "name": "onion powder", "amount": 0.5, "unit": "tsp", "category": "pantry" }
     ],
     "steps": [
       "Preheat your Traeger to 375°F with the lid closed for 15 minutes.",
@@ -51,13 +51,13 @@
     "description": "Pellet-smoked ribs with a thin glaze. Start checking during the wrap stage so the ribs come off with the bite you like.",
     "source": "https://www.traeger.com/recipes/3-2-1-baby-back-ribs",
     "ingredients": [
-      { "id": "i1", "name": "baby back ribs", "amount": 2, "unit": "racks" },
-      { "id": "i2", "name": "yellow mustard (binder)", "amount": 2, "unit": "tbsp" },
-      { "id": "i3", "name": "BBQ dry rub", "amount": 4, "unit": "tbsp" },
-      { "id": "i4", "name": "unsalted butter", "amount": 4, "unit": "tbsp" },
-      { "id": "i5", "name": "brown sugar", "amount": 2, "unit": "tbsp" },
-      { "id": "i7", "name": "unsweetened apple juice (optional)", "amount": 0.25, "unit": "cup" },
-      { "id": "i8", "name": "BBQ sauce", "amount": 0.5, "unit": "cup" }
+      { "id": "i1", "name": "baby back ribs", "amount": 2, "unit": "racks", "category": "protein" },
+      { "id": "i2", "name": "yellow mustard (binder)", "amount": 2, "unit": "tbsp", "category": "pantry", "shoppingName": "yellow mustard" },
+      { "id": "i3", "name": "BBQ dry rub", "amount": 4, "unit": "tbsp", "category": "pantry" },
+      { "id": "i4", "name": "unsalted butter", "amount": 4, "unit": "tbsp", "category": "dairy" },
+      { "id": "i5", "name": "brown sugar", "amount": 2, "unit": "tbsp", "category": "pantry" },
+      { "id": "i7", "name": "unsweetened apple juice (optional)", "amount": 0.25, "unit": "cup", "category": "beverages" },
+      { "id": "i8", "name": "BBQ sauce", "amount": 0.5, "unit": "cup", "category": "pantry" }
     ],
     "steps": [
       "Preheat the pellet grill to 225°F. Remove the membrane from the underside of the racks. Spread on a thin layer of mustard and season with the rub.",
@@ -87,13 +87,13 @@
     "source": "https://feastingnotfasting.com/traeger-smoked-salmon-the-best/",
     "sourceUrl": "https://feastingnotfasting.com/traeger-smoked-salmon-the-best/",
     "ingredients": [
-      { "id": "i1", "name": "salmon fillet, skin-on, cut into 2–3 inch strips", "amount": 2, "unit": "lbs" },
-      { "id": "i2", "name": "brown sugar", "amount": 1, "unit": "cup" },
-      { "id": "i3", "name": "kosher salt", "amount": 0.25, "unit": "cup" },
-      { "id": "i4", "name": "smoked paprika", "amount": 1, "unit": "tsp" },
-      { "id": "i5", "name": "garlic powder", "amount": 1, "unit": "tsp" },
-      { "id": "i6", "name": "onion powder", "amount": 1, "unit": "tsp" },
-      { "id": "i7", "name": "cayenne pepper (optional)", "amount": 0.25, "unit": "tsp" }
+      { "id": "i1", "name": "salmon fillet, skin-on, cut into 2–3 inch strips", "amount": 2, "unit": "lbs", "category": "protein", "shoppingName": "skin-on salmon fillet" },
+      { "id": "i2", "name": "brown sugar", "amount": 1, "unit": "cup", "category": "pantry" },
+      { "id": "i3", "name": "kosher salt", "amount": 0.25, "unit": "cup", "category": "pantry" },
+      { "id": "i4", "name": "smoked paprika", "amount": 1, "unit": "tsp", "category": "pantry" },
+      { "id": "i5", "name": "garlic powder", "amount": 1, "unit": "tsp", "category": "pantry" },
+      { "id": "i6", "name": "onion powder", "amount": 1, "unit": "tsp", "category": "pantry" },
+      { "id": "i7", "name": "cayenne pepper (optional)", "amount": 0.25, "unit": "tsp", "category": "pantry" }
     ],
     "steps": [
       "Mix the brown sugar, kosher salt, paprika, garlic powder, onion powder and optional cayenne. Use four parts sugar to one part kosher salt by volume. Cut the salmon into 2–3-inch-wide strips.",
@@ -107,6 +107,101 @@
       "Use 1 cup brown sugar to ¼ cup kosher salt for 2 pounds of salmon. Keep the fish refrigerated during brining.",
       "Dry the rinsed fish on a rack in the refrigerator until the surface feels tacky so the smoke adheres evenly.",
       "Check each strip with a thermometer and take it off the smoker once the center reaches 145°F. Thin pieces will finish first."
+    ]
+  },
+  {
+    "id": "smoked-dijon-pork-tenderloin",
+    "name": "Smoked Dijon Pork Tenderloin",
+    "bucket": "pork",
+    "bucketLabel": "Pork",
+    "prepTime": 10,
+    "smokeTime": 75,
+    "smokeTemp": 225,
+    "internalTemp": 145,
+    "wood": "Apple or Cherry",
+    "servings": 4,
+    "leftovers": true,
+    "difficulty": "beginner",
+    "description": "Dijon and garlic give lean pork a savory crust. The Traeger does the rest, with no brine or sear.",
+    "source": "https://www.traeger.com/pork-tenderloin",
+    "ingredients": [
+      { "id": "i1", "name": "pork tenderloin", "amount": 1.25, "unit": "lb", "category": "protein" },
+      { "id": "i2", "name": "dijon mustard", "amount": 1, "unit": "tbsp", "category": "pantry" },
+      { "id": "i3", "name": "olive oil", "amount": 1, "unit": "tsp", "category": "pantry" },
+      { "id": "i4", "name": "garlic powder", "amount": 1, "unit": "tsp", "category": "pantry" },
+      { "id": "i5", "name": "kosher salt", "amount": 0.75, "unit": "tsp", "category": "pantry" },
+      { "id": "i6", "name": "black pepper", "amount": 0.5, "unit": "tsp", "category": "pantry" }
+    ],
+    "steps": [
+      "Preheat the Traeger to 225°F with the lid closed for 15 minutes.",
+      "Trim the silverskin, pat the pork dry and coat it with Dijon and oil. Season all over with garlic powder, salt and pepper.",
+      "Set the pork directly on the grate. Start checking after 45 minutes and cook until the thickest part reaches 145°F.",
+      "Rest for 5–10 minutes, then slice across the grain."
+    ],
+    "tips": [
+      "Use pork tenderloin. A larger pork loin takes longer to cook."
+    ]
+  },
+  {
+    "id": "traeger-buffalo-wings",
+    "name": "Traeger Buffalo Wings",
+    "bucket": "poultry",
+    "bucketLabel": "Poultry",
+    "prepTime": 10,
+    "smokeTime": 90,
+    "smokeTemp": 225,
+    "finishTemp": 375,
+    "internalTemp": 165,
+    "wood": "Cherry or Apple",
+    "servings": 4,
+    "leftovers": false,
+    "difficulty": "beginner",
+    "description": "Low heat gets smoke into the wings, a hot finish crisps the skin, and buttery hot sauce brings the tang.",
+    "source": "https://www.traeger.com/learn/grilling-chicken-wings",
+    "ingredients": [
+      { "id": "i1", "name": "chicken wings", "amount": 2, "unit": "lb", "category": "protein" },
+      { "id": "i2", "name": "kosher salt", "amount": 1, "unit": "tsp", "category": "pantry" },
+      { "id": "i3", "name": "garlic powder", "amount": 1, "unit": "tsp", "category": "pantry" },
+      { "id": "i4", "name": "cayenne pepper hot sauce", "amount": 0.25, "unit": "cup", "category": "pantry" },
+      { "id": "i5", "name": "unsalted butter", "amount": 2, "unit": "tbsp", "category": "dairy" }
+    ],
+    "steps": [
+      "Preheat the Traeger to 225°F with the lid closed for 15 minutes. Pat the wings dry and toss with salt and garlic powder.",
+      "Spread the wings on the grates with space between them. Smoke until the thickest pieces reach at least 165°F, checking away from the bone. Start checking after 45 minutes.",
+      "Raise the Traeger to 375°F and turn the wings as needed until the skin crisps. Allow about 10–20 minutes once the grill is hot.",
+      "Melt the butter, stir in the hot sauce and toss the wings just before serving."
+    ],
+    "tips": [
+      "Buy split flats and drumettes to skip the knife work."
+    ]
+  },
+  {
+    "id": "traeger-chili-lime-corn",
+    "name": "Traeger Chili-Lime Corn",
+    "bucket": "sides",
+    "bucketLabel": "Side",
+    "prepTime": 10,
+    "smokeTime": 12,
+    "smokeTemp": 450,
+    "internalTemp": null,
+    "wood": "Any mild blend",
+    "servings": 4,
+    "leftovers": false,
+    "difficulty": "beginner",
+    "description": "Direct-grilled corn with sweet charred kernels, lime and chili butter. It cooks while the main dish rests.",
+    "source": "https://www.traeger.com/learn/how-to-grill-corn",
+    "ingredients": [
+      { "id": "i1", "name": "fresh corn on the cob", "amount": 4, "unit": null, "category": "produce" },
+      { "id": "i2", "name": "olive oil", "amount": 1, "unit": "tbsp", "category": "pantry" },
+      { "id": "i3", "name": "unsalted butter", "amount": 2, "unit": "tbsp", "category": "dairy" },
+      { "id": "i4", "name": "fresh lime juice", "amount": 1, "unit": "tbsp", "category": "produce" },
+      { "id": "i5", "name": "chili powder", "amount": 1, "unit": "tsp", "category": "pantry" },
+      { "id": "i6", "name": "kosher salt", "amount": 0.5, "unit": "tsp", "category": "pantry" }
+    ],
+    "steps": [
+      "Preheat the Traeger to 450°F with the lid closed for 15 minutes. Remove the husks and silk, then lightly coat the ears with oil.",
+      "Grill directly on the grate, turning every few minutes, until tender and charred in spots, about 10–12 minutes.",
+      "Mix melted butter with lime juice, chili powder and salt. Brush over the hot corn and serve."
     ]
   }
 ]

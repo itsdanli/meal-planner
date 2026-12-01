@@ -1028,5 +1028,68 @@
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chickpea_salad_sandwich_-_01.jpg"
+  },
+  "classic-daiquiri": {
+    "query": "daiquiri cocktail coupe",
+    "file": "classic-daiquiri.jpg",
+    "commonsTitle": "File:Classic Daiquiri in Cocktail Glass.jpg",
+    "author": "Will Shenton",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Classic_Daiquiri_in_Cocktail_Glass.jpg"
+  },
+  "moscow-mule": {
+    "query": "Moscow mule cocktail",
+    "file": "moscow-mule.jpg",
+    "commonsTitle": "File:Moscow mule Cocktail im Kupferbecher.jpg",
+    "author": "Gordito1869",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Moscow_mule_Cocktail_im_Kupferbecher.jpg"
+  },
+  "smoked-dijon-pork-tenderloin": {
+    "query": "grilled sliced pork tenderloin",
+    "file": "smoked-dijon-pork-tenderloin.jpg",
+    "commonsTitle": "File:Pork Tenderloin on cutting board.jpg",
+    "author": "Taylorderek",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pork_Tenderloin_on_cutting_board.jpg"
+  },
+  "traeger-buffalo-wings": {
+    "query": "buffalo chicken wings",
+    "file": "traeger-buffalo-wings.jpg",
+    "commonsTitle": "File:Homemade buffalo wings.jpg",
+    "author": "stef yau",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Homemade_buffalo_wings.jpg"
+  },
+  "traeger-chili-lime-corn": {
+    "query": "grilled corn on cob",
+    "file": "traeger-chili-lime-corn.jpg",
+    "commonsTitle": "File:Grilled corn on the cob (48286496447).jpg",
+    "author": "spurekar",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grilled_corn_on_the_cob_(48286496447).jpg"
+  },
+  "peanut-butter-banana-smoothie": {
+    "query": "banana peanut butter smoothie",
+    "file": "peanut-butter-banana-smoothie.jpg",
+    "commonsTitle": "File:Banana Smoothie.jpg",
+    "author": "Ourlibrary",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Banana_Smoothie.jpg"
+  },
+  "blueberry-oat-smoothie": {
+    "query": "blueberry smoothie",
+    "file": "blueberry-oat-smoothie.jpg",
+    "commonsTitle": "File:Blueberry Smoothie.jpg",
+    "author": "FitTasteTic",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blueberry_Smoothie.jpg"
   }
 }

@@ -1,6 +1,7 @@
 import { INGREDIENT_RULES_VERSION } from './ingredients';
 import { planningRecipes, recipes } from './data';
-import type { PlannerState } from './types';
+import { isGroceryRecipeList } from './cloud';
+import type { GroceryRecipe, PlannerState } from './types';
 
 const KEY = 'weeknight.sample.v1';
 export function createSamplePlanner(): PlannerState {
@@ -24,6 +25,7 @@ export function isPlannerState(value: unknown): value is PlannerState {
     && Array.isArray(state.meals) && state.meals.every(meal => meal && typeof meal.id === 'string'
       && recipes.some(recipe => recipe.id === meal.recipeId) && Number.isFinite(meal.servings) && meal.servings > 0
       && (meal.proteinIndex === undefined || Number.isInteger(meal.proteinIndex)))
+    && (state.groceryRecipes === undefined || isGroceryRecipeList(state.groceryRecipes))
     && Array.isArray(state.pantry) && state.pantry.every(item => item && typeof item.id === 'string'
       && typeof item.name === 'string' && ['have', 'low', 'out'].includes(item.status)
       && (item.quantity === undefined || (Number.isFinite(item.quantity) && item.quantity >= 0))
@@ -32,12 +34,27 @@ export function isPlannerState(value: unknown): value is PlannerState {
       && typeof item.updatedAt === 'string');
 }
 
+function groceryRecipesByWeek(): Record<string, unknown> {
+  try {
+    const weeks = JSON.parse(localStorage.getItem(KEY) || 'null')?.groceryRecipesByWeek;
+    if (weeks && typeof weeks === 'object' && !Array.isArray(weeks)) return weeks;
+  } catch { /* A missing or unavailable store has no saved grocery recipes. */ }
+  return {};
+}
+
+export function loadGroceryRecipes(weekOf: string): GroceryRecipe[] {
+  const saved = groceryRecipesByWeek()[weekOf];
+  return isGroceryRecipeList(saved) ? saved : [];
+}
+
 export function loadPlanner(): PlannerState {
   try {
     const saved: unknown = JSON.parse(localStorage.getItem(KEY) || 'null');
     if (isPlannerState(saved)) {
       const version = (saved as PlannerState & { ingredientRulesVersion?: number }).ingredientRulesVersion;
-      return { weekOf: saved.weekOf, meals: saved.meals, pantry: saved.pantry.map(item => ({ ...item,
+      const groceryRecipes = loadGroceryRecipes(saved.weekOf);
+      return { weekOf: saved.weekOf, meals: saved.meals, ...(groceryRecipes.length ? { groceryRecipes } : {}),
+        pantry: saved.pantry.map(item => ({ ...item,
         ...(version === INGREDIENT_RULES_VERSION ? {} : { confirmedEnough: false }),
       })) };
     }
@@ -47,5 +64,9 @@ export function loadPlanner(): PlannerState {
 
 export function savePlanner(state: PlannerState): void {
   if (!isPlannerState(state)) throw new Error('This plan contains invalid data and could not be saved.');
-  localStorage.setItem(KEY, JSON.stringify({ ...state, ingredientRulesVersion: INGREDIENT_RULES_VERSION }));
+  const { groceryRecipes, ...plan } = state;
+  const weeks = groceryRecipesByWeek();
+  if (groceryRecipes?.length) weeks[state.weekOf] = groceryRecipes;
+  else delete weeks[state.weekOf];
+  localStorage.setItem(KEY, JSON.stringify({ ...plan, groceryRecipesByWeek: weeks, ingredientRulesVersion: INGREDIENT_RULES_VERSION }));
 }

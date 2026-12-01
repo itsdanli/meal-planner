@@ -3,7 +3,7 @@
  * Unrecognized names keep their exact identity; there is deliberately no fuzzy match.
  */
 // Grocery identity consolidation changes coverage, so previous confirmations need review.
-export const INGREDIENT_RULES_VERSION = 3;
+export const INGREDIENT_RULES_VERSION = 4;
 export const normalizeIngredient = (name: string) => name.trim().toLowerCase().replace(/\s+/g, ' ');
 
 const groups: string[][] = [
@@ -175,6 +175,15 @@ const choices: Record<string, string[]> = {
   'ditalini or small shell pasta': ['ditalini', 'small shell pasta'],
   'ditalini or small shell pasta, dry': ['ditalini', 'small shell pasta'],
   'fajita or taco seasoning': ['fajita seasoning', 'taco seasoning'],
+  'agave syrup (or simple syrup)': ['agave syrup', 'simple syrup'],
+  'cointreau or triple sec': ['cointreau', 'triple sec'],
+  'bourbon or rye whiskey': ['bourbon', 'rye whiskey'],
+  'demerara or simple syrup (or 1 sugar cube)': ['demerara syrup', 'simple syrup'],
+  'brandy or cointreau': ['brandy', 'cointreau'],
+  'milk (dairy or oat)': ['milk', 'oat milk'],
+  'water or orange juice': ['water', 'orange juice'],
+  'almond milk or coconut water': ['almond milk', 'coconut water'],
+  'honey or maple syrup (to taste)': ['honey', 'maple syrup'],
 };
 export function ingredientOptions(name: string): string[] {
   return choices[normalizeIngredient(name)] ?? [name];

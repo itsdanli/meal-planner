@@ -10,11 +10,11 @@
     "glassware": "Wine glass or large rocks glass",
     "difficulty": "easy",
     "ingredients": [
-      { "id": "i1", "name": "Prosecco (dry)", "amount": 3, "unit": "oz" },
-      { "id": "i2", "name": "Aperol", "amount": 2, "unit": "oz" },
-      { "id": "i3", "name": "club soda", "amount": 1, "unit": "oz" },
-      { "id": "i4", "name": "orange slice, for garnish", "amount": 1, "unit": null },
-      { "id": "i5", "name": "ice", "amount": 1, "unit": "handful" }
+      { "id": "i1", "name": "Prosecco (dry)", "amount": 3, "unit": "oz", "category": "beverages" },
+      { "id": "i2", "name": "Aperol", "amount": 2, "unit": "oz", "category": "beverages" },
+      { "id": "i3", "name": "club soda", "amount": 1, "unit": "oz", "category": "beverages" },
+      { "id": "i4", "name": "orange slice, for garnish", "amount": 1, "unit": null, "category": "beverages", "optional": true },
+      { "id": "i5", "name": "ice", "amount": 1, "unit": "handful", "category": "beverages", "optional": true }
     ],
     "steps": [
       "Fill a large wine glass with ice.",
@@ -37,14 +37,14 @@
     "glassware": "Highball or rocks glass",
     "difficulty": "easy",
     "ingredients": [
-      { "id": "i1", "name": "blanco tequila", "amount": 2, "unit": "oz" },
-      { "id": "i2", "name": "fresh grapefruit juice", "amount": 2, "unit": "oz" },
-      { "id": "i3", "name": "fresh lime juice", "amount": 0.5, "unit": "oz" },
-      { "id": "i4", "name": "agave syrup (or simple syrup)", "amount": 0.5, "unit": "oz" },
-      { "id": "i5", "name": "club soda", "amount": 2, "unit": "oz" },
-      { "id": "i6", "name": "kosher salt, for rim", "amount": 1, "unit": "pinch" },
-      { "id": "i7", "name": "grapefruit wedge, for garnish", "amount": 1, "unit": null },
-      { "id": "i8", "name": "ice", "amount": 1, "unit": "handful" }
+      { "id": "i1", "name": "blanco tequila", "amount": 2, "unit": "oz", "category": "beverages" },
+      { "id": "i2", "name": "fresh grapefruit juice", "amount": 2, "unit": "oz", "category": "produce" },
+      { "id": "i3", "name": "fresh lime juice", "amount": 0.5, "unit": "oz", "category": "produce" },
+      { "id": "i4", "name": "agave syrup (or simple syrup)", "amount": 0.5, "unit": "oz", "category": "pantry" },
+      { "id": "i5", "name": "club soda", "amount": 2, "unit": "oz", "category": "beverages" },
+      { "id": "i6", "name": "kosher salt, for rim", "amount": 1, "unit": "pinch", "category": "pantry", "optional": true },
+      { "id": "i7", "name": "grapefruit wedge, for garnish", "amount": 1, "unit": null, "category": "beverages", "optional": true },
+      { "id": "i8", "name": "ice", "amount": 1, "unit": "handful", "category": "beverages", "optional": true }
     ],
     "steps": [
       "Run a grapefruit wedge around the rim of the glass and dip in salt.",
@@ -67,12 +67,12 @@
     "glassware": "Wine glass",
     "difficulty": "easy",
     "ingredients": [
-      { "id": "i1", "name": "Prosecco (dry)", "amount": 4, "unit": "oz" },
-      { "id": "i2", "name": "St-Germain elderflower liqueur", "amount": 0.5, "unit": "oz" },
-      { "id": "i3", "name": "club soda", "amount": 1, "unit": "oz" },
-      { "id": "i4", "name": "fresh mint sprigs", "amount": 3, "unit": null },
-      { "id": "i5", "name": "fresh lime slice", "amount": 1, "unit": null },
-      { "id": "i6", "name": "ice", "amount": 1, "unit": "handful" }
+      { "id": "i1", "name": "Prosecco (dry)", "amount": 4, "unit": "oz", "category": "beverages" },
+      { "id": "i2", "name": "St-Germain elderflower liqueur", "amount": 0.5, "unit": "oz", "category": "beverages" },
+      { "id": "i3", "name": "club soda", "amount": 1, "unit": "oz", "category": "beverages" },
+      { "id": "i4", "name": "fresh mint sprigs", "amount": 3, "unit": null, "category": "produce" },
+      { "id": "i5", "name": "fresh lime slice", "amount": 1, "unit": null, "category": "beverages", "optional": true },
+      { "id": "i6", "name": "ice", "amount": 1, "unit": "handful", "category": "beverages", "optional": true }
     ],
     "steps": [
       "Fill a wine glass with ice. Lightly clap the mint sprigs between your palms and set them in the glass.",
@@ -90,12 +90,12 @@
     "glassware": "Rocks glass or coupe",
     "difficulty": "easy",
     "ingredients": [
-      { "id": "i1", "name": "blanco tequila (e.g. Espolòn, Olmeca Altos)", "amount": 2, "unit": "oz" },
-      { "id": "i2", "name": "Cointreau or triple sec", "amount": 0.75, "unit": "oz" },
-      { "id": "i3", "name": "fresh lime juice", "amount": 0.75, "unit": "oz" },
-      { "id": "i4", "name": "kosher salt, for rim (optional)", "amount": 1, "unit": "pinch" },
-      { "id": "i5", "name": "lime wheel, for garnish", "amount": 1, "unit": null },
-      { "id": "i6", "name": "ice", "amount": 1, "unit": "handful" }
+      { "id": "i1", "name": "blanco tequila (e.g. Espolòn, Olmeca Altos)", "amount": 2, "unit": "oz", "category": "beverages", "shoppingName": "blanco tequila" },
+      { "id": "i2", "name": "Cointreau or triple sec", "amount": 0.75, "unit": "oz", "category": "beverages" },
+      { "id": "i3", "name": "fresh lime juice", "amount": 0.75, "unit": "oz", "category": "produce" },
+      { "id": "i4", "name": "kosher salt, for rim (optional)", "amount": 1, "unit": "pinch", "category": "pantry", "optional": true },
+      { "id": "i5", "name": "lime wheel, for garnish", "amount": 1, "unit": null, "category": "beverages", "optional": true },
+      { "id": "i6", "name": "ice", "amount": 1, "unit": "handful", "category": "beverages", "optional": true }
     ],
     "steps": [
       "Optional: run a lime wedge around half the glass rim and dip in salt.",
@@ -116,11 +116,11 @@
     "glassware": "Rocks glass",
     "difficulty": "easy",
     "ingredients": [
-      { "id": "i1", "name": "bourbon or rye whiskey", "amount": 2, "unit": "oz" },
-      { "id": "i2", "name": "Angostura bitters", "amount": 2, "unit": "dashes" },
-      { "id": "i3", "name": "1:1 demerara or simple syrup (or 1 sugar cube)", "amount": 0.25, "unit": "oz" },
-      { "id": "i4", "name": "orange peel, for garnish", "amount": 1, "unit": null },
-      { "id": "i5", "name": "ice (one large cube preferred)", "amount": 1, "unit": "cube" }
+      { "id": "i1", "name": "bourbon or rye whiskey", "amount": 2, "unit": "oz", "category": "beverages" },
+      { "id": "i2", "name": "Angostura bitters", "amount": 2, "unit": "dashes", "category": "beverages" },
+      { "id": "i3", "name": "1:1 demerara or simple syrup (or 1 sugar cube)", "amount": 0.25, "unit": "oz", "category": "pantry", "shoppingName": "demerara or simple syrup (or 1 sugar cube)" },
+      { "id": "i4", "name": "orange peel, for garnish", "amount": 1, "unit": null, "category": "beverages", "optional": true },
+      { "id": "i5", "name": "ice (one large cube preferred)", "amount": 1, "unit": "cube", "category": "beverages", "optional": true }
     ],
     "steps": [
       "Add 1:1 syrup and bitters to a rocks glass. For 1:1 syrup, use equal parts sugar and water. If using a sugar cube, muddle it with bitters and a few drops of water until dissolved.",
@@ -140,11 +140,11 @@
     "glassware": "Rocks glass",
     "difficulty": "easy",
     "ingredients": [
-      { "id": "i1", "name": "gin (e.g. Tanqueray, Hendrick's)", "amount": 1, "unit": "oz" },
-      { "id": "i2", "name": "Campari", "amount": 1, "unit": "oz" },
-      { "id": "i3", "name": "sweet vermouth (e.g. Carpano Antica, Cocchi)", "amount": 1, "unit": "oz" },
-      { "id": "i4", "name": "orange peel, for garnish", "amount": 1, "unit": null },
-      { "id": "i5", "name": "ice", "amount": 1, "unit": "handful" }
+      { "id": "i1", "name": "gin (e.g. Tanqueray, Hendrick's)", "amount": 1, "unit": "oz", "category": "beverages", "shoppingName": "gin" },
+      { "id": "i2", "name": "Campari", "amount": 1, "unit": "oz", "category": "beverages" },
+      { "id": "i3", "name": "sweet vermouth (e.g. Carpano Antica, Cocchi)", "amount": 1, "unit": "oz", "category": "beverages", "shoppingName": "sweet vermouth" },
+      { "id": "i4", "name": "orange peel, for garnish", "amount": 1, "unit": null, "category": "beverages", "optional": true },
+      { "id": "i5", "name": "ice", "amount": 1, "unit": "handful", "category": "beverages", "optional": true }
     ],
     "steps": [
       "Combine gin, Campari, and sweet vermouth in a mixing glass filled with ice.",
@@ -164,13 +164,13 @@
     "glassware": "Highball glass",
     "difficulty": "easy",
     "ingredients": [
-      { "id": "i1", "name": "white rum (e.g. Bacardi, Havana Club 3yr)", "amount": 2, "unit": "oz" },
-      { "id": "i2", "name": "fresh lime juice (1 lime)", "amount": 0.75, "unit": "oz" },
-      { "id": "i3", "name": "simple syrup", "amount": 0.75, "unit": "oz" },
-      { "id": "i4", "name": "fresh mint leaves", "amount": 10, "unit": null },
-      { "id": "i5", "name": "club soda", "amount": 2, "unit": "oz" },
-      { "id": "i6", "name": "ice (crushed or cubed)", "amount": 1, "unit": "handful" },
-      { "id": "i7", "name": "mint sprig and lime wheel, for garnish", "amount": 1, "unit": null }
+      { "id": "i1", "name": "white rum (e.g. Bacardi, Havana Club 3yr)", "amount": 2, "unit": "oz", "category": "beverages", "shoppingName": "white rum" },
+      { "id": "i2", "name": "fresh lime juice (1 lime)", "amount": 0.75, "unit": "oz", "category": "produce", "shoppingName": "fresh lime juice" },
+      { "id": "i3", "name": "simple syrup", "amount": 0.75, "unit": "oz", "category": "pantry" },
+      { "id": "i4", "name": "fresh mint leaves", "amount": 10, "unit": null, "category": "produce" },
+      { "id": "i5", "name": "club soda", "amount": 2, "unit": "oz", "category": "beverages" },
+      { "id": "i6", "name": "ice (crushed or cubed)", "amount": 1, "unit": "handful", "category": "beverages", "optional": true },
+      { "id": "i7", "name": "mint sprig and lime wheel, for garnish", "amount": 1, "unit": null, "category": "beverages", "optional": true }
     ],
     "steps": [
       "Add mint leaves and simple syrup to a highball glass. Lightly press the mint with a muddler or bar spoon — just enough to bruise it and release the oils. Don't shred it.",
@@ -193,14 +193,14 @@
     "glassware": "Wine glass or rocks glass over ice",
     "difficulty": "easy",
     "ingredients": [
-      { "id": "i1", "name": "dry red wine (Rioja, Garnacha, or Merlot, 750ml bottle)", "amount": 1, "unit": "bottle" },
-      { "id": "i2", "name": "brandy or Cointreau", "amount": 4, "unit": "oz" },
-      { "id": "i3", "name": "fresh orange juice", "amount": 4, "unit": "oz" },
-      { "id": "i4", "name": "simple syrup (adjust to taste)", "amount": 2, "unit": "oz" },
-      { "id": "i5", "name": "orange, thinly sliced into rounds", "amount": 1, "unit": null },
-      { "id": "i6", "name": "lemon, thinly sliced into rounds", "amount": 1, "unit": null },
-      { "id": "i7", "name": "apple, cored and sliced thin", "amount": 1, "unit": null },
-      { "id": "i8", "name": "club soda (to top off when serving)", "amount": 4, "unit": "oz" }
+      { "id": "i1", "name": "dry red wine (Rioja, Garnacha, or Merlot, 750ml bottle)", "amount": 1, "unit": "bottle", "category": "beverages", "shoppingName": "dry red wine (750 ml bottle)" },
+      { "id": "i2", "name": "brandy or Cointreau", "amount": 4, "unit": "oz", "category": "beverages" },
+      { "id": "i3", "name": "fresh orange juice", "amount": 4, "unit": "oz", "category": "produce" },
+      { "id": "i4", "name": "simple syrup (adjust to taste)", "amount": 2, "unit": "oz", "category": "pantry", "shoppingName": "simple syrup" },
+      { "id": "i5", "name": "orange, thinly sliced into rounds", "amount": 1, "unit": null, "category": "produce", "shoppingName": "orange" },
+      { "id": "i6", "name": "lemon, thinly sliced into rounds", "amount": 1, "unit": null, "category": "produce", "shoppingName": "lemon" },
+      { "id": "i7", "name": "apple, cored and sliced thin", "amount": 1, "unit": null, "category": "produce", "shoppingName": "apple" },
+      { "id": "i8", "name": "club soda (to top off when serving)", "amount": 4, "unit": "oz", "category": "beverages", "shoppingName": "club soda" }
     ],
     "steps": [
       "Combine wine, brandy or Cointreau, orange juice, and sliced fruit in a pitcher. Stir in half the simple syrup.",
@@ -222,13 +222,13 @@
     "glassware": "Rocks glass",
     "difficulty": "easy",
     "ingredients": [
-      { "id": "i1", "name": "blanco tequila", "amount": 2, "unit": "oz" },
-      { "id": "i2", "name": "fresh watermelon juice (blend ~1.5 cups cubed watermelon and strain)", "amount": 3, "unit": "oz" },
-      { "id": "i3", "name": "fresh lime juice", "amount": 0.75, "unit": "oz" },
-      { "id": "i4", "name": "Cointreau or triple sec", "amount": 0.5, "unit": "oz" },
-      { "id": "i5", "name": "kosher salt or Tajín, for rim", "amount": 1, "unit": "pinch" },
-      { "id": "i6", "name": "lime wedge and small watermelon slice, for garnish", "amount": 1, "unit": null },
-      { "id": "i7", "name": "ice", "amount": 1, "unit": "handful" }
+      { "id": "i1", "name": "blanco tequila", "amount": 2, "unit": "oz", "category": "beverages" },
+      { "id": "i2", "name": "fresh watermelon juice (blend ~1.5 cups cubed watermelon and strain)", "amount": 3, "unit": "oz", "category": "produce" },
+      { "id": "i3", "name": "fresh lime juice", "amount": 0.75, "unit": "oz", "category": "produce" },
+      { "id": "i4", "name": "Cointreau or triple sec", "amount": 0.5, "unit": "oz", "category": "beverages" },
+      { "id": "i5", "name": "kosher salt or Tajín, for rim", "amount": 1, "unit": "pinch", "category": "pantry", "optional": true },
+      { "id": "i6", "name": "lime wedge and small watermelon slice, for garnish", "amount": 1, "unit": null, "category": "beverages", "optional": true },
+      { "id": "i7", "name": "ice", "amount": 1, "unit": "handful", "category": "beverages", "optional": true }
     ],
     "steps": [
       "Taste the watermelon juice. Use sweet, ripe watermelon and adjust the fresh lime to taste if the juice is especially sweet or tart.",
@@ -253,18 +253,64 @@
     "glassware": "Rocks glass or margarita glass",
     "difficulty": "easy",
     "ingredients": [
-      { "id": "i1", "name": "blanco tequila", "amount": 16, "unit": "oz" },
-      { "id": "i2", "name": "Cointreau or triple sec", "amount": 6, "unit": "oz" },
-      { "id": "i3", "name": "fresh lime juice (about 10–12 limes)", "amount": 6, "unit": "oz" },
-      { "id": "i4", "name": "water (to account for dilution from shaking)", "amount": 4, "unit": "oz" },
-      { "id": "i5", "name": "agave syrup (optional, to taste)", "amount": 1, "unit": "oz" },
-      { "id": "i6", "name": "kosher salt, for rims", "amount": 1, "unit": "small dish" },
-      { "id": "i7", "name": "lime wheels, for garnish", "amount": 8, "unit": null }
+      { "id": "i1", "name": "blanco tequila", "amount": 16, "unit": "oz", "category": "beverages" },
+      { "id": "i2", "name": "Cointreau or triple sec", "amount": 6, "unit": "oz", "category": "beverages" },
+      { "id": "i3", "name": "fresh lime juice (about 10–12 limes)", "amount": 6, "unit": "oz", "category": "produce", "shoppingName": "fresh lime juice" },
+      { "id": "i4", "name": "water (to account for dilution from shaking)", "amount": 4, "unit": "oz", "category": "beverages", "optional": true },
+      { "id": "i5", "name": "agave syrup (optional, to taste)", "amount": 1, "unit": "oz", "category": "pantry", "optional": true },
+      { "id": "i6", "name": "kosher salt, for rims", "amount": 1, "unit": "small dish", "category": "pantry", "optional": true },
+      { "id": "i7", "name": "lime wheels, for garnish", "amount": 8, "unit": null, "category": "beverages", "optional": true }
     ],
     "steps": [
       "Combine tequila, orange liqueur and fresh lime juice. Refrigerate until cold, at least 1 hour.",
       "Stir in half the measured water, then taste a small pour over fresh ice. Add the remaining water in small amounts if the drink still tastes too strong. Add a little agave only if it needs sweetness.",
       "Salt the rims if you like, fill the glasses with fresh ice and stir the pitcher before each pour. Garnish with lime."
     ]
+  },
+  {
+    "id": "classic-daiquiri",
+    "name": "Classic Daiquiri",
+    "bucket": "summer",
+    "bucketLabel": "Summer",
+    "description": "White rum, lime and simple syrup shake into a bright, tart cocktail with a clean finish.",
+    "source": "https://iba-world.com/iba-cocktail/daiquiri/",
+    "servings": 1,
+    "glassware": "Coupe",
+    "difficulty": "easy",
+    "ingredients": [
+      { "id": "i1", "name": "white rum", "amount": 2, "unit": "fl oz", "category": "beverages" },
+      { "id": "i2", "name": "fresh lime juice", "amount": 0.75, "unit": "fl oz", "category": "produce" },
+      { "id": "i3", "name": "simple syrup", "amount": 0.5, "unit": "fl oz", "category": "pantry" }
+    ],
+    "steps": [
+      "Chill a coupe. Add the rum, lime juice and syrup to a shaker filled with ice.",
+      "Shake until the tin is frosty, about 12 seconds. Strain into the coupe."
+    ],
+    "mocktail": {
+      "description": "Shake the lime and syrup with ice, strain over fresh ice and top with cold club soda."
+    }
+  },
+  {
+    "id": "moscow-mule",
+    "name": "Moscow Mule",
+    "bucket": "summer",
+    "bucketLabel": "Summer",
+    "description": "Spicy ginger beer and a squeeze of lime do most of the work in this three-ingredient highball.",
+    "source": "https://iba-world.com/iba-cocktail/moscow-mule/",
+    "servings": 1,
+    "glassware": "Mule mug or highball",
+    "difficulty": "easy",
+    "ingredients": [
+      { "id": "i1", "name": "vodka", "amount": 1.5, "unit": "fl oz", "category": "beverages" },
+      { "id": "i2", "name": "ginger beer", "amount": 4, "unit": "fl oz", "category": "beverages" },
+      { "id": "i3", "name": "fresh lime juice", "amount": 0.5, "unit": "fl oz", "category": "produce" }
+    ],
+    "steps": [
+      "Fill a mug or highball with ice and add the vodka and lime juice.",
+      "Top with cold ginger beer and give it one gentle stir."
+    ],
+    "mocktail": {
+      "description": "Use nonalcoholic ginger beer, skip the vodka and add a splash of club soda."
+    }
   }
 ]

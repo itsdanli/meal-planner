@@ -4,6 +4,8 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import { CloudSaveError, CloudValidationError, coverageFingerprint, hydratePantry, loadCloudPlanner, normalizeWeek, parsePantryRows, saveCloudPlanner, serializeMeals, validatePantry } from './cloud';
 import type { CloudSnapshot, PantryRow } from './cloud';
 import type { Meal, Recipe } from './types';
+import { cocktails, smokerRecipes, smoothies } from './library';
+import { calculateGroceries } from './grocery';
 
 const recipe: Recipe = { id: 'custom', name: 'Spinach bowl', bucket: 'test', bucketLabel: 'Test', description: '', time: 15, servings: 2,
   ingredients: [{ id: 'spinach', name: 'spinach', amount: 200, unit: 'g', category: 'produce' }], steps: ['Cook.'],
@@ -89,6 +91,39 @@ test('fresh account load produces an empty household rather than sample data', a
   const loaded = await loadCloudPlanner(client, 'user-a', '2026-09-24');
   assert.deepEqual(loaded.state, { weekOf: week, meals: [], pantry: [] });
   assert.equal(loaded.planId, null);
+});
+
+test('shopping recipes round-trip by week and share pantry coverage with meals', async () => {
+  const entries = [cocktails.find(item => item.id === 'classic-daiquiri'),
+    smokerRecipes.find(item => item.id === 'traeger-chili-lime-corn'), smoothies.find(item => item.id === 'blueberry-oat-smoothie')];
+  const groceryRecipes = entries.map((entry, index) => ({
+    id: `shopping-${index}`, recipeId: entry!.id, servings: entry!.groceryRecipe!.servings, recipeSnapshot: entry!.groceryRecipe!,
+  }));
+  const dinner = { ...recipe, ingredients: [{ id: 'lime', name: 'fresh lime juice', amount: 2, unit: 'tbsp', category: 'produce' }] };
+  const planned = serializeMeals([{ ...meals[0], recipeSnapshot: dinner }]);
+  const otherOverride = { kind: 'ingredient', name: 'tea' };
+  let plan = { id: 'plan-a', household_id: 'household-a', week_start: week, meals: planned, revision: 0, grocery_overrides: [otherOverride] as unknown[] };
+  const { client } = mockClient(request => {
+    if (request.table === 'household_members') return { data: { household_id: 'household-a' }, error: null };
+    if (request.table === 'pantry_items') return { data: [], error: null };
+    if (request.action === 'update') plan = { ...plan, ...request.payload as Partial<typeof plan>, revision: 1 };
+    return { data: request.filters.week_start && request.filters.week_start !== week ? null : plan, error: null };
+  });
+  const baseline = await loadCloudPlanner(client, 'user-a', week);
+  const saved = await saveCloudPlanner(client, 'user-a', { ...baseline.state, groceryRecipes }, baseline);
+  assert.deepEqual(saved.state.meals, planned);
+  assert.deepEqual(saved.state.groceryRecipes, groceryRecipes);
+  assert.deepEqual(saved.otherGroceryOverrides, [otherOverride]);
+  const list = calculateGroceries([], [...saved.state.meals, ...saved.state.groceryRecipes!], [
+    { id: 'lime-juice', name: 'lime juice', status: 'have', quantity: 1, unit: 'fl oz', updatedAt: week },
+  ]);
+  const lime = list.filter(item => item.name === 'lime juice');
+  assert.equal(lime.length, 1);
+  assert.equal(lime[0].needed, 4.5);
+  assert.equal(lime[0].covered, 2);
+  assert.equal(lime[0].shortage, 2.5);
+  assert.equal(lime[0].contributions?.length, 3);
+  assert.equal((await loadCloudPlanner(client, 'user-a', '2026-09-28')).state.groceryRecipes, undefined);
 });
 
 test('save detects zero-row CAS conflicts and demands reload before further writes', async () => {

@@ -30,6 +30,7 @@ const shoppingAliases: Record<string, string> = {
   'egg': 'eggs', 'large eggs': 'eggs', 'fresh cilantro': 'cilantro', 'fresh cilantro, for serving': 'cilantro',
   'fresh lime juice': 'lime juice', 'fresh lime juice (2 limes)': 'lime juice',
   'fresh lemon juice': 'lemon juice', 'fresh lemon juice (1 large lemon)': 'lemon juice', 'fresh lemon juice (½ medium lemon)': 'lemon juice',
+  'plain greek yogurt': 'greek yogurt', 'whole milk': 'milk',
 };
 export function groceryIngredientName(name: string): string {
   const canonical = canonicalIngredient(name);
@@ -60,9 +61,10 @@ register('tbsp', 'volume', 14.78676478125, ['tablespoon', 'tablespoons']);
 register('cup', 'volume', 236.5882365, ['cups']);
 register('fl oz', 'volume', 29.5735295625, ['fluid ounce', 'fluid ounces']);
 register('', 'count', 1, ['each']);
-for (const name of ['can', 'packet', 'bag', 'block', 'bunch', 'piece', 'sheet', 'tub', 'clove', 'chop', 'link', 'fillet']) {
+for (const name of ['can', 'packet', 'bag', 'block', 'bunch', 'piece', 'sheet', 'tub', 'clove', 'chop', 'link', 'fillet', 'rack', 'bottle', 'scoop']) {
   register(name, `package:${name}`, 1, [`${name}s`]);
 }
+register('dash', 'dash', 1, ['dashes']);
 function unitOf(value: string | null | undefined): Unit {
   const name = normalize(value ?? '');
   return units[name] ?? { name, dimension: `unknown:${name}`, factor: 1 };

@@ -4,7 +4,7 @@ export interface ShoppingListItem { item: string; quantity: number; note?: strin
 
 // Units that are bought one-for-one; an empty unit is a plain count. Weights, volumes and
 // parts of a package (cloves, sheets) become one package with the needed amount as a note.
-const wholeUnits = new Set(['', 'can', 'packet', 'bag', 'block', 'bunch', 'tub']);
+const wholeUnits = new Set(['', 'can', 'packet', 'bag', 'block', 'bunch', 'tub', 'rack', 'bottle']);
 
 // Structured export for a separate shopping agent. Pantry-covered items are left out.
 // Store-brand preference is not repeated on every item; exports state it once instead.
