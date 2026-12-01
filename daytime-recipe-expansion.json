@@ -126,14 +126,14 @@
     "bucketLabel": "Breakfast",
     "time": 15,
     "servings": 2,
-    "description": "Creamy avocado and eggs turn toast into a filling breakfast.",
-    "source": "classic avocado toast technique",
+    "description": "Chunky, lemon-seasoned avocado and eggs on crisp toast with red pepper flakes.",
+    "source": "https://www.loveandlemons.com/avocado-toast-recipe/",
     "ingredients": [
       {
         "id": "i1",
         "name": "bread",
         "amount": 4,
-        "unit": "slices",
+        "unit": "slice",
         "category": "grains"
       },
       {
@@ -170,12 +170,18 @@
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "kosher salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Toast bread and mash avocado with lemon juice.",
-      "Fry eggs in olive oil until the whites set and yolks reach your preference.",
-      "Spread avocado on toast, top with eggs, and sprinkle with red pepper flakes."
+      "Toast the bread. Mash the avocado roughly with lemon juice and half the salt, leaving some chunks.",
+      "Fry the eggs in the oil until whites and yolks are firm. Spread the avocado over the toast, top with eggs, and finish with red pepper flakes and salt to taste."
     ]
   },
   {
@@ -186,8 +192,8 @@
     "bucketLabel": "Breakfast",
     "time": 15,
     "servings": 2,
-    "description": "Warm apples and cinnamon sweeten a simple bowl of oats.",
-    "source": "classic stovetop oatmeal technique",
+    "description": "Warm oats topped with cinnamon apples browned in butter and toasted walnuts.",
+    "source": "https://cookieandkate.com/perfect-steel-cut-oats-recipe/",
     "ingredients": [
       {
         "id": "i1",
@@ -198,9 +204,9 @@
       },
       {
         "id": "i2",
-        "name": "milk",
+        "name": "whole milk",
         "amount": 2,
-        "unit": "cups",
+        "unit": "cup",
         "category": "dairy"
       },
       {
@@ -212,7 +218,7 @@
       },
       {
         "id": "i4",
-        "name": "cinnamon",
+        "name": "ground cinnamon",
         "amount": 1,
         "unit": "tsp",
         "category": "pantry"
@@ -230,12 +236,25 @@
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "unsalted butter",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "dairy"
+      },
+      {
+        "id": "i8",
+        "name": "kosher salt",
+        "amount": 0.125,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Simmer oats in milk with cinnamon, stirring until creamy.",
-      "Dice apples and warm in a small pan with a splash of water until just tender.",
-      "Divide oats into bowls and top with apples, walnuts, and maple syrup."
+      "Toast the walnuts in a dry skillet until fragrant and set aside. Dice the apples. Melt the butter in the same skillet and cook the apples until browned at the edges. Stir in half the cinnamon and the maple syrup.",
+      "Simmer oats with milk, the remaining cinnamon and salt until creamy. Top with the browned apples and chopped walnuts."
     ]
   },
   {
@@ -246,7 +265,7 @@
     "bucketLabel": "Breakfast",
     "time": 25,
     "servings": 2,
-    "description": "White beans and eggs simmer in a quick tomato-pepper sauce.",
+    "description": "Cannellini beans and eggs in a thick tomato-pepper sauce with cumin and fresh parsley.",
     "source": "https://www.themediterraneandish.com/white-bean-shakshuka/",
     "ingredients": [
       {
@@ -266,8 +285,8 @@
       {
         "id": "i3",
         "name": "crushed tomatoes",
-        "amount": 1,
-        "unit": "can",
+        "amount": 14,
+        "unit": "oz",
         "category": "pantry"
       },
       {
@@ -279,7 +298,7 @@
       },
       {
         "id": "i5",
-        "name": "onion",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
@@ -293,23 +312,50 @@
       },
       {
         "id": "i7",
-        "name": "cumin",
+        "name": "ground cumin",
         "amount": 1,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i8",
+        "name": "red pepper flakes",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "garlic cloves",
+        "amount": 2,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i10",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "fresh parsley",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i12",
         "name": "bread",
         "amount": 4,
-        "unit": "slices",
+        "unit": "slice",
         "category": "grains"
       }
     ],
     "steps": [
-      "Soften diced onion and pepper in olive oil; add cumin, tomatoes, and drained beans.",
-      "Simmer until thick, then make four wells and crack in eggs.",
-      "Cover and cook until egg whites set; serve with toasted bread."
+      "Soften diced onion and pepper in oil with half the salt. Add minced garlic, cumin and flakes until fragrant. Pour in tomatoes and simmer uncovered until a spoon leaves a brief trail.",
+      "Stir in the drained beans and heat through. Taste for salt, make four wells and add the eggs. Cover and cook gently until the whites and yolks are firm. Finish with chopped parsley and crisp toast."
     ]
   },
   {
@@ -439,8 +485,8 @@
     "bucketLabel": "Breakfast",
     "time": 25,
     "servings": 2,
-    "description": "A skillet of eggs, spinach, and feta cuts into easy breakfast wedges.",
-    "source": "classic Italian frittata technique",
+    "description": "Dry sautéed spinach and tangy feta keep these breakfast wedges tender and well seasoned.",
+    "source": "https://www.loveandlemons.com/frittata-recipe/",
     "ingredients": [
       {
         "id": "i1",
@@ -451,28 +497,28 @@
       },
       {
         "id": "i2",
-        "name": "spinach",
+        "name": "baby spinach",
         "amount": 4,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i3",
-        "name": "feta",
+        "name": "vegetarian-rennet feta",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
       },
       {
         "id": "i4",
-        "name": "onion",
+        "name": "yellow onion",
         "amount": 0.5,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "milk",
+        "name": "whole milk",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
@@ -483,12 +529,25 @@
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "kosher salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "black pepper",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Heat the oven to 375°F; soften diced onion and spinach in an oven-safe skillet with olive oil.",
-      "Whisk eggs and milk, pour over vegetables, and scatter feta on top.",
-      "Cook on the stove until the edges set, then bake 10–12 minutes until the center is set."
+      "Heat the oven to 375°F. Soften diced onion in oil in an oven-safe skillet. Add spinach and cook until its moisture evaporates. If the pan is still wet, squeeze the spinach before returning it.",
+      "Whisk eggs, milk, salt and pepper and pour over the vegetables. Scatter crumbled feta and bake until the center no longer jiggles and reaches 160°F, about 12–16 minutes."
     ]
   },
   {
@@ -552,8 +611,8 @@
     "bucketLabel": "Breakfast",
     "time": 20,
     "servings": 2,
-    "description": "Oats become a cozy savory base for greens and a fried egg.",
-    "source": "classic savory oatmeal technique",
+    "description": "Brothy oats topped with browned mushrooms, wilted greens and eggs, with vegetarian hard cheese stirred through.",
+    "source": "https://www.loveandlemons.com/savory-oatmeal/",
     "ingredients": [
       {
         "id": "i1",
@@ -566,7 +625,7 @@
         "id": "i2",
         "name": "vegetable broth",
         "amount": 2,
-        "unit": "cups",
+        "unit": "cup",
         "category": "pantry"
       },
       {
@@ -578,30 +637,51 @@
       },
       {
         "id": "i4",
-        "name": "spinach",
+        "name": "baby spinach",
         "amount": 3,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i5",
+        "name": "cremini mushrooms",
+        "amount": 6,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i6",
         "name": "vegetarian hard Italian-style cheese",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
       },
       {
-        "id": "i6",
-        "name": "butter",
+        "id": "i7",
+        "name": "unsalted butter",
         "amount": 1,
         "unit": "tbsp",
         "category": "dairy"
+      },
+      {
+        "id": "i8",
+        "name": "olive oil",
+        "amount": 2,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "black pepper",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Simmer oats in broth until creamy and stir in vegetarian hard cheese.",
-      "Wilt spinach in butter and fry eggs in the same skillet until whites set.",
-      "Divide oats into bowls and top with spinach and eggs."
+      "Simmer the oats in broth until creamy, stirring occasionally. Off the heat, stir in the grated cheese.",
+      "Brown sliced mushrooms in oil in a wide skillet, leaving them undisturbed before turning. Add spinach and cook just until wilted. Transfer to the oatmeal bowls.",
+      "Melt butter in the skillet and fry the eggs until the whites and yolks are firm. Top the oats with the eggs and black pepper."
     ]
   },
   {
@@ -612,8 +692,8 @@
     "bucketLabel": "Lunch",
     "time": 20,
     "servings": 4,
-    "description": "Chickpeas, crisp cucumber, and tangy yogurt fill soft pita.",
-    "source": "classic Mediterranean chickpea pita technique",
+    "description": "Cumin-seasoned chickpeas, crisp vegetables and a bright lemon-parsley yogurt dressing in warm pita.",
+    "source": "https://www.thekitchn.com/recipe-chickpea-pitasrecipes-from-the-kitchn-177276",
     "ingredients": [
       {
         "id": "i1",
@@ -631,7 +711,7 @@
       },
       {
         "id": "i3",
-        "name": "cucumber",
+        "name": "English cucumber",
         "amount": 1,
         "unit": null,
         "category": "produce"
@@ -645,7 +725,7 @@
       },
       {
         "id": "i5",
-        "name": "greek yogurt",
+        "name": "plain Greek yogurt",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
@@ -659,23 +739,36 @@
       },
       {
         "id": "i7",
-        "name": "parsley",
+        "name": "fresh parsley",
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i8",
-        "name": "feta",
+        "name": "vegetarian-rennet feta",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
+      },
+      {
+        "id": "i9",
+        "name": "ground cumin",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "kosher salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Drain chickpeas and chop cucumber, tomatoes, and parsley.",
-      "Stir yogurt with lemon; toss chickpeas and vegetables with half the sauce.",
-      "Warm pitas, fill with salad, and finish with feta and remaining sauce."
+      "Drain the chickpeas and toss with cumin, half the salt and half the lemon juice. Roughly crush a few. Dice the cucumber and halve the tomatoes.",
+      "Mix the yogurt with chopped parsley, the rest of the lemon juice and salt to taste. Warm the pitas and fill them with chickpeas, vegetables, crumbled feta and dressing."
     ]
   },
   {
@@ -686,8 +779,8 @@
     "bucketLabel": "Lunch",
     "time": 25,
     "servings": 4,
-    "description": "Tomatoes, mozzarella, and basil turn pasta into a satisfying cold lunch.",
-    "source": "classic caprese pasta salad technique",
+    "description": "Warm penne picks up balsamic dressing, tomato juices and basil before the mozzarella goes in.",
+    "source": "https://www.loveandlemons.com/caprese-pasta-salad/",
     "ingredients": [
       {
         "id": "i1",
@@ -700,19 +793,19 @@
         "id": "i2",
         "name": "cherry tomatoes",
         "amount": 2,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i3",
-        "name": "fresh mozzarella",
+        "name": "vegetarian-rennet mozzarella",
         "amount": 8,
         "unit": "oz",
         "category": "dairy"
       },
       {
         "id": "i4",
-        "name": "basil",
+        "name": "fresh basil",
         "amount": 0.5,
         "unit": "cup",
         "category": "produce"
@@ -730,12 +823,19 @@
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Cook penne until al dente, drain, and cool briefly.",
-      "Halve tomatoes and cube mozzarella; whisk oil and balsamic vinegar.",
-      "Toss pasta with tomatoes, mozzarella, basil, and dressing."
+      "Halve the tomatoes and toss with half the salt. Let them sit while the penne cooks.",
+      "Drain the pasta and toss it while warm with oil, the tomatoes and their juices, and 1 tablespoon balsamic. Let it cool slightly before mixing in mozzarella and torn basil.",
+      "Taste for more balsamic and salt. If serving chilled, check the dressing again just before serving."
     ]
   },
   {
@@ -821,8 +921,8 @@
     "bucketLabel": "Lunch",
     "time": 15,
     "servings": 4,
-    "description": "Hummus anchors a wrap packed with crisp vegetables and feta.",
-    "source": "classic hummus wrap technique",
+    "description": "Hummus wraps with crisp vegetables, feta and tangy quick-pickled red onion.",
+    "source": "https://www.loveandlemons.com/spinach-hummus-wrap/",
     "ingredients": [
       {
         "id": "i1",
@@ -836,11 +936,11 @@
         "name": "hummus",
         "amount": 1,
         "unit": "cup",
-        "category": "dairy"
+        "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "cucumber",
+        "name": "English cucumber",
         "amount": 1,
         "unit": null,
         "category": "produce"
@@ -854,9 +954,9 @@
       },
       {
         "id": "i5",
-        "name": "spinach",
+        "name": "baby spinach",
         "amount": 2,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
@@ -868,16 +968,36 @@
       },
       {
         "id": "i7",
-        "name": "feta",
+        "name": "vegetarian-rennet feta",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
+      },
+      {
+        "id": "i8",
+        "name": "red onion",
+        "amount": 0.5,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i9",
+        "name": "red wine vinegar",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "kosher salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Spread each tortilla with hummus.",
-      "Cut vegetables into thin strips and divide with spinach and feta among tortillas.",
-      "Roll tightly, slice, and serve."
+      "Thinly slice the onion and toss with vinegar and salt. Let it stand for at least 10 minutes, then drain.",
+      "Spread hummus on each tortilla and layer dry spinach over it. Add thinly sliced vegetables, feta and drained onions. For packed lunches, keep the cucumber and onions separate until serving, or blot them well before rolling."
     ]
   },
   {
@@ -955,8 +1075,8 @@
     "bucketLabel": "Lunch",
     "time": 25,
     "servings": 4,
-    "description": "Quinoa, black beans, corn, and lime pack well for lunch.",
-    "source": "classic quinoa-and-bean salad technique",
+    "description": "Charred corn and black beans tossed with warm quinoa and a lime-cumin dressing.",
+    "source": "https://frommybowl.com/southwest-quinoa-salad/",
     "ingredients": [
       {
         "id": "i1",
@@ -977,7 +1097,7 @@
         "name": "frozen corn",
         "amount": 1,
         "unit": "cup",
-        "category": "pantry"
+        "category": "produce"
       },
       {
         "id": "i4",
@@ -1006,12 +1126,25 @@
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
+      },
+      {
+        "id": "i8",
+        "name": "ground cumin",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Cook quinoa according to the package directions and cool slightly.",
-      "Thaw corn; dice pepper and chop cilantro.",
-      "Toss quinoa with drained beans, corn, pepper, lime, oil, and cilantro."
+      "Rinse and cook the quinoa according to its package. Thaw and dry the corn, then sear in a wide skillet with a little oil until browned in spots.",
+      "Whisk the remaining oil with lime juice, cumin and salt and toss with the warm quinoa. Fold in drained beans, corn, diced pepper and chopped cilantro. If serving cold, taste again for salt and lime just before serving."
     ]
   },
   {
@@ -1022,14 +1155,14 @@
     "bucketLabel": "Lunch",
     "time": 20,
     "servings": 4,
-    "description": "White beans make a tomato soup substantial enough for lunch.",
-    "source": "classic tomato-and-white-bean soup technique",
+    "description": "Browned tomato paste, creamy white beans and a squeeze of lemon make a quick lunch soup.",
+    "source": "https://www.themediterraneandish.com/white-bean-soup/",
     "ingredients": [
       {
         "id": "i1",
         "name": "crushed tomatoes",
-        "amount": 1,
-        "unit": "can",
+        "amount": 14,
+        "unit": "oz",
         "category": "pantry"
       },
       {
@@ -1043,21 +1176,21 @@
         "id": "i3",
         "name": "vegetable broth",
         "amount": 2,
-        "unit": "cups",
+        "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i4",
-        "name": "onion",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "garlic",
+        "name": "garlic cloves",
         "amount": 2,
-        "unit": "cloves",
+        "unit": "clove",
         "category": "produce"
       },
       {
@@ -1069,16 +1202,44 @@
       },
       {
         "id": "i7",
+        "name": "tomato paste",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "lemon juice",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "produce"
+      },
+      {
+        "id": "i9",
+        "name": "fresh parsley",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "produce"
+      },
+      {
+        "id": "i10",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
         "name": "bread",
         "amount": 4,
-        "unit": "slices",
+        "unit": "slice",
         "category": "grains"
       }
     ],
     "steps": [
-      "Soften onion and garlic in olive oil.",
-      "Add tomatoes, drained beans, and broth; simmer 15 minutes, blending a portion if you want a creamier soup.",
-      "Serve with toasted bread."
+      "Soften diced onion in oil with a pinch of salt. Add minced garlic and tomato paste and stir until the paste darkens slightly.",
+      "Add tomatoes, drained beans and broth, then simmer until the flavors come together. Briefly pulse an immersion blender in one area of the pot, or mash a few beans against the side to thicken.",
+      "Finish with lemon, chopped parsley and salt to taste. Serve with toast."
     ]
   },
   {
@@ -1216,15 +1377,15 @@
     "bucketLabel": "Lunch",
     "time": 25,
     "servings": 4,
-    "description": "Crisp tofu and broccoli go over rice with a sesame-soy glaze.",
-    "source": "classic sesame tofu bowl technique",
+    "description": "Crisp tofu and broccoli over rice with a sticky soy glaze and a toasted sesame finish.",
+    "source": "https://www.budgetbytes.com/pan-fried-sesame-tofu-with-broccoli/",
     "ingredients": [
       {
         "id": "i1",
         "name": "firm tofu",
         "amount": 14,
         "unit": "oz",
-        "category": "dairy"
+        "category": "produce"
       },
       {
         "id": "i2",
@@ -1242,44 +1403,58 @@
       },
       {
         "id": "i4",
-        "name": "soy sauce",
+        "name": "low-sodium soy sauce",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i5",
-        "name": "sesame oil",
+        "name": "neutral oil",
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i6",
+        "name": "toasted sesame oil",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i7",
         "name": "honey",
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i7",
+        "id": "i8",
         "name": "rice vinegar",
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i8",
+        "id": "i9",
         "name": "sesame seeds",
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "cornstarch",
+        "amount": 2,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Cook rice according to the package directions.",
-      "Pat tofu dry and cube; brown in sesame oil, then add broccoli and cook until tender-crisp.",
-      "Mix soy sauce, honey, and vinegar; glaze tofu and broccoli and serve over rice with sesame seeds."
+      "Cook the rice according to its package. Press the tofu dry, cube it and toss with cornstarch.",
+      "Heat the neutral oil in a wide skillet. Brown the tofu in an uncrowded layer, turning once the first side has a crust. Move it to a plate. Cut the broccoli into florets and sear until crisp-tender, adding a splash of water and covering briefly if needed.",
+      "Whisk soy sauce, honey and vinegar. Return the tofu to the pan and toss with the glaze just until it coats. Off heat, add sesame oil and seeds. Serve over rice."
     ]
   },
   {

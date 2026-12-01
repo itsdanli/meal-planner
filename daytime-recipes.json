@@ -7,41 +7,57 @@
     "bucketLabel": "Breakfast",
     "time": 10,
     "servings": 2,
-    "description": "Warm oats with banana and peanut butter.",
+    "description": "Hot peanut butter oats with soft banana and a crunchy toasted peanut topping.",
     "ingredients": [
       {
-        "id": "breakfast-banana-oats-0",
+        "id": "i1",
         "name": "rolled oats",
         "amount": 1,
         "unit": "cup",
-        "category": "pantry"
+        "category": "grains"
       },
       {
-        "id": "breakfast-banana-oats-1",
-        "name": "milk",
+        "id": "i2",
+        "name": "whole milk",
         "amount": 2,
         "unit": "cup",
         "category": "dairy"
       },
       {
-        "id": "breakfast-banana-oats-2",
+        "id": "i3",
         "name": "banana",
         "amount": 2,
         "unit": null,
         "category": "produce"
       },
       {
-        "id": "breakfast-banana-oats-3",
+        "id": "i4",
         "name": "peanut butter",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
+      },
+      {
+        "id": "i5",
+        "name": "unsalted roasted peanuts",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i6",
+        "name": "kosher salt",
+        "amount": 0.125,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Combine oats and milk in a saucepan. Bring to a gentle simmer and cook for 5\u20137 minutes, stirring, until creamy.",
-      "Divide between bowls. Slice the bananas and add with the peanut butter."
-    ]
+      "Toast the peanuts briefly in a dry skillet until fragrant. Chop them roughly.",
+      "Bring milk and salt to a gentle simmer. Stir in the oats and one mashed banana and cook, stirring, until creamy, about 5 minutes.",
+      "Stir in the peanut butter, divide into bowls, and top with the second banana sliced and the toasted peanuts."
+    ],
+    "source": "https://www.thekitchn.com/peanut-butter-oatmeal-recipe-23215397"
   },
   {
     "id": "breakfast-spinach-eggs",
@@ -51,41 +67,63 @@
     "bucketLabel": "Breakfast",
     "time": 15,
     "servings": 2,
-    "description": "Soft scrambled eggs, spinach, and crisp toast.",
+    "description": "Soft scrambled eggs and lemony spinach on crisp buttered toast.",
     "ingredients": [
       {
-        "id": "breakfast-spinach-eggs-0",
+        "id": "i1",
         "name": "eggs",
         "amount": 4,
         "unit": null,
         "category": "dairy"
       },
       {
-        "id": "breakfast-spinach-eggs-1",
-        "name": "spinach",
+        "id": "i2",
+        "name": "baby spinach",
         "amount": 2,
         "unit": "cup",
         "category": "produce"
       },
       {
-        "id": "breakfast-spinach-eggs-2",
-        "name": "butter",
+        "id": "i3",
+        "name": "unsalted butter",
         "amount": 1,
         "unit": "tbsp",
         "category": "dairy"
       },
       {
-        "id": "breakfast-spinach-eggs-3",
+        "id": "i4",
         "name": "bread",
         "amount": 4,
         "unit": "slice",
+        "category": "grains"
+      },
+      {
+        "id": "i5",
+        "name": "kosher salt",
+        "amount": 0.125,
+        "unit": "tsp",
         "category": "pantry"
+      },
+      {
+        "id": "i6",
+        "name": "lemon juice",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "chives",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "produce"
       }
     ],
     "steps": [
-      "Toast the bread. Melt butter in a skillet over medium heat and wilt the spinach for 2 minutes.",
-      "Beat the eggs and pour into the skillet. Stir gently until fully set, then divide over the toast."
-    ]
+      "Toast the bread. Wilt the spinach in half the butter, then add lemon juice and transfer the spinach to the toast, leaving excess liquid behind.",
+      "Whisk eggs with salt. Melt the remaining butter over medium-low and gently stir the eggs until set but still soft. Spoon onto the spinach and finish with chopped chives."
+    ],
+    "source": "https://smittenkitchen.com/2013/04/spinach-and-smashed-egg-toast/"
   },
   {
     "id": "breakfast-yogurt-bowls",
@@ -95,31 +133,31 @@
     "bucketLabel": "Breakfast",
     "time": 5,
     "servings": 2,
-    "description": "A quick breakfast with yogurt, berries, and crunchy granola.",
+    "description": "Cold Greek yogurt, juicy berries and well-toasted granola, finished with a little honey to taste.",
     "ingredients": [
       {
-        "id": "breakfast-yogurt-bowls-0",
-        "name": "greek yogurt",
+        "id": "i1",
+        "name": "plain Greek yogurt",
         "amount": 2,
         "unit": "cup",
         "category": "dairy"
       },
       {
-        "id": "breakfast-yogurt-bowls-1",
+        "id": "i2",
         "name": "berries",
         "amount": 1,
         "unit": "cup",
         "category": "produce"
       },
       {
-        "id": "breakfast-yogurt-bowls-2",
-        "name": "granola",
+        "id": "i3",
+        "name": "toasted granola",
         "amount": 0.5,
         "unit": "cup",
         "category": "pantry"
       },
       {
-        "id": "breakfast-yogurt-bowls-3",
+        "id": "i4",
         "name": "honey",
         "amount": 2,
         "unit": "tsp",
@@ -127,9 +165,10 @@
       }
     ],
     "steps": [
-      "Divide yogurt between two bowls.",
-      "Top with washed berries, granola, and honey. Serve immediately."
-    ]
+      "Divide the yogurt between bowls. Rinse and dry the berries, halving any large ones, and spoon them over the yogurt.",
+      "Taste before adding honey. Scatter the toasted granola just before serving so it stays crunchy."
+    ],
+    "source": "https://gefwc.trihealth.com/-/media/gefwc/documents/services/dietitian/cooking-demo-recipe-book.pdf#page=38"
   },
   {
     "id": "breakfast-bean-quesadillas",
@@ -139,49 +178,71 @@
     "bucketLabel": "Breakfast",
     "time": 20,
     "servings": 2,
-    "description": "Crisp tortillas filled with eggs, beans, and cheddar.",
+    "description": "Crisp tortillas with soft eggs, smoky mashed black beans, melted cheddar and salsa for dipping.",
     "ingredients": [
       {
-        "id": "breakfast-bean-quesadillas-0",
+        "id": "i1",
         "name": "eggs",
         "amount": 3,
         "unit": null,
         "category": "dairy"
       },
       {
-        "id": "breakfast-bean-quesadillas-1",
+        "id": "i2",
         "name": "canned black beans",
         "amount": 1,
         "unit": "cup",
         "category": "pantry"
       },
       {
-        "id": "breakfast-bean-quesadillas-2",
-        "name": "cheddar",
+        "id": "i3",
+        "name": "vegetarian cheddar",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
       },
       {
-        "id": "breakfast-bean-quesadillas-3",
+        "id": "i4",
         "name": "flour tortillas",
         "amount": 2,
         "unit": null,
-        "category": "pantry"
+        "category": "grains"
       },
       {
-        "id": "breakfast-bean-quesadillas-4",
+        "id": "i5",
         "name": "olive oil",
         "amount": 2,
         "unit": "tsp",
         "category": "pantry"
+      },
+      {
+        "id": "i6",
+        "name": "ground cumin",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "kosher salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "salsa",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Drain and rinse the beans. Beat the eggs. Heat half the oil in a skillet and scramble the eggs until fully set.",
-      "Divide eggs, beans, and grated cheddar over half of each tortilla; fold closed.",
-      "Heat the remaining oil in the skillet. Cook the quesadillas for 2\u20133 minutes per side, until crisp and hot throughout."
-    ]
+      "Drain the beans and warm with cumin, half the salt and a splash of water. Mash roughly so the beans stay inside the tortilla.",
+      "Season the beaten eggs with the remaining salt and scramble gently in half the oil. Spread beans over the tortillas, add eggs and grated cheddar, and fold closed.",
+      "Brush the skillet with the remaining oil. Cook the quesadillas until golden on both sides and the cheese melts, about 2–3 minutes per side. Serve with salsa."
+    ],
+    "source": "https://www.budgetbytes.com/chili-garlic-breakfast-quesadilla/"
   },
   {
     "id": "lunch-chickpea-wraps",
@@ -296,48 +357,63 @@
     "bucketLabel": "Lunch",
     "time": 10,
     "servings": 2,
-    "description": "Fresh tomato, mozzarella, and basil on bread.",
+    "description": "Seasoned tomato, creamy mozzarella and basil on crisp, olive-oil-toasted bread.",
     "ingredients": [
       {
-        "id": "lunch-tomato-mozzarella-0",
-        "name": "bread",
+        "id": "i1",
+        "name": "sourdough bread",
         "amount": 4,
         "unit": "slice",
-        "category": "pantry"
+        "category": "grains"
       },
       {
-        "id": "lunch-tomato-mozzarella-1",
-        "name": "fresh mozzarella",
+        "id": "i2",
+        "name": "vegetarian-rennet mozzarella",
         "amount": 4,
         "unit": "oz",
         "category": "dairy"
       },
       {
-        "id": "lunch-tomato-mozzarella-2",
+        "id": "i3",
         "name": "tomato",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
-        "id": "lunch-tomato-mozzarella-3",
-        "name": "basil",
+        "id": "i4",
+        "name": "fresh basil",
         "amount": 0.25,
         "unit": "cup",
         "category": "produce"
       },
       {
-        "id": "lunch-tomato-mozzarella-4",
+        "id": "i5",
         "name": "olive oil",
         "amount": 2,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i6",
+        "name": "kosher salt",
+        "amount": 0.125,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "black pepper",
+        "amount": 0.125,
         "unit": "tsp",
         "category": "pantry"
       }
     ],
     "steps": [
-      "Slice the tomato and mozzarella. Wash and dry the basil.",
-      "Drizzle bread with olive oil, layer with tomato, mozzarella, and basil, and close the sandwiches."
-    ]
+      "Toast the bread on both sides and brush the inside faces with olive oil. Slice the tomato and mozzarella. Pat the mozzarella dry.",
+      "Season both sides of the tomato with salt and pepper, then layer with the cheese and basil. Close the sandwiches and serve while the bread is still crisp."
+    ],
+    "source": "https://www.loveandlemons.com/caprese-sandwich/"
   },
   {
     "id": "lunch-peanut-noodles",
