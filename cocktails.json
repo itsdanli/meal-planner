@@ -48,7 +48,7 @@
     ],
     "steps": [
       "Run a grapefruit wedge around the rim of the glass and dip in salt.",
-      "Fill the glass with ice. Add tequila, grapefruit juice, lime juice, and agave syrup.",
+      "Fill the glass with ice. Add tequila and the citrus juices. Start with half the agave syrup and adjust to the sweetness of the grapefruit.",
       "Top with club soda and stir gently once.",
       "Garnish with a grapefruit wedge."
     ],
@@ -61,24 +61,22 @@
     "name": "Hugo Spritz",
     "bucket": "summer",
     "bucketLabel": "Summer",
-    "description": "A delicate Northern Italian spritz with elderflower liqueur, fresh mint, and Prosecco. Lighter and more floral than an Aperol Spritz — perfect for a hot afternoon.",
-    "source": "classic Alpine aperitivo, originated in South Tyrol",
+    "description": "A drier elderflower spritz with chilled Prosecco, fresh mint and a splash of club soda.",
+    "source": "https://www.washingtonpost.com/recipes/hugo-spritz/",
     "servings": 1,
     "glassware": "Wine glass",
     "difficulty": "easy",
     "ingredients": [
-      { "id": "i1", "name": "Prosecco (dry)", "amount": 3, "unit": "oz" },
-      { "id": "i2", "name": "St-Germain elderflower liqueur", "amount": 1.5, "unit": "oz" },
+      { "id": "i1", "name": "Prosecco (dry)", "amount": 4, "unit": "oz" },
+      { "id": "i2", "name": "St-Germain elderflower liqueur", "amount": 0.5, "unit": "oz" },
       { "id": "i3", "name": "club soda", "amount": 1, "unit": "oz" },
       { "id": "i4", "name": "fresh mint sprigs", "amount": 3, "unit": null },
       { "id": "i5", "name": "fresh lime slice", "amount": 1, "unit": null },
       { "id": "i6", "name": "ice", "amount": 1, "unit": "handful" }
     ],
     "steps": [
-      "Fill a wine glass with ice.",
-      "Lightly slap the mint sprigs between your palms to release the oils, then add to the glass.",
-      "Add elderflower liqueur, then Prosecco, then a splash of soda.",
-      "Stir very gently once. Garnish with a lime slice and extra mint."
+      "Fill a wine glass with ice. Lightly clap the mint sprigs between your palms and set them in the glass.",
+      "Add elderflower liqueur, cold Prosecco and club soda. Stir gently once and finish with lime."
     ]
   },
   {
@@ -120,12 +118,12 @@
     "ingredients": [
       { "id": "i1", "name": "bourbon or rye whiskey", "amount": 2, "unit": "oz" },
       { "id": "i2", "name": "Angostura bitters", "amount": 2, "unit": "dashes" },
-      { "id": "i3", "name": "demerara or simple syrup (or 1 sugar cube)", "amount": 0.25, "unit": "oz" },
+      { "id": "i3", "name": "1:1 demerara or simple syrup (or 1 sugar cube)", "amount": 0.25, "unit": "oz" },
       { "id": "i4", "name": "orange peel, for garnish", "amount": 1, "unit": null },
       { "id": "i5", "name": "ice (one large cube preferred)", "amount": 1, "unit": "cube" }
     ],
     "steps": [
-      "Add syrup and bitters to a rocks glass. If using a sugar cube, muddle it with the bitters and a few drops of water until dissolved.",
+      "Add 1:1 syrup and bitters to a rocks glass. For 1:1 syrup, use equal parts sugar and water. If using a sugar cube, muddle it with bitters and a few drops of water until dissolved.",
       "Add the whiskey and stir briefly.",
       "Add one large ice cube (or several smaller ones). Stir for 20–30 seconds until well-chilled and slightly diluted.",
       "Express the orange peel over the glass: hold it skin-side down over the drink and give it a firm twist to release the oils. Run the peel around the rim, then drop it in."
@@ -190,7 +188,7 @@
     "bucket": "party",
     "bucketLabel": "Party / Batch",
     "description": "A Spanish classic made for a crowd — red wine with brandy, orange juice, and muddled fruit, steeped overnight for deep flavor. Makes a full pitcher. Based on the highly rated NYT Cooking recipe.",
-    "source": "cooking.nytimes.com",
+    "source": "https://www.bonappetit.com/recipe/red-wine-sangria",
     "servings": 8,
     "glassware": "Wine glass or rocks glass over ice",
     "difficulty": "easy",
@@ -205,10 +203,9 @@
       { "id": "i8", "name": "club soda (to top off when serving)", "amount": 4, "unit": "oz" }
     ],
     "steps": [
-      "Combine wine, brandy, orange juice, simple syrup, and all sliced fruit in a large pitcher. Stir well.",
-      "Cover and refrigerate at least 2 hours, ideally overnight — the longer it sits, the better the fruit infuses.",
-      "When ready to serve, taste and adjust sweetness with more syrup if needed.",
-      "Pour over ice-filled glasses and top each glass with a splash of club soda. Spoon in some fruit from the pitcher."
+      "Combine wine, brandy or Cointreau, orange juice, and sliced fruit in a pitcher. Stir in half the simple syrup.",
+      "Cover and refrigerate at least 2 hours. Taste the chilled sangria and add the remaining syrup a little at a time only if needed.",
+      "Pour over ice, add fruit from the pitcher, and top each glass with a little cold club soda just before serving."
     ],
     "mocktail": {
       "description": "Use dealcoholized red wine (e.g. Ariel Cabernet) or substitute with equal parts grape juice and cranberry juice. Skip the brandy and increase OJ to 6 oz. Everything else stays the same."
@@ -234,6 +231,7 @@
       { "id": "i7", "name": "ice", "amount": 1, "unit": "handful" }
     ],
     "steps": [
+      "Taste the watermelon juice. Use sweet, ripe watermelon and adjust the fresh lime to taste if the juice is especially sweet or tart.",
       "Make the watermelon juice: blend cubed seedless watermelon until smooth, then strain through a fine-mesh sieve. You need about 3 oz per drink. Can be done up to a day ahead — store in the fridge.",
       "Run a lime wedge around the rim of a rocks glass and dip in salt or Tajín.",
       "Combine tequila, watermelon juice, lime juice, and Cointreau in a shaker with ice. Shake hard for 10 seconds.",
@@ -250,7 +248,7 @@
     "bucket": "party",
     "bucketLabel": "Party / Batch",
     "description": "A scaled-up version of the classic margarita built for a group — mix it ahead, keep it cold, and serve over ice. No shaking required. Tested ratio from Serious Eats.",
-    "source": "seriouseats.com",
+    "source": "https://www.liquor.com/recipes/margaritas-by-the-pitcher/",
     "servings": 8,
     "glassware": "Rocks glass or margarita glass",
     "difficulty": "easy",
@@ -264,10 +262,9 @@
       { "id": "i7", "name": "lime wheels, for garnish", "amount": 8, "unit": null }
     ],
     "steps": [
-      "Combine tequila, Cointreau, lime juice, and water in a large pitcher. Stir well. Taste — if it needs sweetness, stir in agave syrup.",
-      "Refrigerate until cold, at least 1 hour. Can be made up to 24 hours ahead.",
-      "When serving, salt the rims of glasses (optional), fill with ice, and pour the margarita mixture over.",
-      "Garnish each glass with a lime wheel. Give the pitcher a stir before each pour."
+      "Combine tequila, orange liqueur and fresh lime juice. Refrigerate until cold, at least 1 hour.",
+      "Stir in half the measured water, then taste a small pour over fresh ice. Add the remaining water in small amounts if the drink still tastes too strong. Add a little agave only if it needs sweetness.",
+      "Salt the rims if you like, fill the glasses with fresh ice and stir the pitcher before each pour. Garnish with lime."
     ]
   }
 ]

@@ -85,7 +85,7 @@
       },
       {
         "id": "i3",
-        "name": "cheddar",
+        "name": "vegetarian cheddar",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
@@ -434,7 +434,7 @@
     "time": 5,
     "servings": 2,
     "description": "Fruit, nuts, and honey make cottage cheese a quick breakfast.",
-    "source": "classic cottage cheese breakfast bowl",
+    "source": "https://www.budgetbytes.com/cottage-cheese-breakfast-bowls-6-ways/",
     "ingredients": [
       {
         "id": "i1",
@@ -473,8 +473,8 @@
       }
     ],
     "steps": [
-      "Divide cottage cheese between bowls.",
-      "Slice bananas and top with berries, walnuts, and honey."
+      "Toast the walnuts in a dry skillet until fragrant. Let them cool slightly and chop them.",
+      "Divide the cottage cheese into bowls. Top with sliced banana, berries, toasted walnuts and a little honey."
     ]
   },
   {
@@ -1027,7 +1027,7 @@
       },
       {
         "id": "i3",
-        "name": "cheddar",
+        "name": "vegetarian cheddar",
         "amount": 4,
         "unit": "slices",
         "category": "dairy"
@@ -1294,11 +1294,18 @@
         "amount": 4,
         "unit": "leaves",
         "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "kosher salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
       }
     ],
     "steps": [
       "Hard-boil eggs, cool, peel, and chop.",
-      "Mix eggs with mayonnaise, mustard, and sliced scallions.",
+      "Mix eggs with mayonnaise, mustard and sliced scallions. Taste, then season with salt before assembling.",
       "Layer egg salad and lettuce between bread slices."
     ]
   },
@@ -1366,7 +1373,7 @@
     "steps": [
       "Warm falafel and pita according to package directions.",
       "Chop cucumber, tomatoes, and onion; stir yogurt with lemon.",
-      "Fill pitas with falafel and vegetables, then spoon yogurt sauce over them."
+      "Fill the pitas with falafel and vegetables. Spoon over the yogurt sauce just before eating, or pack the sauce separately for lunch."
     ]
   },
   {

@@ -2,6 +2,12 @@
 
 This is the baseline review from before the first recipe refresh. Its counts describe the original catalog.
 
+## Implementation status
+
+The 70 recipes marked Revise have been updated, all seven retirements are out of the rotation, and all four proposed additions are in the catalog with credited photos. Retired records remain available to saved plans.
+
+Kitchen checks still include flavor and hands-on timing, plus the side-by-side comparisons noted below. Use household feedback to decide whether any closely related recipes should share a slot. Keep both entries available until that decision.
+
 Start with the recipes already in rotation. Of 114 entries, 37 are keepers, 70 have a proposed revision, and 7 are candidates to retire. The review covers 69 dinners, 28 breakfasts and lunches, 10 cocktails, 4 smoothies, and 3 smoker recipes. Published recipes support the priority changes. Household taste and the planner’s adapted versions still need kitchen testing.
 
 ## Requirements for the refresh

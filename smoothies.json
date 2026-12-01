@@ -7,20 +7,23 @@
     "time": 5,
     "servings": 1,
     "description": "Spinach disappears into a creamy banana-mango base — you taste tropical fruit, not vegetables. One of the best gateway green smoothies for skeptics.",
-    "source": "minimalistbaker.com",
-    "tags": ["vegan", "dairy-free"],
+    "source": "https://minimalistbaker.com/mango-ginger-kale-green-smoothie/",
+    "tags": [
+      "vegan",
+      "dairy-free"
+    ],
     "ingredients": [
       { "id": "i1", "name": "frozen banana", "amount": 1, "unit": null },
       { "id": "i2", "name": "fresh spinach", "amount": 2, "unit": "cups" },
       { "id": "i3", "name": "unsweetened almond milk", "amount": 1, "unit": "cup" },
       { "id": "i4", "name": "frozen mango chunks", "amount": 0.5, "unit": "cup" },
       { "id": "i5", "name": "fresh ginger, grated", "amount": 0.5, "unit": "tsp" },
-      { "id": "i6", "name": "hemp seeds (optional)", "amount": 1, "unit": "tbsp" }
+      { "id": "i6", "name": "hemp seeds (optional)", "amount": 1, "unit": "tbsp" },
+      { "id": "i7", "name": "maple syrup (optional)", "amount": 1, "unit": "tsp" }
     ],
     "steps": [
-      "Add almond milk and spinach to the blender first — liquid and greens at the bottom helps everything blend smooth.",
-      "Add frozen banana, mango, and ginger. Blend on high for 60 seconds until completely smooth.",
-      "Taste and add a small drizzle of honey if more sweetness is needed. Blend briefly and serve immediately."
+      "Pour the almond milk into the blender and add the spinach. Add frozen banana, mango and ginger plus the hemp seeds if using.",
+      "Blend until smooth. Taste, then add maple syrup only if needed and blend again. Serve cold."
     ]
   },
   {
@@ -32,19 +35,22 @@
     "servings": 1,
     "description": "A thick, creamy post-workout smoothie built around Greek yogurt and vanilla protein powder. Tastes like a strawberry milkshake but actually keeps you full.",
     "source": "wellplated.com",
-    "tags": ["high-protein", "gluten-free"],
+    "tags": [
+      "high-protein",
+      "gluten-free"
+    ],
     "ingredients": [
       { "id": "i1", "name": "frozen strawberries", "amount": 1, "unit": "cup" },
       { "id": "i2", "name": "frozen banana", "amount": 0.5, "unit": null },
       { "id": "i3", "name": "plain Greek yogurt", "amount": 0.5, "unit": "cup" },
       { "id": "i4", "name": "vanilla protein powder", "amount": 1, "unit": "scoop" },
       { "id": "i5", "name": "milk (dairy or oat)", "amount": 0.75, "unit": "cup" },
-      { "id": "i6", "name": "honey", "amount": 1, "unit": "tsp" }
+      { "id": "i6", "name": "honey (optional)", "amount": 1, "unit": "tsp" }
     ],
     "steps": [
-      "Add all ingredients to the blender. Start on low, then increase to high.",
+      "Add everything except the honey to the blender. Start on low, then increase to high.",
       "Blend for 45–60 seconds until smooth and thick. If too thick to blend, add milk 1 tbsp at a time.",
-      "Pour into a glass and serve immediately."
+      "Taste before adding any honey, especially if the protein powder is sweetened. Blend briefly if needed, then serve."
     ]
   },
   {

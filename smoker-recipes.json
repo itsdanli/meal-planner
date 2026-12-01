@@ -48,30 +48,26 @@
     "servings": 4,
     "leftovers": true,
     "difficulty": "intermediate",
-    "description": "The legendary 3-2-1 method — 3 hours unwrapped, 2 hours foil-wrapped with butter and brown sugar, 1 hour sauced — produces ribs so tender they nearly fall off the bone.",
-    "source": "traeger.com",
+    "description": "Pellet-smoked ribs with a thin glaze. Start checking during the wrap stage so the ribs come off with the bite you like.",
+    "source": "https://www.traeger.com/recipes/3-2-1-baby-back-ribs",
     "ingredients": [
       { "id": "i1", "name": "baby back ribs", "amount": 2, "unit": "racks" },
       { "id": "i2", "name": "yellow mustard (binder)", "amount": 2, "unit": "tbsp" },
       { "id": "i3", "name": "BBQ dry rub", "amount": 4, "unit": "tbsp" },
       { "id": "i4", "name": "unsalted butter", "amount": 4, "unit": "tbsp" },
-      { "id": "i5", "name": "brown sugar", "amount": 4, "unit": "tbsp" },
-      { "id": "i6", "name": "honey", "amount": 2, "unit": "tbsp" },
-      { "id": "i7", "name": "apple juice (for spritzing)", "amount": 0.25, "unit": "cup" },
-      { "id": "i8", "name": "BBQ sauce", "amount": 1, "unit": "cup" }
+      { "id": "i5", "name": "brown sugar", "amount": 2, "unit": "tbsp" },
+      { "id": "i7", "name": "unsweetened apple juice (optional)", "amount": 0.25, "unit": "cup" },
+      { "id": "i8", "name": "BBQ sauce", "amount": 0.5, "unit": "cup" }
     ],
     "steps": [
-      "Preheat Traeger to 225°F. Remove the silverskin membrane from the back of each rack — grip with a paper towel for traction and pull it off.",
-      "Coat the ribs with a thin layer of mustard as a binder, then season all over with dry rub. Pat it in gently.",
-      "Place ribs bone-side down on the grill. Smoke at 225°F for 3 hours, spritzing with apple juice every 45 minutes after the first hour.",
-      "Remove ribs and place each rack on a double layer of heavy-duty foil. Top each rack with 2 tbsp butter, 2 tbsp brown sugar, and 1 tbsp honey. Wrap tightly and return to the grill.",
-      "Cook wrapped at 225°F for 2 more hours.",
-      "Unwrap the ribs, brush generously with BBQ sauce, and return to the grill unwrapped for 1 final hour to set the sauce. The ribs are done when the meat has pulled back from the bone tips by about ¼ inch.",
-      "Rest for 10 minutes, then slice between the bones and serve."
+      "Preheat the pellet grill to 225°F. Remove the membrane from the underside of the racks. Spread on a thin layer of mustard and season with the rub.",
+      "Smoke unwrapped, bone-side down, for about 3 hours, until the rub has set and the surface has darkened. Spritz lightly with unsweetened apple juice only if the surface looks dry.",
+      "Put each rack on heavy foil with half the butter and brown sugar. Wrap tightly and return to the grill. Start checking after 60 minutes for a firmer bite. Leave wrapped up to 2 hours for softer ribs, checking every 20 minutes after the first hour.",
+      "Unwrap and brush with a thin coat of barbecue sauce. Return to the grill until the glaze is set and a temperature probe slides between the bones with very little resistance. Start checking after 30 minutes and allow longer if needed. Rest for 10 minutes before slicing."
     ],
     "tips": [
-      "The 3-2-1 timing is a guideline — start checking during the last foil hour and pull when tender but not mushy.",
-      "St. Louis-style spare ribs are larger; adjust to 3-2-1 at minimum or 4-2-1 for a meatier rack."
+      "Use a savory rub and a tangy sauce if you prefer less sweetness. Taste the sauce before glazing, as the wrap already contains brown sugar.",
+      "Check for tenderness between bones, away from the bone itself. Use the shorter wrapped stage for cleaner slices with a firmer bite."
     ]
   },
   {

@@ -1797,7 +1797,7 @@
       },
       {
         "id": "i11",
-        "name": "crumbled feta",
+        "name": "vegetarian-rennet feta",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
@@ -2123,7 +2123,7 @@
       },
       {
         "id": "i5",
-        "name": "Calabrian chili paste",
+        "name": "vegetarian Calabrian chili paste",
         "amount": 2,
         "unit": "tsp",
         "category": "pantry"
@@ -3402,7 +3402,7 @@
     "servings": 4,
     "leftovers": true,
     "description": "Classic Chinese fried rice with scrambled egg, peas, scallions, and a wok-charred soy-sesame glaze. Best made with day-old rice — the fastest meal in the Asian rotation.",
-    "source": "classic Chinese technique",
+    "source": "https://www.seriouseats.com/easy-vegetable-fried-rice-recipe",
     "ingredients": [
       {
         "id": "i1",
@@ -3483,11 +3483,11 @@
       }
     ],
     "steps": [
-      "If using microwave rice, cook and spread on a plate to cool completely — cold, dry rice is the key to not getting mush. Break up any clumps with your hands.",
+      "Break up any clumps in the chilled rice before heating the wok.",
       "Whisk eggs with a pinch of salt and white pepper. Heat 1 tbsp oil in a large wok or skillet over high heat. Add eggs and scramble softly, 30–45 seconds — leave them slightly underdone. Transfer to a plate.",
       "Add remaining 2 tbsp oil to the wok over high heat. Add garlic and ginger; cook 20 seconds until fragrant.",
       "Add rice and press into a single layer. Let cook undisturbed 1–2 minutes to develop some char, then toss and repeat once more.",
-      "Pour in soy sauce and sugar; toss to coat evenly. Add peas, green onions, and scrambled eggs. Toss everything together 1 minute until heated through.",
+      "Pour in soy sauce and sugar and toss. Add peas, green onions and scrambled eggs, and stir-fry until steaming hot throughout.",
       "Off heat, drizzle with sesame oil and toss. Taste and adjust soy. Serve immediately."
     ],
     "proteins": [
@@ -3506,7 +3506,8 @@
         "amount": "1 lb",
         "instructions": "Season with salt and white pepper. Stir-fry in 1 tbsp oil 1–2 min per side until pink. Remove, then add back in at the very end."
       }
-    ]
+    ],
+    "timingNote": "Use chilled rice prepared ahead. If cooking it fresh, spread it in a shallow layer and refrigerate promptly until cool."
   },
   {
     "id": "vietnamese-lemongrass-bowls",
@@ -4228,7 +4229,7 @@
       },
       {
         "id": "i5",
-        "name": "fresh mozzarella, torn into pieces",
+        "name": "vegetarian-rennet mozzarella",
         "amount": 8,
         "unit": "oz",
         "category": "dairy"
@@ -6422,7 +6423,7 @@
       },
       {
         "id": "i7",
-        "name": "feta",
+        "name": "vegetarian-rennet feta",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
@@ -6837,7 +6838,7 @@
     "servings": 4,
     "leftovers": true,
     "description": "Eggs, beans, and warm tortillas make a substantial breakfast-for-dinner.",
-    "source": "classic Mexican huevos rancheros technique",
+    "source": "https://www.loveandlemons.com/huevos-rancheros/",
     "ingredients": [
       {
         "id": "i1",
@@ -6876,7 +6877,7 @@
       },
       {
         "id": "i6",
-        "name": "feta",
+        "name": "vegetarian-rennet feta",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
@@ -6897,8 +6898,8 @@
       }
     ],
     "steps": [
-      "Warm beans and salsa in separate small pans; warm tortillas until pliable.",
-      "Fry eggs in oil until whites set and yolks reach your preference.",
+      "Warm the beans and salsa in separate small pans. Toast each tortilla in a hot, dry skillet until lightly crisp in spots.",
+      "Fry the eggs in oil until the whites and yolks are firm.",
       "Layer tortillas with beans, salsa, and eggs; finish with avocado, feta, and cilantro."
     ],
     "proteins": [
@@ -7687,7 +7688,7 @@
       },
       {
         "id": "i7",
-        "name": "fresh mozzarella",
+        "name": "vegetarian-rennet mozzarella",
         "amount": 6,
         "unit": "oz",
         "category": "dairy"
@@ -8510,7 +8511,7 @@
       },
       {
         "id": "i5",
-        "name": "feta",
+        "name": "vegetarian-rennet feta",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
