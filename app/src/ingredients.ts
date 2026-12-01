@@ -30,6 +30,11 @@ const groups: string[][] = [
   ['unsalted roasted peanuts'], ['chives'], ['toasted granola'],
   ['pepitas', 'hulled pumpkin seeds'], ['rigatoni'], ['vodka'], ['evaporated milk'], ['vegetarian basil pesto', 'vegan basil pesto'],
   ['vegetarian-rennet mozzarella', 'vegetarian mozzarella'],
+  ['sweet potato glass noodles', 'dangmyeon', 'korean sweet potato noodles'],
+  ['gochugaru', 'korean red pepper flakes'], ['frozen udon noodles'],
+  ['vegetarian mushroom oyster-style sauce', 'vegetarian oyster sauce', 'mushroom oyster-style sauce'],
+  ['vegetarian japanese curry roux'], ['green beans'],
+  ['thai bird’s-eye chili', "thai bird's-eye chili", 'thai chile'], ['thai holy basil', 'holy basil'],
   // Ingredients introduced by the expanded dinner, breakfast, and lunch catalog.
   ['apple', 'apples'], ['banana', 'bananas'], ['berries', 'mixed berries'],
   ['butter lettuce'], ['green cabbage'], ['kale'], ['frozen corn', 'corn kernels', 'frozen corn kernels'],

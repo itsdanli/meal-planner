@@ -1091,5 +1091,59 @@
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Blueberry_Smoothie.jpg"
+  },
+  "korean-mushroom-japchae": {
+    "query": "japchae",
+    "file": "korean-mushroom-japchae.jpg",
+    "commonsTitle": "File:Korean cuisine japchae 2.jpg",
+    "author": "ayustety",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Korean_cuisine_japchae_2.jpg"
+  },
+  "korean-kimchi-tofu-stew": {
+    "query": "kimchi jjigae tofu",
+    "file": "korean-kimchi-tofu-stew.jpg",
+    "commonsTitle": "File:Kimchi jjigae with tofu.jpg",
+    "author": "Teemeah",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kimchi_jjigae_with_tofu.jpg"
+  },
+  "korean-braised-tofu-bowls": {
+    "query": "dubu jorim",
+    "file": "korean-braised-tofu-bowls.jpg",
+    "commonsTitle": "File:Dubu-jorim.jpg",
+    "author": "세미짱",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dubu-jorim.jpg"
+  },
+  "japanese-mushroom-yaki-udon": {
+    "query": "udon tofu stir fry",
+    "file": "japanese-mushroom-yaki-udon.jpg",
+    "commonsTitle": "File:Black pepper tofu fried udon - Stir Fry by CK.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Black_pepper_tofu_fried_udon_-_Stir_Fry_by_CK.jpg"
+  },
+  "japanese-vegetable-curry-bowls": {
+    "query": "vegetable Japanese curry rice",
+    "file": "japanese-vegetable-curry-bowls.jpg",
+    "commonsTitle": "File:CURRY-SHOP-C-and-C---Steamed-Vegetable-Curry---2025.jpg",
+    "author": "RuinDig/Yuki Uchida",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:CURRY-SHOP-C-and-C---Steamed-Vegetable-Curry---2025.jpg"
+  },
+  "thai-holy-basil-tofu-bowls": {
+    "query": "thai basil tofu",
+    "file": "thai-holy-basil-tofu-bowls.jpg",
+    "commonsTitle": "File:Pud Tofu Makhru - Little Thai Cafe.jpg",
+    "author": "avlxyz",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pud_Tofu_Makhru_-_Little_Thai_Cafe.jpg"
   }
 }

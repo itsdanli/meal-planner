@@ -824,7 +824,7 @@
     "id": "thai-peanut-noodles",
     "name": "Thai Peanut Noodles",
     "bucket": "as",
-    "bucketLabel": "Asian",
+    "bucketLabel": "Thai",
     "time": 20,
     "servings": 4,
     "leftovers": true,
@@ -972,7 +972,7 @@
     "id": "miso-salmon-rice-bowl",
     "name": "Miso Soup & Rice Bowl",
     "bucket": "as",
-    "bucketLabel": "Asian",
+    "bucketLabel": "Japanese",
     "time": 15,
     "servings": 4,
     "leftovers": true,
@@ -2193,7 +2193,7 @@
     "id": "korean-rice-bowls",
     "name": "Korean Rice Bowls",
     "bucket": "as",
-    "bucketLabel": "Asian",
+    "bucketLabel": "Korean",
     "time": 25,
     "servings": 4,
     "leftovers": true,
@@ -2630,7 +2630,7 @@
     "id": "thai-red-curry",
     "name": "Thai Red Curry with Vegetables",
     "bucket": "as",
-    "bucketLabel": "Asian",
+    "bucketLabel": "Thai",
     "time": 30,
     "servings": 4,
     "leftovers": true,
@@ -3269,7 +3269,7 @@
     "id": "pad-thai",
     "name": "Pad Thai",
     "bucket": "as",
-    "bucketLabel": "Asian",
+    "bucketLabel": "Thai",
     "time": 25,
     "servings": 4,
     "leftovers": false,
@@ -9086,5 +9086,737 @@
         "instructions": "Drain cannellini beans and warm in olive oil with sliced garlic for about 3 minutes. Season with salt and lemon and serve in a separate bowl."
       }
     ]
+  },
+  {
+    "id": "korean-mushroom-japchae",
+    "name": "Mushroom Japchae Bowls",
+    "bucket": "kr",
+    "bucketLabel": "Korean",
+    "time": 25,
+    "servings": 4,
+    "leftovers": true,
+    "description": "Chewy sweet potato noodles with browned shiitakes, spinach, carrots and edamame in a glossy soy-sesame dressing.",
+    "source": "https://www.koreanbapsang.com/japchae-korean-stir-fried-starch/",
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "sweet potato glass noodles",
+        "amount": 8,
+        "unit": "oz",
+        "category": "grains"
+      },
+      {
+        "id": "i2",
+        "name": "shiitake mushrooms",
+        "amount": 6,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i3",
+        "name": "carrots",
+        "amount": 2,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i4",
+        "name": "yellow onion",
+        "amount": 0.5,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i5",
+        "name": "baby spinach",
+        "amount": 5,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i6",
+        "name": "frozen edamame",
+        "amount": 1,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "low-sodium soy sauce",
+        "amount": 3,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "brown sugar",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "toasted sesame oil",
+        "amount": 1.5,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "garlic cloves",
+        "amount": 3,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i11",
+        "name": "neutral oil",
+        "amount": 1.5,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i12",
+        "name": "scallions",
+        "amount": 3,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i13",
+        "name": "sesame seeds",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
+      }
+    ],
+    "steps": [
+      "Cook the glass noodles according to the package until stretchy and tender. Drain well and snip any very long strands with kitchen shears. Cook the edamame according to its package.",
+      "Slice the mushrooms and onion, and cut the carrots into matchsticks. Stir soy sauce, sugar, sesame oil and grated garlic until the sugar dissolves.",
+      "Sear the mushrooms in half the neutral oil until browned, then transfer to a bowl. Use the remaining oil to sauté the onion and carrots until crisp-tender. Wilt in the spinach and cook off any liquid.",
+      "Add the noodles, mushrooms and edamame. Toss briefly over medium heat with the dressing until the noodles take up the sauce. Scatter sliced scallions and sesame seeds over each bowl."
+    ],
+    "proteins": [
+      {
+        "name": "Sirloin steak",
+        "amount": "12 oz",
+        "instructions": "Slice thinly across the grain, season with soy sauce and black pepper, and sear in a separately oiled skillet to 145°F. Rest 3 minutes and serve alongside."
+      },
+      {
+        "name": "Chicken thighs",
+        "amount": "1 lb",
+        "instructions": "Slice boneless thighs and toss with grated garlic and soy sauce. Sear in a separate skillet with neutral oil until browned and 165°F. Serve alongside."
+      },
+      {
+        "name": "Firm tofu",
+        "amount": "14 oz",
+        "instructions": "Pat dry, cube, toss with soy sauce and a little cornstarch, and pan-fry separately in neutral oil until crisp on several sides."
+      }
+    ],
+    "timingNote": "Slice the vegetables and make the dressing while the noodles cook."
+  },
+  {
+    "id": "korean-kimchi-tofu-stew",
+    "name": "Kimchi Tofu Stew with Rice",
+    "bucket": "kr",
+    "bucketLabel": "Korean",
+    "time": 20,
+    "servings": 4,
+    "leftovers": true,
+    "description": "A tangy, bubbling Korean kimchi stew with shiitakes and soft tofu. Steamed rice catches the savory, chile-red broth.",
+    "source": "https://christieathome.com/blog/tofu-kimchi-jjigae/",
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "vegetarian kimchi",
+        "amount": 2,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i2",
+        "name": "silken tofu",
+        "amount": 20,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i3",
+        "name": "shiitake mushrooms",
+        "amount": 6,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i4",
+        "name": "yellow onion",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i5",
+        "name": "garlic cloves",
+        "amount": 3,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i6",
+        "name": "gochugaru",
+        "amount": 2,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "low-sodium soy sauce",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "vegetable broth",
+        "amount": 3,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "neutral oil",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "toasted sesame oil",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "scallions",
+        "amount": 3,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i12",
+        "name": "short-grain white rice",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "grains"
+      }
+    ],
+    "steps": [
+      "Start the rice. Use a sour, well-fermented kimchi labeled vegetarian. Slice the onion, trim and slice the mushrooms, chop the kimchi and save any juices from the jar.",
+      "Heat the neutral oil in a saucepan. Soften the onion, then fry the kimchi and mushrooms until fragrant, about 4 minutes. Stir in minced garlic and gochugaru for about 30 seconds.",
+      "Add vegetable broth, soy sauce and a splash of kimchi juice. Simmer uncovered for 12–15 minutes, then nestle spoonfuls of tofu into the broth and warm gently for a few minutes. Taste before adding more soy sauce.",
+      "Finish with sesame oil and sliced scallions. Ladle into bowls and serve with the rice."
+    ],
+    "proteins": [
+      {
+        "name": "Pork tenderloin",
+        "amount": "12 oz",
+        "instructions": "Cut into medallions, season with soy sauce and sear in a separate lightly oiled skillet to 145°F. Rest 3 minutes, slice, and serve alongside."
+      },
+      {
+        "name": "Salmon fillet",
+        "amount": "1 lb",
+        "instructions": "Pat dry and season with salt. Sear skin-side down in a separate oiled pan, then flip and cook until the center reaches 145°F. Serve alongside."
+      },
+      {
+        "name": "Edamame",
+        "amount": "8 oz",
+        "instructions": "Boil shelled edamame separately according to the package, then drain and season with a little sesame oil and salt."
+      }
+    ],
+    "timingNote": "Allow 12–15 minutes for the broth to simmer while the rice finishes."
+  },
+  {
+    "id": "korean-braised-tofu-bowls",
+    "name": "Korean Braised Tofu Rice Bowls",
+    "bucket": "kr",
+    "bucketLabel": "Korean",
+    "time": 25,
+    "servings": 4,
+    "leftovers": true,
+    "description": "Golden tofu in a glossy garlic, scallion and gochugaru braise, served with rice and a quick cucumber salad.",
+    "source": "https://www.maangchi.com/recipe/dubu-jorim",
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "firm tofu",
+        "amount": 28,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i2",
+        "name": "short-grain white rice",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "grains"
+      },
+      {
+        "id": "i3",
+        "name": "English cucumber",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i4",
+        "name": "scallions",
+        "amount": 4,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i5",
+        "name": "garlic cloves",
+        "amount": 4,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i6",
+        "name": "yellow onion",
+        "amount": 0.5,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "gochugaru",
+        "amount": 2,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "low-sodium soy sauce",
+        "amount": 3,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "sugar",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "rice vinegar",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "neutral oil",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i12",
+        "name": "toasted sesame oil",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
+        "name": "sesame seeds",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i14",
+        "name": "kosher salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      }
+    ],
+    "steps": [
+      "Start the rice. Slice the cucumber, toss with rice vinegar and salt, and let it stand while you cook. Slice the tofu into slabs and pat both sides very dry.",
+      "Heat the neutral oil in a wide skillet. Sear the tofu in an uncrowded layer until golden on both faces, about 4 minutes per side. Work in batches if needed. Transfer the tofu to a plate.",
+      "Soften finely diced onion and the scallion whites in the skillet. Stir in minced garlic, gochugaru, soy sauce, sugar and ½ cup water. Return the tofu and simmer, spooning over the liquid, until only a glossy coating is left.",
+      "Finish with sesame oil, seeds and scallion greens. Divide the rice among bowls and top with tofu and drained cucumber."
+    ],
+    "proteins": [
+      {
+        "name": "Flank steak",
+        "amount": "12 oz",
+        "instructions": "Season with soy sauce and garlic, then sear in a separate hot skillet to 145°F. Rest 3 minutes and slice across the grain."
+      },
+      {
+        "name": "Chicken thighs",
+        "amount": "1 lb",
+        "instructions": "Season boneless thighs with salt and grated garlic. Sear separately in neutral oil until browned and 165°F in the center. Slice and serve alongside."
+      },
+      {
+        "name": "Eggs",
+        "amount": "4",
+        "instructions": "Fry separately in a little neutral oil until whites and yolks are firm. Serve alongside the bowls."
+      }
+    ],
+    "timingNote": "Prepare the cucumber and braise while the rice cooks."
+  },
+  {
+    "id": "japanese-mushroom-yaki-udon",
+    "name": "Mushroom Yaki Udon Bowls",
+    "bucket": "jp",
+    "bucketLabel": "Japanese",
+    "time": 25,
+    "servings": 4,
+    "leftovers": true,
+    "description": "Thick udon, browned mushrooms and crisp cabbage in a glossy Japanese-style soy glaze, with edamame in the bowl.",
+    "source": "https://www.justonecookbook.com/yaki-udon/",
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "frozen udon noodles",
+        "amount": 20,
+        "unit": "oz",
+        "category": "grains"
+      },
+      {
+        "id": "i2",
+        "name": "shiitake mushrooms",
+        "amount": 8,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i3",
+        "name": "green cabbage",
+        "amount": 3,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i4",
+        "name": "carrots",
+        "amount": 2,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i5",
+        "name": "frozen edamame",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i6",
+        "name": "scallions",
+        "amount": 3,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "garlic cloves",
+        "amount": 2,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i8",
+        "name": "low-sodium soy sauce",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "vegetarian mushroom oyster-style sauce",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "rice vinegar",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "sugar",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i12",
+        "name": "neutral oil",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
+        "name": "toasted sesame oil",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      }
+    ],
+    "steps": [
+      "Cook the edamame according to its package. Loosen the frozen udon in hot water as directed and drain well. Stir soy sauce, vegetarian mushroom sauce, vinegar and sugar together.",
+      "Slice the mushrooms and cabbage and cut the carrots into matchsticks. Sear the mushrooms in half the neutral oil until browned. Transfer them to a plate and use the remaining oil to quickly sear the cabbage, carrots and scallion whites.",
+      "Add minced garlic and stir until fragrant. Return mushrooms and add the noodles, edamame and sauce. Toss over high heat until the sauce clings to the noodles. Finish off heat with sesame oil and scallion greens."
+    ],
+    "proteins": [
+      {
+        "name": "Sirloin steak",
+        "amount": "12 oz",
+        "instructions": "Sear thin steak slices separately in neutral oil until 145°F. Rest 3 minutes, season with soy sauce and serve alongside."
+      },
+      {
+        "name": "Shrimp",
+        "amount": "12 oz",
+        "instructions": "Pat peeled shrimp dry and season with salt. Sear separately in neutral oil until pearly and opaque, about 1–2 minutes per side."
+      },
+      {
+        "name": "Firm tofu",
+        "amount": "14 oz",
+        "instructions": "Pat dry, cut into cubes and toss with a little cornstarch. Sear separately in neutral oil until golden on several sides."
+      }
+    ],
+    "timingNote": "Drain the noodles and vegetables well so the sauce coats the udon."
+  },
+  {
+    "id": "japanese-vegetable-curry-bowls",
+    "name": "Japanese Vegetable Curry Rice Bowls",
+    "bucket": "jp",
+    "bucketLabel": "Japanese",
+    "time": 25,
+    "servings": 4,
+    "leftovers": true,
+    "description": "Mild Japanese curry with tender potatoes, carrots and mushrooms, a little grated apple and edamame, over steamed rice.",
+    "source": "https://www.justonecookbook.com/vegetarian-japanese-curry/",
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "short-grain white rice",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "grains"
+      },
+      {
+        "id": "i2",
+        "name": "yellow onion",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i3",
+        "name": "carrots",
+        "amount": 2,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i4",
+        "name": "yukon gold potatoes",
+        "amount": 1,
+        "unit": "lb",
+        "category": "produce"
+      },
+      {
+        "id": "i5",
+        "name": "cremini mushrooms",
+        "amount": 8,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i6",
+        "name": "frozen edamame",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "apple",
+        "amount": 0.5,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i8",
+        "name": "neutral oil",
+        "amount": 1.5,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "vegetable broth",
+        "amount": 3,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "vegetarian Japanese curry roux",
+        "amount": 3,
+        "unit": "oz",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "low-sodium soy sauce",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      }
+    ],
+    "steps": [
+      "Start the rice. Dice the potatoes into ¾-inch pieces, cut the carrots slightly smaller, slice the onion and quarter the mushrooms.",
+      "Heat the oil in a wide pot and soften the onion until golden at the edges. Add mushrooms and sear until their moisture evaporates. Stir in the potatoes, carrots, grated apple and broth.",
+      "Simmer until the potatoes and carrots are tender, about 15 minutes. Add the edamame and cook according to its package. Remove the pot from the heat and dissolve the vegetarian-labeled curry roux a piece at a time in a ladle of hot broth, then stir it in.",
+      "Return to low heat and stir until the sauce is smooth and coats a spoon. Add a splash of broth if too thick. Taste before adding soy sauce and ladle over rice."
+    ],
+    "proteins": [
+      {
+        "name": "Sirloin steak",
+        "amount": "12 oz",
+        "instructions": "Season lightly with salt, pan-sear separately in neutral oil to 145°F, then rest 3 minutes and thinly slice."
+      },
+      {
+        "name": "Chicken thighs",
+        "amount": "1 lb",
+        "instructions": "Season boneless thighs with salt and pepper. Sear separately in a lightly oiled skillet until golden and 165°F in the center. Serve alongside."
+      },
+      {
+        "name": "Firm tofu",
+        "amount": "14 oz",
+        "instructions": "Cube and pat dry, then pan-fry separately in neutral oil until golden. Season with a little soy sauce and serve alongside."
+      }
+    ],
+    "timingNote": "Let the vegetables simmer for about 15 minutes while the rice cooks."
+  },
+  {
+    "id": "thai-holy-basil-tofu-bowls",
+    "name": "Thai Holy Basil Tofu Rice Bowls",
+    "bucket": "th",
+    "bucketLabel": "Thai",
+    "time": 25,
+    "servings": 4,
+    "leftovers": true,
+    "description": "Crisp-edged tofu, snappy green beans and a garlicky chile sauce with a handful of fragrant holy basil, served over jasmine rice.",
+    "source": "https://rachelcooksthai.com/tofu-with-holy-basil/",
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "firm tofu",
+        "amount": 28,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i2",
+        "name": "jasmine rice",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "grains"
+      },
+      {
+        "id": "i3",
+        "name": "green beans",
+        "amount": 8,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i4",
+        "name": "garlic cloves",
+        "amount": 5,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i5",
+        "name": "Thai bird’s-eye chili",
+        "amount": 2,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i6",
+        "name": "Thai holy basil",
+        "amount": 1,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "vegetarian mushroom oyster-style sauce",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "low-sodium soy sauce",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "brown sugar",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "neutral oil",
+        "amount": 2.5,
+        "unit": "tbsp",
+        "category": "pantry"
+      }
+    ],
+    "steps": [
+      "Start the jasmine rice. Pat the tofu dry and crumble it into rough bite-size pieces. Cut the green beans into short pieces and mince the garlic and chiles together. Start with one chile for a milder bowl.",
+      "Stir the vegetarian mushroom sauce, soy sauce, brown sugar and 2 tablespoons water together. Heat most of the oil in a wide skillet. Sear the tofu in batches until golden and crisp in spots, then transfer to a plate.",
+      "Sear the green beans in the remaining oil until crisp-tender, adding a splash of water if needed. Stir in the garlic and chiles until fragrant. Return the tofu and toss with the sauce until glossy.",
+      "Turn off the heat and fold in the holy basil until just wilted. Thai sweet basil also works and gives the bowl a more anise-like aroma. Spoon over rice."
+    ],
+    "proteins": [
+      {
+        "name": "Ground beef",
+        "amount": "12 oz",
+        "instructions": "Brown in a separate skillet, breaking it up, until it reaches 160°F. Drain and season with soy sauce, minced garlic and a few torn basil leaves."
+      },
+      {
+        "name": "Chicken breast",
+        "amount": "1 lb",
+        "instructions": "Slice thinly, season with soy sauce and pan-sear separately in neutral oil to 165°F. Toss with a few basil leaves and serve alongside."
+      },
+      {
+        "name": "Eggs",
+        "amount": "4",
+        "instructions": "Fry separately in neutral oil until the edges are crisp and the whites and yolks are firm. Serve alongside the bowls."
+      }
+    ],
+    "timingNote": "Prepare the sauce and green beans while the rice cooks."
   }
 ]
