@@ -51,6 +51,41 @@ export default function RecipeBrowser({ recipes, disliked, onSetDisliked, prefer
     entry.groceryRecipe && grocerySelection.includes(entry.id) && !hiddenIds.includes(entry.id) && !groceryRecipeIds.includes(entry.id)
       ? [entry.groceryRecipe] : []);
   const grocerySection = ['cocktails', 'smoker', 'smoothies'].includes(section);
+  const cuisines = new Map<string, LibraryEntry[]>();
+  if (section === 'dinners') {
+    for (const entry of shown) {
+      const cuisine = entry.label.trim() || 'Other';
+      const group = cuisines.get(cuisine);
+      if (group) group.push(entry);
+      else cuisines.set(cuisine, [entry]);
+    }
+  }
+
+  function renderCard(entry: LibraryEntry) {
+    const image = recipeImage(entry.id);
+    const favorite = !!favorites?.includes(entry.id);
+    const planned = plannedIds.includes(entry.id);
+    return <article className="library-card" key={entry.id}>
+      <button className="library-photo" onClick={() => onOpen(entry)} aria-label={`Open ${entry.name}`}>{image && <img src={image.url} alt="" loading="lazy" />}</button>
+      <div className="library-body">
+        <small>{section !== 'dinners' && `${entry.label} · `}{entry.facts[0]}</small>
+        <button className="recipe-title" onClick={() => onOpen(entry)}>{entry.name}</button>
+        <p>{entry.description}</p>
+        {section === 'hidden' ? <div className="library-actions">
+          <button className="button secondary compact" disabled={preferencesSaving} onClick={() => onSetDisliked?.(entry, false)}>Show again</button>
+        </div> : (entry.recipe || entry.groceryRecipe || onSetDisliked) && <div className="library-actions">
+          {entry.recipe && <button className="button secondary compact" disabled={planned} onClick={() => onAdd(entry.recipe!)}>{planned ? 'In this week' : '+ Add to week'}</button>}
+          {entry.groceryRecipe && (groceryRecipeIds.includes(entry.id)
+            ? <small>In groceries</small>
+            : <label className="check-label"><input type="checkbox" aria-label={`Select ${entry.name} for groceries`} checked={grocerySelection.includes(entry.id)}
+              onChange={e => { const checked = e.target.checked; setGrocerySelection(current => checked ? [...current, entry.id] : current.filter(id => id !== entry.id)); }} /> Select for groceries</label>)}
+          {entry.recipe && canFavorite && <button className="favorite-button" disabled={preferencesSaving} aria-pressed={favorite} aria-label={`${favorite ? 'Remove' : 'Add'} ${entry.name} ${favorite ? 'from' : 'to'} favorites`} onClick={() => onToggleFavorite(entry.id)}><Heart filled={favorite} /></button>}
+          {onSetDisliked && <button className="text-button muted dislike-button" disabled={preferencesSaving} aria-label={`Didn’t like ${entry.name}`} onClick={() => onSetDisliked(entry, true)}>Didn’t like it</button>}
+        </div>}
+      </div>
+    </article>;
+  }
+
   return <section>
     <div className="library-bar">
       <SelectionTabs label="Recipe type" panelId="library-results" value={section} onChange={setSection} options={sections.map(([key, label, list]) => [key, `${label} · ${list.length}`] as const)} />
@@ -68,26 +103,17 @@ export default function RecipeBrowser({ recipes, disliked, onSetDisliked, prefer
       <button className="button primary compact" disabled={!selectedForGroceries.length} onClick={() => onAddGroceries(selectedForGroceries)}>Add ingredients to groceries</button>
     </div>}
     {!canFavorite && ['breakfast', 'lunch', 'dinners'].includes(section) && <p className="section-note">Sign in to save favorites.</p>}
-    <div className="library-grid" id="library-results" role="tabpanel" aria-label={`${section} recipes`}>{shown.map(entry => { const image = recipeImage(entry.id); const favorite = !!favorites?.includes(entry.id); const planned = plannedIds.includes(entry.id); return <article className="library-card" key={entry.id}>
-      <button className="library-photo" onClick={() => onOpen(entry)} aria-label={`Open ${entry.name}`}>{image && <img src={image.url} alt="" loading="lazy" />}</button>
-      <div className="library-body">
-        <small>{entry.label} · {entry.facts[0]}</small>
-        <button className="recipe-title" onClick={() => onOpen(entry)}>{entry.name}</button>
-        <p>{entry.description}</p>
-        {section === 'hidden' ? <div className="library-actions">
-          <button className="button secondary compact" disabled={preferencesSaving} onClick={() => onSetDisliked?.(entry, false)}>Show again</button>
-        </div> : (entry.recipe || entry.groceryRecipe || onSetDisliked) && <div className="library-actions">
-          {entry.recipe && <button className="button secondary compact" disabled={planned} onClick={() => onAdd(entry.recipe!)}>{planned ? 'In this week' : '+ Add to week'}</button>}
-          {entry.groceryRecipe && (groceryRecipeIds.includes(entry.id)
-            ? <small>In groceries</small>
-            : <label className="check-label"><input type="checkbox" aria-label={`Select ${entry.name} for groceries`} checked={grocerySelection.includes(entry.id)}
-              onChange={e => { const checked = e.target.checked; setGrocerySelection(current => checked ? [...current, entry.id] : current.filter(id => id !== entry.id)); }} /> Select for groceries</label>)}
-          {entry.recipe && canFavorite && <button className="favorite-button" disabled={preferencesSaving} aria-pressed={favorite} aria-label={`${favorite ? 'Remove' : 'Add'} ${entry.name} ${favorite ? 'from' : 'to'} favorites`} onClick={() => onToggleFavorite(entry.id)}><Heart filled={favorite} /></button>}
-          {onSetDisliked && <button className="text-button muted dislike-button" disabled={preferencesSaving} aria-label={`Didn’t like ${entry.name}`} onClick={() => onSetDisliked(entry, true)}>Didn’t like it</button>}
-        </div>}
-      </div>
-    </article>; })}</div>
-    {!shown.length && entries.length > 0 && <div className="empty-state"><p>No recipes match “{search}”.</p><button className="button secondary compact" onClick={() => setSearch('')}>Clear search</button></div>}
-    {!entries.length && section !== 'favorites' && <p className="empty-state">No recipes to show in this section.</p>}
+    <div id="library-results" role="tabpanel" aria-label={`${section} recipes`}>
+      {section === 'dinners'
+        ? [...cuisines.entries()].sort(([left], [right]) => left.localeCompare(right)).map(([cuisine, cards]) => (
+          <section className="library-cuisine" key={cuisine}>
+            <h2>{cuisine}</h2>
+            <div className="library-grid">{cards.map(renderCard)}</div>
+          </section>
+        ))
+        : <div className="library-grid">{shown.map(renderCard)}</div>}
+      {!shown.length && entries.length > 0 && <div className="empty-state"><p>No recipes match “{search}”.</p><button className="button secondary compact" onClick={() => setSearch('')}>Clear search</button></div>}
+      {!entries.length && section !== 'favorites' && <p className="empty-state">No recipes to show in this section.</p>}
+    </div>
   </section>;
 }
