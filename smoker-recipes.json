@@ -27,7 +27,7 @@
       "Preheat your Traeger to 375°F with the lid closed for 15 minutes.",
       "Use kitchen shears to cut along both sides of the backbone and remove it. Flip the chicken breast-side up and press firmly on the breastbone to flatten.",
       "Rub the chicken all over with olive oil, then season generously with salt, pepper, garlic powder, smoked paprika, and onion powder.",
-      "Place the chicken directly on the grill grates, breast-side up. Smoke at 375°F for 60–90 minutes until a thermometer inserted into the thickest part of the thigh reads 165°F.",
+      "Place the chicken on the grill grates, breast-side up. Smoke at 375°F until both the thickest breast and innermost thigh reach at least 165°F, without the thermometer touching bone. Start checking around 60 minutes.",
       "Rest for 10 minutes before carving and serving."
     ],
     "tips": [
@@ -82,36 +82,35 @@
     "prepTime": 15,
     "smokeTime": 180,
     "smokeTemp": 180,
-    "internalTemp": 125,
+    "internalTemp": 145,
     "wood": "Apple, Cherry, or Mesquite",
     "servings": 8,
     "leftovers": true,
     "difficulty": "beginner",
     "description": "Dry-brined with brown sugar, salt, and warm spices for 12–24 hours, then low-and-slow smoked to a silky, pull-apart finish. Plan ahead — the overnight brine is what makes this the best. Note: 15 min active prep plus 12–24 hr brine.",
-    "source": "feastingnotfasting.com",
+    "source": "https://feastingnotfasting.com/traeger-smoked-salmon-the-best/",
     "sourceUrl": "https://feastingnotfasting.com/traeger-smoked-salmon-the-best/",
     "ingredients": [
       { "id": "i1", "name": "salmon fillet, skin-on, cut into 2–3 inch strips", "amount": 2, "unit": "lbs" },
       { "id": "i2", "name": "brown sugar", "amount": 1, "unit": "cup" },
-      { "id": "i3", "name": "kosher salt", "amount": 0.5, "unit": "cup" },
+      { "id": "i3", "name": "kosher salt", "amount": 0.25, "unit": "cup" },
       { "id": "i4", "name": "smoked paprika", "amount": 1, "unit": "tsp" },
       { "id": "i5", "name": "garlic powder", "amount": 1, "unit": "tsp" },
       { "id": "i6", "name": "onion powder", "amount": 1, "unit": "tsp" },
       { "id": "i7", "name": "cayenne pepper (optional)", "amount": 0.25, "unit": "tsp" }
     ],
     "steps": [
-      "Mix together the brown sugar, kosher salt, smoked paprika, garlic powder, onion powder, and cayenne if using (the 4:1 sugar-to-salt ratio is the backbone — scale all ingredients proportionally for more salmon). Cut the salmon into 2–3 inch wide strips through the center bone — strips brine and smoke more evenly than a whole side.",
-      "Coat the salmon pieces thoroughly on all sides with the brine mixture. Place in a sealed container or bag and refrigerate for at least 12 hours, preferably 24 hours. The fish will release liquid and darken slightly — this is correct.",
-      "Rinse the salmon under cold water to remove all the brine. Pat completely dry with paper towels, then let it rest uncovered at room temperature for 30–60 minutes until the surface feels tacky — this is the pellicle, and it's what makes smoke adhere.",
-      "Add wood chips (apple, cherry, and mesquite all work well) and preheat your Traeger to 180°F.",
-      "Place salmon skin-side down on the grill grates. Insert a probe thermometer into the thickest part and set the target to 125°F.",
-      "Smoke at 180°F for 2–4 hours (typically about 3 hours) until the internal temperature hits 125°F and the flesh is opaque and flakes easily when gently pressed.",
-      "Rest for at least 10 minutes before serving. Cool completely before storing — keeps well sealed in the refrigerator for 3–4 days."
+      "Mix the brown sugar, kosher salt, paprika, garlic powder, onion powder and optional cayenne. Use four parts sugar to one part kosher salt by volume. Cut the salmon into 2–3-inch-wide strips.",
+      "Coat the fish all over with the brine and refrigerate in a covered container for 12–24 hours.",
+      "Rinse off the brine, pat dry and set the strips on a rack. Refrigerate uncovered until the surface feels tacky, about 1 hour.",
+      "Preheat the pellet smoker to 180°F using a mild wood such as apple or cherry. Set the salmon skin-side down with space between pieces and put a probe into the thickest piece.",
+      "Smoke until the center reaches 145°F. Start checking at about 2 hours and allow more time for thicker pieces.",
+      "Rest for 10 minutes. Refrigerate leftovers within 2 hours in a shallow covered container and use within 3–4 days."
     ],
     "tips": [
-      "The 4:1 sugar-to-salt ratio is the whole recipe — 1 cup brown sugar to ½ cup kosher salt per 2 lbs. Don't under-brine; the 24-hour version is noticeably better.",
-      "Don't skip the pellicle step: the 30–60 minute air-dry after rinsing is what smoke clings to. Rushing it means pale, lightly-flavored fish.",
-      "125°F (not the USDA's 145°F) is the target for silky, moist salmon. At 145°F it's fully safe but can get dry — 125°F is how restaurants cook it."
+      "Use 1 cup brown sugar to ¼ cup kosher salt for 2 pounds of salmon. Keep the fish refrigerated during brining.",
+      "Dry the rinsed fish on a rack in the refrigerator until the surface feels tacky so the smoke adheres evenly.",
+      "Check each strip with a thermometer and take it off the smoker once the center reaches 145°F. Thin pieces will finish first."
     ]
   }
 ]

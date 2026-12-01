@@ -541,7 +541,8 @@
     "steps": [
       "Toast bread and spread evenly with peanut butter.",
       "Slice bananas onto toast, then dust with cinnamon and drizzle with honey."
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "breakfast-savory-oats",
@@ -584,7 +585,7 @@
       },
       {
         "id": "i5",
-        "name": "parmesan",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
@@ -598,7 +599,7 @@
       }
     ],
     "steps": [
-      "Simmer oats in broth until creamy and stir in parmesan.",
+      "Simmer oats in broth until creamy and stir in vegetarian hard cheese.",
       "Wilt spinach in butter and fry eggs in the same skillet until whites set.",
       "Divide oats into bowls and top with spinach and eggs."
     ]
@@ -809,7 +810,8 @@
       "Soften diced onion, carrots, and celery in olive oil.",
       "Add lentils, tomatoes, and broth; simmer until lentils are tender, about 25 minutes.",
       "Finish with lemon and divide into bowls."
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "lunch-hummus-vegetable-wraps",
@@ -1279,5 +1281,94 @@
       "Pat tofu dry and cube; brown in sesame oil, then add broccoli and cook until tender-crisp.",
       "Mix soy sauce, honey, and vinegar; glaze tofu and broccoli and serve over rice with sesame seeds."
     ]
+  },
+  {
+    "id": "lunch-curried-chickpea-pitas",
+    "name": "Curried Chickpea Salad Pitas",
+    "bucket": "lunch",
+    "bucketLabel": "Lunch",
+    "time": 15,
+    "servings": 2,
+    "leftovers": true,
+    "description": "Crunchy celery and carrots brighten a tangy curry-yogurt chickpea salad tucked into warm pita with lettuce.",
+    "source": "https://www.budgetbytes.com/curry-chickpea-salad/",
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "canned chickpeas",
+        "amount": 1,
+        "unit": "can",
+        "category": "pantry"
+      },
+      {
+        "id": "i2",
+        "name": "plain Greek yogurt",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "dairy"
+      },
+      {
+        "id": "i3",
+        "name": "lemon juice",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "produce"
+      },
+      {
+        "id": "i4",
+        "name": "curry powder",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i5",
+        "name": "kosher salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i6",
+        "name": "celery",
+        "amount": 1,
+        "unit": "stalk",
+        "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "carrot",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i8",
+        "name": "scallions",
+        "amount": 2,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i9",
+        "name": "pita bread",
+        "amount": 2,
+        "unit": null,
+        "category": "grains"
+      },
+      {
+        "id": "i10",
+        "name": "romaine lettuce",
+        "amount": 4,
+        "unit": "leaf",
+        "category": "produce"
+      }
+    ],
+    "steps": [
+      "Drain the chickpeas well. Whisk the yogurt, lemon juice, curry powder and salt in a bowl and taste the dressing before adding the chickpeas.",
+      "Finely dice celery and carrot and thinly slice the scallions. Toss with the chickpeas and dressing. Mash a few chickpeas to bind the filling, leaving most whole for texture.",
+      "Warm and split the pitas, line them with dry lettuce and spoon in the filling. For packed lunches, chill the filling separately and fill the pitas just before eating."
+    ],
+    "mealType": "lunch"
   }
 ]

@@ -18,7 +18,7 @@ const present = (values: (string | false | null | undefined)[]) => values.filter
 const base = (kind: LibraryKind, r: Raw) => ({ kind, id: r.id as string, name: r.name as string, label: r.bucketLabel as string, description: (r.description ?? '') as string, ingredients: r.ingredients ?? [], steps: r.steps ?? [] });
 
 export function mealEntry(recipe: Recipe): LibraryEntry {
-  return { ...base(recipe.mealType ?? 'dinner', recipe), facts: [`${recipe.time} min`, `Serves ${recipe.servings}`], recipe,
+  return { ...base(recipe.mealType ?? 'dinner', recipe), facts: [`${recipe.time} min${recipe.timingNote ? ' active' : ''}`, `Serves ${recipe.servings}`], recipe,
     sections: recipe.proteins?.length ? [{ title: 'Protein add-ons', lines: recipe.proteins.map(p => `${p.name} (${p.amount})${p.instructions ? `: ${p.instructions}` : ''}`) }] : [] };
 }
 export const cocktails: LibraryEntry[] = (rawCocktails as Raw[]).map(r => ({ ...base('cocktail', r),

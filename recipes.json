@@ -532,8 +532,8 @@
     "time": 30,
     "servings": 6,
     "leftovers": true,
-    "description": "Classic Italian soup with two types of beans, small pasta, crushed tomatoes, and Parmesan. Based on the Cookie & Kate and Love & Lemons recipes with 250+ five-star reviews.",
-    "source": "cookieandkate.com / loveandlemons.com",
+    "description": "A creamy cannellini bean and pasta soup with sweet soffritto, tomatoes and a sharp red wine vinegar finish.",
+    "source": "https://cookieandkate.com/pasta-e-fagioli-recipe/",
     "ingredients": [
       {
         "id": "i1",
@@ -621,10 +621,10 @@
       },
       {
         "id": "i13",
-        "name": "Parmesan rind (from a block) + more grated to serve",
+        "name": "red wine vinegar",
         "amount": 1,
-        "unit": "piece",
-        "category": "dairy"
+        "unit": "tbsp",
+        "category": "pantry"
       },
       {
         "id": "i14",
@@ -644,10 +644,10 @@
     "steps": [
       "Heat olive oil in a large Dutch oven or heavy pot over medium heat. Add onion, carrots, celery, and ½ tsp salt. Cook stirring often 6–8 minutes until soft.",
       "Add garlic, rosemary, oregano, and red pepper flakes. Stir 1 minute until fragrant.",
-      "Add crushed tomatoes and stir. Add beans, broth, Parmesan rind, remaining salt, and several grinds of black pepper. Bring to a simmer.",
-      "Cook 10 minutes. Scoop out 1½ cups of soup (avoiding the Parmesan rind), blend until smooth, and stir back in for a creamy texture.",
-      "Add dry pasta and simmer 10 more minutes until al dente. Remove Parmesan rind. Stir in parsley. Taste and adjust salt.",
-      "Serve with grated Parmesan and a drizzle of olive oil. Note: pasta absorbs broth as leftovers sit — add a splash of broth when reheating."
+      "Add crushed tomatoes and stir. Add beans, broth, remaining salt, and several grinds of black pepper. Bring to a simmer.",
+      "Cook 10 minutes. Scoop out 1½ cups of soup, blend until smooth, and stir back in for a creamy texture.",
+      "Add dry pasta and simmer 10 more minutes until al dente. Stir in parsley and red wine vinegar. Taste and adjust salt.",
+      "Serve with black pepper and a drizzle of olive oil. Note: pasta absorbs broth as leftovers sit — add a splash of broth when reheating."
     ],
     "proteins": [
       {
@@ -715,7 +715,7 @@
       },
       {
         "id": "i6",
-        "name": "finely grated Parmesan, plus more to serve",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 1,
         "unit": "cup",
         "category": "dairy"
@@ -767,9 +767,9 @@
       "Bring a large pot of well-salted water to a boil. Cook pasta until just shy of al dente. Reserve 1½ cups pasta water before draining.",
       "While pasta cooks, heat olive oil in a large skillet over medium-high heat. Add zucchini in a single layer and cook 4–5 minutes per side until golden. Season with salt and pepper.",
       "Add garlic and red pepper flakes to the skillet; cook 30 seconds until fragrant. Reduce heat to medium-low.",
-      "In a bowl, whisk together ricotta, 1 cup pasta water, Parmesan, lemon zest, and lemon juice until smooth and creamy.",
+      "In a bowl, whisk together ricotta, 1 cup pasta water, vegetarian hard cheese, lemon zest, and lemon juice until smooth and creamy.",
       "Add the drained pasta and the ricotta mixture to the skillet with the zucchini. Toss over low heat, adding more pasta water as needed, until the sauce coats the noodles in a silky, clingy layer.",
-      "Add spinach and toss just until wilted, about 1 minute. Taste and adjust salt, pepper, and lemon. Finish with torn basil and extra Parmesan."
+      "Add spinach and toss just until wilted, about 1 minute. Taste and adjust salt, pepper, and lemon. Finish with torn basil and extra vegetarian hard cheese."
     ],
     "proteins": [
       {
@@ -945,68 +945,68 @@
     "time": 15,
     "servings": 4,
     "leftovers": true,
-    "description": "Umami-rich miso broth with silken tofu and wakame over steamed rice. One of the fastest warming meals in the rotation.",
-    "source": "classic Japanese home cooking technique",
+    "description": "Browned shiitakes, silken tofu, wakame and scallions give this kombu-miso broth plenty of savory depth. Serve with warm rice and toasted sesame.",
+    "source": "https://www.justonecookbook.com/vegan-miso-soup/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "white jasmine rice (microwave packet, 8.8oz)",
+        "name": "microwave jasmine rice",
         "amount": 2,
-        "unit": "packets",
+        "unit": "packet",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "white or yellow miso paste",
+        "name": "kombu dashi",
         "amount": 4,
-        "unit": "tbsp",
+        "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "low-sodium vegetable broth or dashi broth",
-        "amount": 4,
-        "unit": "cups",
+        "name": "white miso paste",
+        "amount": 3,
+        "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i4",
-        "name": "silken tofu (14oz block), cubed",
-        "amount": 1,
-        "unit": "block",
-        "category": "dairy"
+        "name": "silken tofu",
+        "amount": 14,
+        "unit": "oz",
+        "category": "produce"
       },
       {
         "id": "i5",
-        "name": "dried wakame seaweed",
+        "name": "dried wakame",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i6",
-        "name": "green onions, thinly sliced",
+        "name": "scallions",
         "amount": 4,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i7",
-        "name": "nori sheets, cut into strips (optional)",
+        "name": "nori (optional)",
         "amount": 2,
-        "unit": "sheets",
+        "unit": "sheet",
         "category": "pantry"
       },
       {
         "id": "i8",
-        "name": "low-sodium soy sauce",
+        "name": "low-sodium soy sauce (optional)",
         "amount": 1,
-        "unit": "tbsp",
+        "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i9",
-        "name": "sesame oil",
+        "name": "toasted sesame oil",
         "amount": 1,
         "unit": "tsp",
         "category": "pantry"
@@ -1017,14 +1017,28 @@
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "shiitake mushrooms",
+        "amount": 6,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i12",
+        "name": "neutral oil",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
       }
     ],
     "steps": [
-      "Soak dried wakame in cold water for 5 minutes. Drain and squeeze out excess water. Set aside.",
-      "Heat broth in a medium saucepan over medium heat until steaming but not boiling. Remove from heat.",
-      "In a small bowl, whisk miso paste with a ladleful of hot broth until completely dissolved. Stir back into the pot. Do not boil after adding miso — it kills the probiotic cultures and changes the flavor.",
-      "Gently add tofu cubes and wakame. Warm 2 minutes over low heat.",
-      "Heat rice packets per package directions. Divide rice into bowls, ladle miso soup alongside or over the rice. Top with green onions, nori strips, sesame seeds, and a drizzle of sesame oil."
+      "Choose kombu dashi made from kelp without bonito or other fish. Soak the wakame in cold water for 5 minutes, then drain and squeeze it gently.",
+      "Remove the stems from the shiitakes and slice the caps. Heat oil in a saucepan over medium-high and sear the mushrooms, stirring occasionally, until browned at the edges, about 5–6 minutes.",
+      "Add the dashi to the mushrooms and heat until steaming, scraping up any browned bits. Add cubed silken tofu and wakame, and heat gently for 2 minutes. Warm the rice separately according to the packet.",
+      "Take the soup off the heat. Whisk the miso with a ladle of hot broth until smooth, then stir it back into the pot. Taste before adding any soy sauce.",
+      "Serve the soup alongside or over warm rice. Finish with sliced scallions, sesame seeds, sesame oil and torn nori if using."
     ],
     "proteins": [
       {
@@ -1291,7 +1305,8 @@
         "amount": "2 cups",
         "instructions": "Reheat leftover chili in a saucepan 4–5 min or microwave 2 min. Ladle over the split potato."
       }
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "mediterranean-flatbread",
@@ -1469,7 +1484,7 @@
       },
       {
         "id": "i7",
-        "name": "grated parmesan",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
@@ -1521,7 +1536,7 @@
       "Melt 2 tbsp butter with olive oil in a large skillet over medium heat. Add garlic and red pepper flakes; cook 30 seconds until fragrant.",
       "Add orzo and toast 1–2 minutes, stirring. Pour in broth and lemon zest. Bring to a simmer, cover, and cook 12–15 minutes, stirring occasionally, until orzo is tender and most of the liquid is absorbed.",
       "Stir in spinach a handful at a time; let it wilt 1–2 minutes.",
-      "Off heat, stir in the remaining 2 tbsp butter, lemon juice, and parmesan until creamy. Season with salt and pepper.",
+      "Off heat, stir in the remaining 2 tbsp butter, lemon juice, and vegetarian hard cheese until creamy. Season with salt and pepper.",
       "Top with feta and fresh herbs. Serve immediately."
     ],
     "proteins": [
@@ -1814,21 +1829,21 @@
     "time": 30,
     "servings": 4,
     "leftovers": true,
-    "description": "A Roman classic — pasta cooked right in a brothy chickpea-tomato base with rosemary and parmesan. Smashed chickpeas thicken it into something between a stew and a sauce. Based on Smitten Kitchen's quick version.",
-    "source": "smittenkitchen.com",
+    "description": "A Roman pasta and chickpea stew with browned tomato paste, creamy chickpeas and a sizzling garlic, rosemary and chile finish.",
+    "source": "https://smittenkitchen.com/2017/10/quick-pasta-and-chickpeas-pasta-e-ceci/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "ditalini or small shell pasta",
+        "name": "ditalini",
         "amount": 12,
         "unit": "oz",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "chickpeas (15oz can), drained and rinsed",
+        "name": "canned chickpeas",
         "amount": 2,
-        "unit": "cans",
+        "unit": "can",
         "category": "pantry"
       },
       {
@@ -1840,74 +1855,66 @@
       },
       {
         "id": "i4",
-        "name": "yellow onion, diced",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "garlic cloves, minced",
-        "amount": 4,
-        "unit": null,
+        "name": "garlic cloves",
+        "amount": 5,
+        "unit": "clove",
         "category": "produce"
       },
       {
         "id": "i6",
-        "name": "fresh rosemary sprig (or 1 tsp dried)",
+        "name": "fresh rosemary",
         "amount": 1,
-        "unit": null,
+        "unit": "sprig",
         "category": "produce"
       },
       {
         "id": "i7",
-        "name": "low-sodium vegetable broth",
+        "name": "vegetable broth",
         "amount": 4,
-        "unit": "cups",
+        "unit": "cup",
         "category": "pantry"
       },
       {
         "id": "i8",
-        "name": "olive oil, plus more to finish",
-        "amount": 3,
+        "name": "olive oil",
+        "amount": 4,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i9",
-        "name": "crushed red pepper flakes",
+        "name": "red pepper flakes",
         "amount": 0.5,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i10",
-        "name": "grated parmesan, plus more for serving",
-        "amount": 0.5,
-        "unit": "cup",
-        "category": "dairy"
-      },
-      {
-        "id": "i11",
         "name": "kosher salt",
-        "amount": 1.5,
+        "amount": 1,
         "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i12",
+        "id": "i11",
         "name": "black pepper",
-        "amount": 0.5,
+        "amount": 0.25,
         "unit": "tsp",
         "category": "pantry"
       }
     ],
     "steps": [
-      "Heat olive oil in a Dutch oven over medium. Add onion with a pinch of salt; cook 5 minutes until soft.",
-      "Stir in garlic, rosemary, red pepper flakes, and tomato paste. Cook 2 minutes until the paste darkens slightly.",
-      "Add chickpeas and broth. Bring to a boil, then simmer 5 minutes. Use a fork or potato masher to crush about half the chickpeas to thicken the broth.",
-      "Add pasta. Cook 10–12 minutes (per package time), stirring often, until pasta is al dente and the mixture has thickened to a porridge-like consistency. Loosen with a splash of broth or water if needed.",
-      "Off heat, remove the rosemary sprig. Stir in parmesan, salt, and pepper. Drizzle with olive oil and serve with extra parm."
+      "Dice the onion, mince the garlic and chop the rosemary leaves. Heat 2 tablespoons oil in a Dutch oven. Cook the onion with half the salt until soft, about 5 minutes.",
+      "Add half the garlic, half the rosemary, a pinch of pepper flakes and the tomato paste. Stir until the paste darkens slightly, about 2 minutes. Add the drained chickpeas and broth, simmer for 5 minutes, then crush some chickpeas against the pot.",
+      "Stir in the pasta and cook until al dente, stirring often. Add hot water a little at a time if the stew thickens before the pasta is cooked. Taste with the remaining salt and black pepper.",
+      "Warm the last 2 tablespoons oil in a small pan. Sizzle the rest of the garlic, rosemary and pepper flakes just until fragrant and pale gold, about 1 minute. Spoon over each bowl just before serving."
     ],
     "proteins": [
       {
@@ -2003,7 +2010,7 @@
       },
       {
         "id": "i10",
-        "name": "grated parmesan",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
@@ -2035,7 +2042,7 @@
       "Stir in garlic, red pepper flakes, and sun-dried tomatoes; cook 1 minute.",
       "Add pasta, beans, and broth. Bring to a boil, then reduce to a strong simmer. Cook uncovered 10–12 minutes, stirring frequently, until pasta is al dente and the broth has thickened.",
       "Stir in kale; cook 3–4 minutes until wilted and tender. Add a splash of broth or water if the pan gets dry.",
-      "Off heat, stir in parmesan, lemon zest, and lemon juice. Season to taste. Top with basil and extra parm."
+      "Off heat, stir in vegetarian hard cheese, lemon zest, and lemon juice. Season to taste. Top with basil and extra vegetarian hard cheese."
     ],
     "proteins": [
       {
@@ -2124,7 +2131,7 @@
       },
       {
         "id": "i9",
-        "name": "grated Pecorino Romano (or parmesan)",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.5,
         "unit": "cup",
         "category": "dairy"
@@ -2179,130 +2186,143 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Bulgogi-inspired rice bowls with a sweet-savory soy and gochujang glaze, kimchi, quick-sautéed veg, and sesame. Based on the highly rated Kitchn Korean beef bowl.",
-    "source": "thekitchn.com",
+    "description": "Seared mushrooms wear a glossy gochujang glaze. Vegetarian kimchi, sesame greens and carrots give the rice bowl a tangy, crunchy finish.",
+    "source": "https://www.loveandlemons.com/bibimbap-recipe/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "jasmine or short-grain white rice",
+        "name": "jasmine rice",
         "amount": 1.5,
-        "unit": "cups",
+        "unit": "cup",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "low-sodium soy sauce",
-        "amount": 0.33,
-        "unit": "cup",
-        "category": "pantry"
+        "name": "cremini mushrooms",
+        "amount": 1,
+        "unit": "lb",
+        "category": "produce"
       },
       {
         "id": "i3",
-        "name": "brown sugar",
-        "amount": 3,
+        "name": "neutral oil",
+        "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i4",
+        "name": "low-sodium soy sauce",
+        "amount": 3,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i5",
+        "name": "brown sugar",
+        "amount": 1.5,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i6",
         "name": "toasted sesame oil",
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i5",
-        "name": "garlic cloves, minced",
+        "id": "i7",
+        "name": "garlic cloves",
         "amount": 4,
-        "unit": null,
+        "unit": "clove",
         "category": "produce"
       },
       {
-        "id": "i6",
-        "name": "fresh ginger, grated",
+        "id": "i8",
+        "name": "fresh ginger",
         "amount": 1,
         "unit": "tbsp",
         "category": "produce"
       },
       {
-        "id": "i7",
-        "name": "gochujang (Korean chili paste)",
-        "amount": 1,
+        "id": "i9",
+        "name": "gochujang",
+        "amount": 1.5,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i8",
+        "id": "i10",
         "name": "rice vinegar",
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i9",
-        "name": "scallions, sliced",
+        "id": "i11",
+        "name": "scallions",
         "amount": 4,
         "unit": null,
         "category": "produce"
       },
       {
-        "id": "i10",
+        "id": "i12",
         "name": "shredded carrots",
         "amount": 1,
         "unit": "cup",
         "category": "produce"
       },
       {
-        "id": "i11",
+        "id": "i13",
         "name": "baby spinach",
         "amount": 4,
         "unit": "oz",
         "category": "produce"
       },
       {
-        "id": "i12",
-        "name": "kimchi",
+        "id": "i14",
+        "name": "vegetarian kimchi",
         "amount": 1,
         "unit": "cup",
         "category": "produce"
       },
       {
-        "id": "i13",
-        "name": "toasted sesame seeds",
+        "id": "i15",
+        "name": "sesame seeds",
         "amount": 1,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
-        "id": "i14",
-        "name": "neutral oil",
+        "id": "i16",
+        "name": "frozen shelled edamame",
         "amount": 1,
-        "unit": "tbsp",
-        "category": "pantry"
+        "unit": "cup",
+        "category": "produce"
       }
     ],
     "steps": [
-      "Cook rice per package directions (about 15–18 minutes).",
-      "While rice cooks, whisk soy sauce, brown sugar, sesame oil, gochujang, vinegar, garlic, and ginger in a small bowl. Set the sauce aside.",
-      "Cook your protein per the add-on instructions. Pour the sauce over once it's browned and let it bubble 1–2 minutes to glaze.",
-      "Briefly sauté carrots in neutral oil 2 minutes until crisp-tender; wilt spinach in the residual heat off the flame.",
-      "Build bowls: rice, glazed protein, sautéed carrots and spinach, kimchi, scallions, sesame seeds."
+      "Start the rice. Whisk soy sauce, sugar, gochujang, vinegar, minced garlic, grated ginger, half the sesame oil and 2 tablespoons water.",
+      "Cut mushrooms into thick slices. Heat most of the neutral oil in a wide skillet over medium-high. Sear the mushrooms in an uncrowded layer, working in batches if needed, until dark brown on both sides. Return all the mushrooms to the pan, add the sauce and simmer just until glossy.",
+      "Transfer the glazed mushrooms to a bowl. Cook the edamame according to its package. Wipe out the skillet, add the remaining neutral oil and sauté the carrots until crisp-tender. Wilt the spinach in the hot pan and season with the remaining sesame oil.",
+      "Serve rice topped with mushrooms, edamame, carrots, spinach, vegetarian kimchi, sliced scallions and sesame seeds."
     ],
     "proteins": [
       {
         "name": "Ground beef 85/15",
         "amount": "1 lb",
-        "instructions": "Brown in a skillet over medium-high 6–8 min, breaking up. Drain excess fat. Pour sauce over and simmer 1–2 min to glaze."
+        "instructions": "Brown in a separate skillet until the ground beef reaches 160°F. Drain the fat, season with 1 teaspoon soy sauce and a little toasted sesame oil, then serve alongside."
       },
       {
         "name": "Chicken thighs (boneless, skinless, cubed)",
         "amount": "1 lb",
-        "instructions": "Sauté in 1 tbsp oil 7–8 min until cooked through. Add sauce; simmer 1 min until glossy."
+        "instructions": "Season with salt and ginger. Sear separately in neutral oil until browned and 165°F in the center, then serve alongside."
       },
       {
         "name": "Tofu (extra-firm, cubed and pressed)",
         "amount": "14 oz",
-        "instructions": "Pat dry. Pan-fry in 1 tbsp oil 8–10 min, turning, until golden on all sides. Toss with sauce off heat."
+        "instructions": "Pat dry, cube and pan-fry separately in neutral oil until golden. Toss with soy sauce to taste and serve alongside."
       }
     ]
   },
@@ -2613,7 +2633,7 @@
     "servings": 4,
     "leftovers": true,
     "description": "Coconut-rich red curry loaded with broccoli, bell pepper, and spinach, finished with lime and Thai basil over jasmine rice. Based on Cookie + Kate's highly rated vegetable Thai red curry.",
-    "source": "cookieandkate.com",
+    "source": "https://cookieandkate.com/thai-red-curry-recipe/",
     "ingredients": [
       {
         "id": "i1",
@@ -2631,7 +2651,7 @@
       },
       {
         "id": "i3",
-        "name": "Thai red curry paste",
+        "name": "vegetarian Thai red curry paste",
         "amount": 3,
         "unit": "tbsp",
         "category": "pantry"
@@ -2724,7 +2744,7 @@
     "steps": [
       "Cook rice per package directions.",
       "Heat oil in a Dutch oven or deep skillet over medium. Add onion and a pinch of salt; cook 4 minutes. Add garlic and ginger; cook 30 seconds.",
-      "Stir in curry paste and toast 1 minute until fragrant. Pour in coconut milk, soy sauce, and brown sugar. Bring to a simmer.",
+      "Stir in vegetarian red curry paste and toast for 1 minute until fragrant. Pour in coconut milk, soy sauce and brown sugar. Bring to a simmer.",
       "Add carrots, broccoli, and bell pepper. Simmer 6–8 minutes until vegetables are crisp-tender.",
       "Stir in spinach and lime juice; cook 1 minute until wilted. Taste and adjust salt, sugar, or lime.",
       "Serve over rice, topped with fresh herbs."
@@ -3460,144 +3480,164 @@
     "time": 25,
     "servings": 4,
     "leftovers": false,
-    "description": "Bún-style bowls with vermicelli rice noodles, quick-pickled daikon and carrots, crisp lettuce, and a punchy lemongrass-soy dressing (nước chấm chay). Adapted vegetarian-first from the highly rated Bon Appétit bún bowl technique with a soy-based dressing in place of fish sauce.",
-    "source": "bonappetit.com",
+    "description": "Crisp lemongrass tofu, pickled carrots and daikon, fresh herbs and roasted peanuts go over cool rice noodles with a tangy soy-lime dressing.",
+    "source": "https://thevietvegan.com/lemongrass-tofu-vermicelli-bowl/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "thin vermicelli rice noodles (7oz)",
-        "amount": 7,
+        "name": "thin rice vermicelli",
+        "amount": 8,
         "unit": "oz",
         "category": "grains"
       },
       {
         "id": "i2",
-        "name": "low-sodium soy sauce",
-        "amount": 4,
-        "unit": "tbsp",
-        "category": "pantry"
-      },
-      {
-        "id": "i3",
-        "name": "fresh lime juice (2 limes)",
-        "amount": 3,
-        "unit": "tbsp",
+        "name": "firm tofu",
+        "amount": 14,
+        "unit": "oz",
         "category": "produce"
       },
       {
-        "id": "i4",
-        "name": "water",
-        "amount": 3,
+        "id": "i3",
+        "name": "neutral oil",
+        "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
+        "id": "i4",
+        "name": "lemongrass",
+        "amount": 2,
+        "unit": "stalk",
+        "category": "produce"
+      },
+      {
         "id": "i5",
-        "name": "sugar",
+        "name": "cornstarch",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i6",
-        "name": "garlic clove, minced",
-        "amount": 1,
-        "unit": null,
-        "category": "produce"
+        "name": "low-sodium soy sauce",
+        "amount": 4,
+        "unit": "tbsp",
+        "category": "pantry"
       },
       {
         "id": "i7",
-        "name": "fresh red chili or sambal, to taste",
-        "amount": 1,
-        "unit": "tsp",
+        "name": "lime juice",
+        "amount": 3,
+        "unit": "tbsp",
         "category": "produce"
       },
       {
         "id": "i8",
-        "name": "lemongrass stalks (inner pale parts only), minced",
-        "amount": 2,
-        "unit": null,
-        "category": "produce"
+        "name": "rice vinegar",
+        "amount": 3,
+        "unit": "tbsp",
+        "category": "pantry"
       },
       {
         "id": "i9",
-        "name": "daikon radish, julienned",
+        "name": "sugar",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "kosher salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "garlic cloves",
+        "amount": 2,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i12",
+        "name": "red pepper flakes",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
+        "name": "daikon",
         "amount": 1,
         "unit": "cup",
         "category": "produce"
       },
       {
-        "id": "i10",
+        "id": "i14",
         "name": "shredded carrots",
         "amount": 1,
         "unit": "cup",
         "category": "produce"
       },
       {
-        "id": "i11",
-        "name": "rice vinegar",
-        "amount": 2,
-        "unit": "tbsp",
-        "category": "pantry"
-      },
-      {
-        "id": "i12",
-        "name": "romaine or butter lettuce, torn",
+        "id": "i15",
+        "name": "romaine lettuce",
         "amount": 4,
-        "unit": "cups",
+        "unit": "cup",
         "category": "produce"
       },
       {
-        "id": "i13",
-        "name": "English cucumber, thinly sliced",
+        "id": "i16",
+        "name": "cucumber",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
-        "id": "i14",
-        "name": "fresh mint and cilantro",
-        "amount": 0.5,
+        "id": "i17",
+        "name": "fresh mint",
+        "amount": 0.25,
         "unit": "cup",
         "category": "produce"
       },
       {
-        "id": "i15",
-        "name": "roasted peanuts, roughly chopped",
+        "id": "i18",
+        "name": "cilantro",
         "amount": 0.25,
         "unit": "cup",
-        "category": "pantry"
+        "category": "produce"
       },
       {
-        "id": "i16",
-        "name": "neutral oil",
-        "amount": 1,
-        "unit": "tbsp",
+        "id": "i19",
+        "name": "roasted peanuts",
+        "amount": 0.25,
+        "unit": "cup",
         "category": "pantry"
       }
     ],
     "steps": [
-      "Quick-pickle the daikon and carrots: toss with rice vinegar, 1 tsp sugar, and a pinch of salt. Set aside at least 10 minutes while you prep everything else.",
-      "Make the nước chấm dressing: stir together soy sauce, lime juice, water, remaining sugar, garlic, and chili until sugar dissolves. Stir in minced lemongrass. Taste — it should be bright, salty, tangy, and a little sweet.",
-      "Cook vermicelli per package directions (usually 3–5 min in boiling water). Drain, rinse under cold water, and toss with a small drizzle of neutral oil to prevent sticking.",
-      "Cook your protein per the add-on instructions with lemongrass marinade (see proteins below).",
-      "Build bowls: noodles on the bottom, then lettuce, cucumber, pickled veg, protein, and fresh herbs. Spoon dressing generously over everything. Top with peanuts."
+      "Pat the tofu dry and set it under a weighted plate. Cut the daikon into matchsticks and toss with the carrots, vinegar, 1 teaspoon sugar and the salt. Set aside at least 10 minutes.",
+      "Cook the noodles as directed, rinse under cool water and drain well. Whisk 3 tablespoons soy sauce with lime juice, the remaining sugar, chile flakes, minced garlic and 3 tablespoons water. Taste for a sweet-tart balance.",
+      "Trim away the tough lemongrass leaves, then mince the pale centers finely. Cube the tofu, pat dry again and toss with cornstarch. Fry in neutral oil over medium-high, turning until crisp on several sides. Reduce the heat, add lemongrass and the remaining tablespoon soy sauce, and toss briefly.",
+      "Divide noodles, torn lettuce, sliced cucumber and drained pickles among bowls. Top with tofu, mint, cilantro and chopped peanuts. Spoon dressing over just before serving."
     ],
     "proteins": [
       {
         "name": "Chicken thighs (boneless, skinless)",
         "amount": "1 lb",
-        "instructions": "Mince 1 additional lemongrass stalk. Marinate chicken 10 min in 1 tbsp fish sauce, 1 tbsp neutral oil, the minced lemongrass, and 1 tsp sugar. Grill or sear over medium-high 5–6 min per side. Slice and fan over bowls."
+        "instructions": "Mince 1 additional lemongrass stalk. Marinate chicken for 10 minutes in 1 tablespoon soy sauce, 1 tablespoon neutral oil, minced lemongrass and 1 teaspoon sugar. Sear in a separate skillet until the center reaches 165°F. Slice and serve alongside."
       },
       {
         "name": "Pork tenderloin, thin-sliced",
         "amount": "1 lb",
-        "instructions": "Marinate slices in 1 tbsp fish sauce, 1 tsp sugar, minced lemongrass, and 1 tsp sesame oil for 10 min. Sear in hot oiled skillet 2 min per side."
+        "instructions": "Marinate slices in 1 tablespoon soy sauce, 1 teaspoon sugar, 1 tablespoon minced lemongrass and 1 teaspoon sesame oil for 10 minutes. Sear separately until the pork reaches 145°F and rest 3 minutes before serving."
       },
       {
         "name": "Large shrimp (peeled, deveined)",
         "amount": "1 lb",
-        "instructions": "Toss with 1 tbsp fish sauce, 1 tsp sugar, 1 minced lemongrass stalk, and a splash of lime juice. Sear in hot skillet 1–2 min per side until pink."
+        "instructions": "Toss with 1 tablespoon soy sauce, 1 teaspoon sugar, 1 minced lemongrass stalk and a squeeze of lime. Sear separately until the shrimp are opaque and pearly, about 1–2 minutes per side."
       }
     ]
   },
@@ -3783,7 +3823,7 @@
       },
       {
         "id": "i6",
-        "name": "ricotta salata, grated (or feta)",
+        "name": "vegetarian-rennet ricotta salata",
         "amount": 0.75,
         "unit": "cup",
         "category": "dairy"
@@ -3912,7 +3952,7 @@
       },
       {
         "id": "i9",
-        "name": "grated Parmesan, plus more to serve",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.75,
         "unit": "cup",
         "category": "dairy"
@@ -3957,9 +3997,9 @@
       "Bring a large pot of salted water to a boil. Cook pasta until al dente. Reserve 1 cup pasta water before draining.",
       "While pasta cooks, heat olive oil in a large skillet over medium-high heat. Add asparagus, zucchini, and carrots; sauté 5–6 minutes until crisp-tender.",
       "Add bell pepper and garlic; cook 2 minutes more. Add peas and cook 1 minute until warmed through.",
-      "Reduce heat to medium-low. Pour in cream and bring to a gentle simmer. Stir in Parmesan until melted and the sauce is glossy.",
+      "Reduce heat to medium-low. Pour in cream and bring to a gentle simmer. Stir in vegetarian hard cheese until melted and the sauce is glossy.",
       "Add drained pasta to the skillet along with lemon zest and juice. Toss to coat, adding pasta water as needed to loosen the sauce.",
-      "Season with salt and pepper. Finish with torn basil and extra Parmesan."
+      "Season with salt and pepper. Finish with torn basil and extra vegetarian hard cheese."
     ],
     "proteins": [
       {
@@ -4041,7 +4081,7 @@
       },
       {
         "id": "i8",
-        "name": "grated Parmesan, plus more to serve",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.75,
         "unit": "cup",
         "category": "dairy"
@@ -4093,9 +4133,9 @@
       "Bring a large pot of salted water to a boil. Cook pasta until al dente. Reserve 1 cup pasta water before draining.",
       "Heat olive oil and butter in a large skillet over medium-high heat. Add mushrooms in a single layer; cook undisturbed 4–5 minutes until deeply browned, then stir and cook 2 minutes more.",
       "Add shallot and garlic; cook 2 minutes until softened. Pour in white wine and simmer 2 minutes, scraping up any browned bits.",
-      "Add broth and bring to a simmer. Stir in cream, Parmesan, and thyme. Simmer 3–4 minutes until slightly thickened.",
+      "Add broth and bring to a simmer. Stir in cream, vegetarian hard cheese, and thyme. Simmer 3–4 minutes until slightly thickened.",
       "Add drained pasta and spinach; toss over low heat until spinach wilts and pasta is coated, adding pasta water as needed.",
-      "Season with salt and pepper. Serve immediately with extra Parmesan."
+      "Season with salt and pepper. Serve immediately with extra vegetarian hard cheese."
     ],
     "proteins": [
       {
@@ -4285,7 +4325,7 @@
       },
       {
         "id": "i8",
-        "name": "grated Parmesan, plus more to serve",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.75,
         "unit": "cup",
         "category": "dairy"
@@ -4338,8 +4378,8 @@
       "Heat olive oil and butter in a large skillet over medium heat. Add onion and cook 4–5 minutes until softened. Add garlic and red pepper flakes; cook 1 minute.",
       "Stir in tomato paste and cook 1–2 minutes until darkened. Add vodka and simmer 2–3 minutes until mostly evaporated.",
       "Add crushed tomatoes and 1 tsp salt. Simmer 10 minutes, stirring occasionally, until slightly thickened.",
-      "Reduce heat to low. Stir in cream and Parmesan until smooth. Add spinach and stir until wilted.",
-      "Add drained pasta and toss to coat, adding pasta water as needed to loosen the sauce. Season with salt and pepper; serve with extra Parmesan."
+      "Reduce heat to low. Stir in cream and vegetarian hard cheese until smooth. Add spinach and stir until wilted.",
+      "Add drained pasta and toss to coat, adding pasta water as needed to loosen the sauce. Season with salt and pepper; serve with extra vegetarian hard cheese."
     ],
     "proteins": [
       {
@@ -5187,74 +5227,116 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Chickpeas simmer in a deeply spiced tomato sauce, finished with cilantro and lime.",
+    "description": "Browned onions and bloomed cumin, coriander and garam masala give the chickpeas a concentrated tomato sauce. Lemon and cilantro finish the bowl.",
     "source": "https://www.loveandlemons.com/chana-masala/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "canned chickpeas",
-        "amount": 2,
-        "unit": "cans",
-        "category": "pantry"
+        "name": "basmati rice",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "grains"
       },
       {
         "id": "i2",
-        "name": "diced tomatoes (14oz can)",
-        "amount": 1,
-        "unit": "can",
+        "name": "olive oil",
+        "amount": 2.5,
+        "unit": "tbsp",
         "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "onion",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
         "id": "i4",
-        "name": "garlic",
-        "amount": 3,
-        "unit": "cloves",
-        "category": "produce"
+        "name": "cumin seeds",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
       },
       {
         "id": "i5",
-        "name": "ginger",
+        "name": "ground coriander",
         "amount": 1,
-        "unit": "tbsp",
-        "category": "produce"
+        "unit": "tsp",
+        "category": "pantry"
       },
       {
         "id": "i6",
         "name": "garam masala",
-        "amount": 2,
+        "amount": 1.5,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i7",
-        "name": "cumin",
-        "amount": 1,
+        "name": "ground turmeric",
+        "amount": 0.5,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i8",
-        "name": "olive oil",
-        "amount": 2,
-        "unit": "tbsp",
+        "name": "ground cardamom",
+        "amount": 0.25,
+        "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i9",
-        "name": "basmati rice",
-        "amount": 1.5,
-        "unit": "cups",
-        "category": "grains"
+        "name": "cayenne pepper",
+        "amount": 0.125,
+        "unit": "tsp",
+        "category": "pantry"
       },
       {
         "id": "i10",
+        "name": "garlic cloves",
+        "amount": 3,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i11",
+        "name": "fresh ginger",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "produce"
+      },
+      {
+        "id": "i12",
+        "name": "kosher salt",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
+        "name": "crushed tomatoes",
+        "amount": 28,
+        "unit": "oz",
+        "category": "pantry"
+      },
+      {
+        "id": "i14",
+        "name": "canned chickpeas",
+        "amount": 2,
+        "unit": "can",
+        "category": "pantry"
+      },
+      {
+        "id": "i15",
+        "name": "lemon juice",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "produce"
+      },
+      {
+        "id": "i16",
         "name": "cilantro",
         "amount": 0.25,
         "unit": "cup",
@@ -5262,9 +5344,11 @@
       }
     ],
     "steps": [
-      "Cook the rice according to the package directions.",
-      "Soften the onion in oil, then stir in garlic, ginger, garam masala, and cumin until fragrant.",
-      "Add tomatoes and chickpeas; simmer until the sauce thickens, about 20 minutes. Serve over rice with cilantro."
+      "Start the rice according to the package. Finely dice the onion, grate the garlic and ginger, and drain the chickpeas.",
+      "Heat oil in a wide skillet over medium. Cook the onion until soft and golden at the edges, about 8 minutes. Stir in cumin seeds, coriander, garam masala, turmeric, cardamom and cayenne for about 30 seconds. Add garlic and ginger and stir just until fragrant.",
+      "Add the tomatoes and salt. Simmer until the sauce thickens and a spatula leaves a brief trail across the pan, about 8 minutes.",
+      "Add the chickpeas and ¼ cup water. Simmer gently for 15–20 minutes, stirring occasionally. Add a splash of water if needed to keep the sauce spoonable.",
+      "Stir in lemon juice and chopped cilantro off heat. Taste for salt and serve over rice."
     ],
     "proteins": [
       {
@@ -5282,7 +5366,8 @@
         "amount": "8 oz",
         "instructions": "Cube paneer and sear separately in a little oil until golden on all sides; serve on individual portions."
       }
-    ]
+    ],
+    "timingNote": "Allow about 25 minutes of simmering, with occasional stirring."
   },
   {
     "id": "red-lentil-dal",
@@ -5292,33 +5377,33 @@
     "time": 20,
     "servings": 4,
     "leftovers": true,
-    "description": "Red lentils turn creamy with turmeric, cumin, and a bright lemon finish.",
-    "source": "classic Indian dal technique",
+    "description": "Creamy red lentils get a fragrant finish of cumin, garlic and chile bloomed in ghee, then a squeeze of lemon.",
+    "source": "https://zenaskitchen.com/masoor-dal-tadka/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "red lentils",
+        "name": "basmati rice",
         "amount": 1.5,
-        "unit": "cups",
-        "category": "pantry"
+        "unit": "cup",
+        "category": "grains"
       },
       {
         "id": "i2",
-        "name": "onion",
+        "name": "red lentils",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i3",
+        "name": "yellow onion",
         "amount": 1,
         "unit": null,
         "category": "produce"
       },
       {
-        "id": "i3",
-        "name": "garlic",
-        "amount": 3,
-        "unit": "cloves",
-        "category": "produce"
-      },
-      {
         "id": "i4",
-        "name": "ginger",
+        "name": "fresh ginger",
         "amount": 1,
         "unit": "tbsp",
         "category": "produce"
@@ -5332,44 +5417,66 @@
       },
       {
         "id": "i6",
-        "name": "cumin",
+        "name": "vegetable broth",
+        "amount": 4,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "ghee",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "dairy"
+      },
+      {
+        "id": "i9",
+        "name": "cumin seeds",
         "amount": 1,
         "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i7",
-        "name": "vegetable broth",
+        "id": "i10",
+        "name": "garlic cloves",
         "amount": 4,
-        "unit": "cups",
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i11",
+        "name": "red pepper flakes",
+        "amount": 0.25,
+        "unit": "tsp",
         "category": "pantry"
       },
       {
-        "id": "i8",
-        "name": "olive oil",
-        "amount": 2,
-        "unit": "tbsp",
-        "category": "pantry"
-      },
-      {
-        "id": "i9",
+        "id": "i12",
         "name": "lemon juice",
         "amount": 2,
         "unit": "tbsp",
         "category": "produce"
       },
       {
-        "id": "i10",
-        "name": "basmati rice",
-        "amount": 1.5,
-        "unit": "cups",
-        "category": "grains"
+        "id": "i13",
+        "name": "cilantro",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "produce"
       }
     ],
     "steps": [
-      "Cook the rice according to the package directions.",
-      "Soften onion in oil; stir in garlic, ginger, turmeric, and cumin for 1 minute.",
-      "Add rinsed lentils and broth; simmer 20–25 minutes until creamy, stirring occasionally. Finish with lemon and serve over rice."
+      "Start the rice according to the package. Rinse the lentils until the water is mostly clear.",
+      "Finely dice the onion and grate the ginger. Put both in a pot with the lentils, turmeric, broth and salt. Bring to a boil, then simmer uncovered, stirring occasionally, until the lentils break down and turn creamy, about 20–25 minutes. Add water as needed for a spoonable dal.",
+      "Thinly slice the garlic. Melt ghee in a small skillet over medium heat. Add cumin seeds and let them sizzle for about 20 seconds. Stir in the garlic until pale gold, then remove from heat and add the chile flakes.",
+      "Stir lemon juice into the dal and taste for salt. Swirl in most of the sizzling ghee and spoon the rest over the bowls with chopped cilantro. Serve with rice."
     ],
     "proteins": [
       {
@@ -5387,7 +5494,8 @@
         "amount": "8 oz",
         "instructions": "Cube paneer and sear separately in a little oil until golden on all sides; serve on individual portions."
       }
-    ]
+    ],
+    "timingNote": "Allow 20–25 minutes for the lentils to simmer while you prepare the finishing spices."
   },
   {
     "id": "palak-paneer",
@@ -5397,77 +5505,120 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Tender paneer in a silky spinach sauce with warm spices.",
-    "source": "classic North Indian palak paneer technique",
+    "description": "Golden paneer sits in a vivid spinach sauce with ginger, green chile and dried fenugreek. Blended cashews make the sauce creamy.",
+    "source": "https://www.indianhealthyrecipes.com/palak-paneer-recipe-easy-paneer-recipes-step-by-step-pics/",
     "ingredients": [
       {
         "id": "i1",
+        "name": "basmati rice",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "grains"
+      },
+      {
+        "id": "i2",
         "name": "paneer",
         "amount": 12,
         "unit": "oz",
         "category": "dairy"
       },
       {
-        "id": "i2",
-        "name": "spinach",
+        "id": "i3",
+        "name": "baby spinach",
         "amount": 10,
         "unit": "oz",
         "category": "produce"
       },
       {
-        "id": "i3",
-        "name": "onion",
-        "amount": 1,
-        "unit": null,
-        "category": "produce"
-      },
-      {
         "id": "i4",
-        "name": "garlic",
-        "amount": 3,
-        "unit": "cloves",
-        "category": "produce"
-      },
-      {
-        "id": "i5",
-        "name": "ginger",
-        "amount": 1,
-        "unit": "tbsp",
-        "category": "produce"
-      },
-      {
-        "id": "i6",
-        "name": "garam masala",
-        "amount": 2,
-        "unit": "tsp",
+        "name": "unsalted cashews",
+        "amount": 0.25,
+        "unit": "cup",
         "category": "pantry"
       },
       {
-        "id": "i7",
-        "name": "heavy cream",
-        "amount": 0.25,
-        "unit": "cup",
-        "category": "dairy"
-      },
-      {
-        "id": "i8",
+        "id": "i5",
         "name": "neutral oil",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
+        "id": "i6",
+        "name": "yellow onion",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "garlic cloves",
+        "amount": 3,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i8",
+        "name": "fresh ginger",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "produce"
+      },
+      {
         "id": "i9",
-        "name": "basmati rice",
-        "amount": 1.5,
-        "unit": "cups",
-        "category": "grains"
+        "name": "serrano chile",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i10",
+        "name": "tomato",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i11",
+        "name": "kosher salt",
+        "amount": 0.75,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i12",
+        "name": "ground cumin",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
+        "name": "garam masala",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i14",
+        "name": "dried fenugreek leaves",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i15",
+        "name": "lemon juice",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "produce"
       }
     ],
     "steps": [
-      "Cook the rice according to the package directions.",
-      "Sear paneer cubes in oil until lightly golden and set aside; soften onion, garlic, and ginger in the same pan.",
-      "Wilt spinach with the spices, blend with a splash of water until smooth, then return to the pan. Stir in cream and paneer; warm gently and serve over rice."
+      "Start the rice. Cover the cashews with hot water to soften while you cook. Dice the onion and tomato, mince the garlic and chile, and grate the ginger. Remove the chile seeds if you prefer less heat.",
+      "Pat the paneer dry, cut into cubes and sear in half the oil until golden on two sides. Transfer to a plate. Wilt the spinach in the same pan, then blend it with the drained cashews and ¼ cup fresh water until smooth.",
+      "Heat the remaining oil in the skillet. Brown the onion at the edges, then stir in the garlic, ginger and chile. Add tomato, salt, cumin and garam masala. Cook until the tomato collapses and the mixture looks thick rather than watery.",
+      "Stir in the spinach purée and crush the fenugreek leaves between your fingers as you add them. Add a splash of water if needed. Warm just to a gentle bubble, fold in the paneer and finish with lemon. Taste for salt and serve with rice."
     ],
     "proteins": [
       {
@@ -5495,15 +5646,15 @@
     "time": 25,
     "servings": 4,
     "leftovers": true,
-    "description": "Cauliflower and potatoes become tender and fragrant with turmeric and cumin.",
-    "source": "classic Indian aloo gobi technique",
+    "description": "Potatoes and cauliflower cook in stages so the potatoes go tender while the florets keep some bite. Ginger, cumin and lemon season the vegetables all the way through.",
+    "source": "https://www.indianhealthyrecipes.com/aloo-gobi-recipe/",
     "ingredients": [
       {
         "id": "i1",
-        "name": "cauliflower",
-        "amount": 1,
-        "unit": "head",
-        "category": "produce"
+        "name": "basmati rice",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "grains"
       },
       {
         "id": "i2",
@@ -5514,58 +5665,108 @@
       },
       {
         "id": "i3",
-        "name": "frozen peas",
+        "name": "cauliflower",
         "amount": 1,
-        "unit": "cup",
-        "category": "pantry"
+        "unit": "head",
+        "category": "produce"
       },
       {
         "id": "i4",
-        "name": "onion",
+        "name": "frozen peas",
         "amount": 1,
-        "unit": null,
+        "unit": "cup",
         "category": "produce"
       },
       {
         "id": "i5",
-        "name": "ginger",
-        "amount": 1,
-        "unit": "tbsp",
-        "category": "produce"
-      },
-      {
-        "id": "i6",
-        "name": "ground turmeric",
-        "amount": 1,
-        "unit": "tsp",
-        "category": "pantry"
-      },
-      {
-        "id": "i7",
-        "name": "cumin",
-        "amount": 1,
-        "unit": "tsp",
-        "category": "pantry"
-      },
-      {
-        "id": "i8",
         "name": "neutral oil",
         "amount": 2,
         "unit": "tbsp",
         "category": "pantry"
       },
       {
+        "id": "i6",
+        "name": "cumin seeds",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "yellow onion",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i8",
+        "name": "garlic cloves",
+        "amount": 2,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
         "id": "i9",
-        "name": "basmati rice",
-        "amount": 1.5,
-        "unit": "cups",
-        "category": "grains"
+        "name": "fresh ginger",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "produce"
+      },
+      {
+        "id": "i10",
+        "name": "ground coriander",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "ground turmeric",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i12",
+        "name": "kosher salt",
+        "amount": 0.75,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
+        "name": "tomato",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i14",
+        "name": "garam masala",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i15",
+        "name": "lemon juice",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "produce"
+      },
+      {
+        "id": "i16",
+        "name": "cilantro",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "produce"
       }
     ],
     "steps": [
-      "Cook the rice according to the package directions.",
-      "Dice potatoes small and cut cauliflower into florets; soften onion and ginger in oil with turmeric and cumin.",
-      "Add potatoes and a splash of water, cover for 8 minutes, then add cauliflower and cover until tender. Stir in peas to heat through and serve with rice."
+      "Start the rice according to the package. Dice the potatoes into ½-inch pieces, cut the cauliflower into small florets, and chop the onion and tomato.",
+      "Heat the oil in a wide skillet over medium-high. Sizzle the cumin seeds for 20–30 seconds. Add onion and cook until golden at the edges. Stir in minced garlic and grated ginger, then add coriander and turmeric and stir until fragrant.",
+      "Stir in the potatoes with half the salt and cook for 2 minutes. Add ¼ cup water, cover and cook for 5 minutes. Add cauliflower and the remaining salt, then cook covered for about 6 more minutes, until the potatoes are nearly tender.",
+      "Uncover, add the tomato and cook until most moisture in the pan evaporates. Stir in the peas and garam masala until hot. Taste for salt, finish with lemon and chopped cilantro, and serve over rice."
     ],
     "proteins": [
       {
@@ -5661,7 +5862,7 @@
       },
       {
         "id": "i10",
-        "name": "parmesan",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
@@ -5670,7 +5871,7 @@
     "steps": [
       "Soften diced onion, carrots, and celery in olive oil.",
       "Add zucchini, tomatoes, beans, and broth; simmer until the vegetables are nearly tender.",
-      "Add ditalini and simmer until al dente. Ladle into bowls and finish with parmesan."
+      "Add ditalini and simmer until al dente. Ladle into bowls and finish with vegetarian hard cheese."
     ],
     "proteins": [
       {
@@ -5906,7 +6107,7 @@
       },
       {
         "id": "i6",
-        "name": "parmesan",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
@@ -5921,7 +6122,7 @@
     ],
     "steps": [
       "Heat the oven to 400°F and boil shells until just pliable.",
-      "Wilt spinach with garlic, squeeze dry, and combine with ricotta and parmesan.",
+      "Wilt spinach with garlic, squeeze dry, and combine with ricotta and vegetarian hard cheese.",
       "Spread sauce in a baking dish, fill shells, top with remaining sauce and mozzarella, and bake until bubbling, about 25 minutes."
     ],
     "proteins": [
@@ -6949,7 +7150,7 @@
       },
       {
         "id": "i6",
-        "name": "parmesan",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
@@ -6971,7 +7172,7 @@
     ],
     "steps": [
       "Cook soba according to the package directions, adding peas during the last minute; drain.",
-      "Toss warm noodles and peas with sesame oil, soy sauce, lemon juice, basil, and parmesan.",
+      "Toss warm noodles and peas with sesame oil, soy sauce, lemon juice, basil, and vegetarian hard cheese.",
       "Divide into bowls and finish with sesame seeds."
     ],
     "proteins": [
@@ -7368,7 +7569,8 @@
         "amount": "1 can",
         "instructions": "Drain and dry chickpeas; pan-fry separately with olive oil and paprika until crisp, then serve on top."
       }
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "vegetable-pot-pie",
@@ -7469,77 +7671,106 @@
     "time": 30,
     "servings": 4,
     "leftovers": true,
-    "description": "Smoky black bean patties hold together with oats and egg.",
-    "source": "classic black bean burger technique",
+    "description": "Oven-dried beans and browned aromatics give these patties a firm bite and crisp edges. Chipotle, sharp cheddar and pickles bring smoke and tang.",
+    "source": "https://www.seriouseats.com/the-best-black-bean-burger-recipe",
     "ingredients": [
       {
         "id": "i1",
         "name": "canned black beans",
         "amount": 2,
-        "unit": "cans",
+        "unit": "can",
         "category": "pantry"
       },
       {
         "id": "i2",
-        "name": "rolled oats",
-        "amount": 0.75,
-        "unit": "cup",
-        "category": "grains"
+        "name": "neutral oil",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
       },
       {
         "id": "i3",
-        "name": "egg",
-        "amount": 1,
-        "unit": null,
-        "category": "dairy"
-      },
-      {
-        "id": "i4",
-        "name": "onion",
+        "name": "yellow onion",
         "amount": 0.5,
         "unit": null,
         "category": "produce"
       },
       {
+        "id": "i4",
+        "name": "garlic cloves",
+        "amount": 2,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
         "id": "i5",
-        "name": "smoked paprika",
+        "name": "chipotle pepper in adobo",
         "amount": 1,
-        "unit": "tsp",
+        "unit": null,
         "category": "pantry"
       },
       {
         "id": "i6",
-        "name": "cumin",
+        "name": "ground cumin",
         "amount": 1,
         "unit": "tsp",
         "category": "pantry"
       },
       {
         "id": "i7",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "rolled oats",
+        "amount": 0.5,
+        "unit": "cup",
+        "category": "grains"
+      },
+      {
+        "id": "i9",
+        "name": "eggs",
+        "amount": 1,
+        "unit": null,
+        "category": "dairy"
+      },
+      {
+        "id": "i10",
+        "name": "unsalted cashews",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
         "name": "burger buns",
         "amount": 4,
         "unit": null,
         "category": "grains"
       },
       {
-        "id": "i8",
-        "name": "cheddar",
+        "id": "i12",
+        "name": "vegetarian cheddar",
         "amount": 4,
-        "unit": "slices",
+        "unit": "slice",
         "category": "dairy"
       },
       {
-        "id": "i9",
-        "name": "neutral oil",
-        "amount": 2,
-        "unit": "tbsp",
-        "category": "pantry"
+        "id": "i13",
+        "name": "dill pickle slices",
+        "amount": 0.5,
+        "unit": "cup",
+        "category": "produce"
       }
     ],
     "steps": [
-      "Drain and dry beans; mash with oats, egg, finely diced onion, paprika, and cumin.",
-      "Form four patties and chill briefly while warming a skillet.",
-      "Cook patties in oil until browned and hot through, about 5 minutes per side; serve on buns with cheddar."
+      "Heat the oven to 350°F. Drain and rinse the beans, then pat them dry. Spread on a lined sheet pan and bake until their skins split and the surfaces look dry, about 18–20 minutes.",
+      "Meanwhile, finely dice the onion and fry in half the oil until soft and golden. Add minced garlic, minced chipotle, cumin and salt and cook briefly until fragrant.",
+      "Coarsely crush the oats and cashews. Mash the warm beans with the cooked onion mixture, leaving some beans whole. Let cool slightly, then stir in the oats, nuts and beaten egg. Press into four firm patties.",
+      "Heat the remaining oil over medium in a wide skillet. Cook the patties about 4–5 minutes on each side until crusty and 160°F in the center. Add cheese in the last minute, then serve on toasted buns with pickles."
     ],
     "proteins": [
       {
@@ -7557,7 +7788,8 @@
         "amount": "1 can",
         "instructions": "Drain and dry chickpeas; pan-fry separately with olive oil and paprika until crisp, then serve on top."
       }
-    ]
+    ],
+    "timingNote": "The beans spend about 20 minutes in the oven while you cook the aromatics."
   },
   {
     "id": "french-lentil-salad",
@@ -7803,7 +8035,7 @@
       },
       {
         "id": "i8",
-        "name": "parmesan",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
@@ -7812,7 +8044,7 @@
     "steps": [
       "Warm garlic and chili flakes in olive oil; add tomatoes and simmer for 10 minutes.",
       "Stir in drained butter beans and spinach until beans are hot and greens wilt.",
-      "Toast bread, spoon beans over it, and finish with parmesan."
+      "Toast bread, spoon beans over it, and finish with vegetarian hard cheese."
     ],
     "proteins": [
       {
@@ -7985,7 +8217,7 @@
       },
       {
         "id": "i8",
-        "name": "parmesan",
+        "name": "vegetarian hard Italian-style cheese",
         "amount": 0.25,
         "unit": "cup",
         "category": "dairy"
@@ -7994,7 +8226,7 @@
     "steps": [
       "Heat the oven to 425°F; toss broccoli and pepper with oil and roast until browned, about 20 minutes.",
       "Cook spaghetti, reserving 1 cup pasta water; wilt spinach and garlic in a skillet.",
-      "Toss pasta, roasted vegetables, balsamic vinegar, and enough pasta water to coat; finish with parmesan."
+      "Toss pasta, roasted vegetables, balsamic vinegar, and enough pasta water to coat; finish with vegetarian hard cheese."
     ],
     "proteins": [
       {
@@ -8011,6 +8243,433 @@
         "name": "Crispy white beans",
         "amount": "1 can",
         "instructions": "Drain and dry white beans; pan-fry separately in olive oil until golden, season, and spoon over individual portions."
+      }
+    ]
+  },
+  {
+    "id": "general-tsos-tofu",
+    "name": "Crispy General Tso’s Tofu",
+    "bucket": "as",
+    "bucketLabel": "Asian",
+    "time": 25,
+    "servings": 4,
+    "leftovers": true,
+    "description": "Ragged bites of golden tofu catch a sticky garlic, ginger and chile glaze. Serve over rice with crisp-tender broccoli.",
+    "source": "https://www.noracooks.com/general-tsos-tofu/",
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "firm tofu",
+        "amount": 28,
+        "unit": "oz",
+        "category": "produce"
+      },
+      {
+        "id": "i2",
+        "name": "cornstarch",
+        "amount": 4,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i3",
+        "name": "neutral oil",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i4",
+        "name": "kosher salt",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i5",
+        "name": "jasmine rice",
+        "amount": 1.5,
+        "unit": "cup",
+        "category": "grains"
+      },
+      {
+        "id": "i6",
+        "name": "broccoli florets",
+        "amount": 4,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "garlic cloves",
+        "amount": 4,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i8",
+        "name": "fresh ginger",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "produce"
+      },
+      {
+        "id": "i9",
+        "name": "vegetarian hoisin sauce",
+        "amount": 3,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "low-sodium soy sauce",
+        "amount": 3,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "rice vinegar",
+        "amount": 3,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i12",
+        "name": "brown sugar",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
+        "name": "red pepper flakes",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i14",
+        "name": "scallions",
+        "amount": 2,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i15",
+        "name": "sesame seeds",
+        "amount": 1,
+        "unit": "tbsp",
+        "category": "pantry"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 425°F and line a sheet pan. Press the tofu under a weighted plate for about 15 minutes while the oven heats. Start the rice according to the package.",
+      "Tear the tofu into bite-size pieces. Toss with half the oil, 3 tablespoons cornstarch and the salt. Spread in a single layer and roast for 25–30 minutes, flipping once, until the edges are golden and crisp.",
+      "Steam the broccoli for 4–5 minutes, until bright and just tender. Whisk hoisin, soy sauce, vinegar, sugar, chile flakes and ½ cup water together. In a separate cup, stir the remaining cornstarch into 2 tablespoons cold water.",
+      "Warm the remaining oil in a wide skillet. Stir in grated ginger and minced garlic for 30 seconds. Add the hoisin mixture and bring to a simmer. Stir in the slurry and cook until the glaze coats a spoon, about 1 minute. Taste for tang and heat.",
+      "Toss the tofu with the glaze right before serving. Divide rice and broccoli among bowls, then add tofu, thinly sliced scallions and sesame."
+    ],
+    "proteins": [
+      {
+        "name": "Flank steak",
+        "amount": "1 lb",
+        "instructions": "Season with salt and sear in a lightly oiled skillet to 145°F, about 4–6 minutes per side depending on thickness. Rest 3 minutes, slice across the grain, and serve on the side."
+      },
+      {
+        "name": "Chicken thighs",
+        "amount": "1 lb",
+        "instructions": "Season boneless thighs with salt and grated ginger. Pan-sear in neutral oil over medium-high until browned and 165°F in the center, about 5–7 minutes per side. Slice and serve on the side."
+      },
+      {
+        "name": "Edamame",
+        "amount": "8 oz",
+        "instructions": "Boil shelled edamame according to the package. Drain, toss with a little toasted sesame oil and salt, and serve separately."
+      }
+    ],
+    "timingNote": "Allow 15 minutes to press the tofu and 25–30 minutes to roast it. Make the rice, broccoli and glaze during roasting."
+  },
+  {
+    "id": "roasted-cauliflower-lentil-tacos",
+    "name": "Roasted Cauliflower & Lentil Tacos",
+    "bucket": "mx",
+    "bucketLabel": "Mexican",
+    "time": 25,
+    "servings": 4,
+    "leftovers": true,
+    "description": "Caramelized cauliflower and saucy cumin-spiced lentils share warm tortillas with a smoky chipotle-lime crema.",
+    "source": "https://cookieandkate.com/roasted-cauliflower-and-lentil-tacos/",
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "cauliflower",
+        "amount": 1,
+        "unit": "head",
+        "category": "produce"
+      },
+      {
+        "id": "i2",
+        "name": "olive oil",
+        "amount": 3,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i3",
+        "name": "kosher salt",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i4",
+        "name": "yellow onion",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i5",
+        "name": "garlic cloves",
+        "amount": 3,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i6",
+        "name": "canned brown lentils",
+        "amount": 2,
+        "unit": "can",
+        "category": "pantry"
+      },
+      {
+        "id": "i7",
+        "name": "tomato paste",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "ground cumin",
+        "amount": 1.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "chili powder",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "vegetable broth",
+        "amount": 0.5,
+        "unit": "cup",
+        "category": "pantry"
+      },
+      {
+        "id": "i11",
+        "name": "plain Greek yogurt",
+        "amount": 0.75,
+        "unit": "cup",
+        "category": "dairy"
+      },
+      {
+        "id": "i12",
+        "name": "chipotle pepper in adobo",
+        "amount": 1,
+        "unit": null,
+        "category": "pantry"
+      },
+      {
+        "id": "i13",
+        "name": "lime",
+        "amount": 2,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i14",
+        "name": "corn tortillas",
+        "amount": 8,
+        "unit": null,
+        "category": "grains"
+      },
+      {
+        "id": "i15",
+        "name": "radishes",
+        "amount": 4,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i16",
+        "name": "cilantro",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "produce"
+      }
+    ],
+    "steps": [
+      "Heat the oven to 425°F. Cut the cauliflower into small florets and toss with 2 tablespoons oil and half the salt. Roast in a single layer for 25–30 minutes, turning once, until tender with deeply browned edges.",
+      "While the cauliflower roasts, dice the onion and soften it in the remaining oil with the remaining salt. Stir in minced garlic, tomato paste, cumin and chili powder. Cook until the paste darkens slightly, 1–2 minutes.",
+      "Drain the lentils and stir them into the pan with the broth. Simmer uncovered for 6–8 minutes, lightly crushing some against the pan, until the mixture mounds on a spoon. Taste for salt.",
+      "Mince the chipotle and stir it into the yogurt with the juice of one lime. Start with half the chipotle if you prefer less heat. Thin the crema with a little water if needed. Slice the radishes and cut the second lime into wedges.",
+      "Warm the tortillas in a dry skillet. Fill with lentils and cauliflower, then add crema, radishes, cilantro and a squeeze of lime. Store extra filling and toppings separately."
+    ],
+    "proteins": [
+      {
+        "name": "Skirt steak",
+        "amount": "1 lb",
+        "instructions": "Rub with oil, cumin and salt. Sear over high heat to 145°F, rest at least 3 minutes, then slice thinly across the grain. Serve on the side."
+      },
+      {
+        "name": "Chicken breast",
+        "amount": "1 lb",
+        "instructions": "Rub thin cutlets with oil, chili powder and salt. Sear over medium-high heat until browned on both sides and 165°F in the center. Slice and serve on the side."
+      },
+      {
+        "name": "Firm tofu",
+        "amount": "14 oz",
+        "instructions": "Pat dry and cube. Toss with a little oil, cumin and salt, then roast on a separate pan at 425°F until crisp at the edges, 20–25 minutes."
+      }
+    ],
+    "timingNote": "Allow 25–30 minutes for roasting. Make the lentils and toppings while the cauliflower cooks."
+  },
+  {
+    "id": "seared-halloumi-salad",
+    "name": "Seared Halloumi Salad with Greek Dressing",
+    "bucket": "med",
+    "bucketLabel": "Mediterranean",
+    "time": 25,
+    "servings": 4,
+    "leftovers": false,
+    "description": "Warm, bronzed halloumi, crunchy croutons and juicy tomatoes make this a substantial chopped salad with oregano dressing.",
+    "source": "https://www.loveandlemons.com/halloumi-salad/",
+    "ingredients": [
+      {
+        "id": "i1",
+        "name": "vegetarian-rennet halloumi",
+        "amount": 12,
+        "unit": "oz",
+        "category": "dairy"
+      },
+      {
+        "id": "i2",
+        "name": "sourdough bread",
+        "amount": 4,
+        "unit": "slice",
+        "category": "grains"
+      },
+      {
+        "id": "i3",
+        "name": "olive oil",
+        "amount": 5,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i4",
+        "name": "red wine vinegar",
+        "amount": 2,
+        "unit": "tbsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i5",
+        "name": "Dijon mustard",
+        "amount": 1,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i6",
+        "name": "garlic cloves",
+        "amount": 1,
+        "unit": "clove",
+        "category": "produce"
+      },
+      {
+        "id": "i7",
+        "name": "dried oregano",
+        "amount": 0.5,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i8",
+        "name": "black pepper",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i9",
+        "name": "kosher salt",
+        "amount": 0.25,
+        "unit": "tsp",
+        "category": "pantry"
+      },
+      {
+        "id": "i10",
+        "name": "cherry tomatoes",
+        "amount": 2,
+        "unit": "cup",
+        "category": "produce"
+      },
+      {
+        "id": "i11",
+        "name": "English cucumber",
+        "amount": 1,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i12",
+        "name": "red onion",
+        "amount": 0.5,
+        "unit": null,
+        "category": "produce"
+      },
+      {
+        "id": "i13",
+        "name": "canned chickpeas",
+        "amount": 1,
+        "unit": "can",
+        "category": "pantry"
+      },
+      {
+        "id": "i14",
+        "name": "fresh basil",
+        "amount": 0.25,
+        "unit": "cup",
+        "category": "produce"
+      }
+    ],
+    "steps": [
+      "Cube the sourdough. Toss it in a wide skillet with 1 tablespoon oil over medium heat, turning until golden and crunchy on several sides. Transfer to a plate.",
+      "Whisk 3 tablespoons oil with vinegar, mustard, grated garlic, oregano and pepper. Halve the tomatoes, chop the cucumber, thinly slice the red onion and drain the chickpeas. Toss with most of the dressing and a little of the measured salt.",
+      "Dry the halloumi and slice it into planks about ½ inch thick. Rub with the last tablespoon of oil and sear in the skillet over medium-high heat, about 2 minutes per side, until well browned. Use two batches if the pan is crowded.",
+      "Cut the warm halloumi into bite-size pieces and add it to the vegetables with croutons and torn basil. Taste, then add dressing or salt as needed. Serve while the cheese is warm."
+    ],
+    "proteins": [
+      {
+        "name": "Sirloin steak",
+        "amount": "1 lb",
+        "instructions": "Season with salt and pepper. Sear in a hot skillet to 145°F, rest at least 3 minutes, and slice across the grain. Serve separately."
+      },
+      {
+        "name": "Shrimp",
+        "amount": "12 oz",
+        "instructions": "Toss peeled shrimp with olive oil, oregano and salt. Sauté over medium-high heat until opaque and firm, about 2 minutes per side. Serve on the side with lemon."
+      },
+      {
+        "name": "White beans",
+        "amount": "1 can",
+        "instructions": "Drain cannellini beans and warm in olive oil with sliced garlic for about 3 minutes. Season with salt and lemon and serve in a separate bowl."
       }
     ]
   }

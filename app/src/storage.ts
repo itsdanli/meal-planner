@@ -1,5 +1,5 @@
 import { INGREDIENT_RULES_VERSION } from './ingredients';
-import { recipes } from './data';
+import { planningRecipes, recipes } from './data';
 import type { PlannerState } from './types';
 
 const KEY = 'weeknight.sample.v1';
@@ -9,7 +9,7 @@ export function createSamplePlanner(): PlannerState {
   const weekOf = `${today.getFullYear()}-${String(today.getMonth() + 1).padStart(2, '0')}-${String(today.getDate()).padStart(2, '0')}`;
   return {
     weekOf,
-    meals: recipes.slice(0, 3).map((recipe, index) => ({ id: `sample-${index}`, recipeId: recipe.id, servings: recipe.servings })),
+    meals: planningRecipes.slice(0, 3).map((recipe, index) => ({ id: `sample-${index}`, recipeId: recipe.id, servings: recipe.servings })),
     pantry: [
       { id: 'sample-salt', name: 'kosher salt', status: 'have', confirmedEnough: true, updatedAt: new Date().toISOString() },
       { id: 'sample-seasoning', name: 'taco seasoning', status: 'low', updatedAt: new Date().toISOString() },

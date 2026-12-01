@@ -8,7 +8,18 @@ export const normalizeIngredient = (name: string) => name.trim().toLowerCase().r
 
 const groups: string[][] = [
   ['chicken breast', 'chicken breast (sliced)', 'chicken breast, thin-sliced'],
-  ['dried rosemary'], ['tahini'], ['kimchi'],
+  ['dried rosemary'], ['tahini'], ['kimchi'], ['vegetarian kimchi', 'vegan kimchi'],
+  // Keep products with a verified vegetarian label distinct from unrestricted pantry tags.
+  ['vegetarian hard italian-style cheese'], ['vegetarian-rennet ricotta salata'],
+  ['vegetarian cheddar'], ['vegetarian-rennet halloumi', 'vegetarian halloumi'],
+  ['vegetarian thai red curry paste', 'vegan thai red curry paste'],
+  ['vegetarian hoisin sauce', 'vegan hoisin sauce'], ['kombu dashi', 'kelp dashi'],
+  ['cumin seeds'], ['ground cardamom'], ['cayenne pepper'], ['ghee'], ['unsalted cashews'],
+  ['serrano chile', 'serrano pepper'], ['dried fenugreek leaves', 'kasuri methi'],
+  ['tomato'], ['chipotle pepper in adobo'], ['dill pickle slices'], ['cornstarch'],
+  ['canned brown lentils'], ['radishes', 'radish'], ['sourdough bread'], ['romaine lettuce'],
+  ['fresh rosemary'], ['thin rice vermicelli'], ['lemongrass'], ['daikon', 'daikon radish'], ['roasted peanuts'],
+  ['microwave jasmine rice'], ['white miso paste'], ['dried wakame'], ['nori', 'nori (optional)'],
   // Ingredients introduced by the expanded dinner, breakfast, and lunch catalog.
   ['apple', 'apples'], ['banana', 'bananas'], ['berries', 'mixed berries'],
   ['butter lettuce'], ['green cabbage'], ['kale'], ['frozen corn', 'corn kernels', 'frozen corn kernels'],
@@ -45,7 +56,7 @@ const groups: string[][] = [
   ['broccoli', 'broccoli florets', 'broccoli florets, chopped small'],
   ['english cucumber', 'cucumber', 'english cucumber, diced', 'english cucumber, thinly sliced', 'english cucumber, julienned or thinly sliced'],
   ['zucchini', 'zucchini, sliced into half-moons', 'medium zucchini, sliced into half-moons'],
-  ['cremini mushrooms', 'cremini mushrooms, sliced'],
+  ['cremini mushrooms', 'cremini mushrooms, sliced'], ['shiitake mushrooms'],
   ['asparagus', 'asparagus, trimmed and cut into 1-inch pieces', 'asparagus, trimmed and sliced on diagonal into 1-inch pieces'],
   ['cauliflower', 'cauliflower, cut into small florets'],
   ['celery', 'celery stalks, diced', 'celery stalks, finely diced'],
@@ -67,7 +78,7 @@ const groups: string[][] = [
   ['fresh mozzarella', 'fresh mozzarella, torn into pieces'],
   ['silken tofu', 'silken tofu (14oz block), cubed'],
   ['frozen peas', 'frozen peas, thawed'],
-  ['frozen edamame', 'frozen shelled edamame, thawed'],
+  ['frozen edamame', 'frozen shelled edamame', 'frozen shelled edamame, thawed'],
   ['olive oil', 'extra-virgin olive oil', 'olive oil (for frying and sauce)', 'olive oil, plus more to finish'],
   ['neutral oil', 'neutral oil (vegetable or avocado)'],
   ['toasted sesame oil', 'sesame oil'],

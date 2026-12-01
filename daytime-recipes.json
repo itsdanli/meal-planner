@@ -232,7 +232,8 @@
     "steps": [
       "Drain and rinse the chickpeas. Mash roughly with yogurt and lemon juice.",
       "Dice the cucumber and fold into the chickpeas. Divide between tortillas, fold in the sides, and roll tightly."
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "lunch-black-bean-bowls",
@@ -284,7 +285,8 @@
       "Cook rice according to the package instructions.",
       "Drain and rinse the beans. Warm with corn, cumin, and a splash of water in a saucepan until steaming hot.",
       "Divide rice between bowls, spoon over the bean mixture, and finish with lime juice."
-    ]
+    ],
+    "retired": true
   },
   {
     "id": "lunch-tomato-mozzarella",
@@ -394,6 +396,7 @@
       "Cook spaghetti according to the package instructions. Reserve a little cooking water before draining.",
       "Whisk peanut butter, soy sauce, and lime juice with enough warm cooking water to make a pourable sauce.",
       "Thinly slice the cucumber and grate the carrot. Toss noodles with sauce and vegetables. Serve warm or cool."
-    ]
+    ],
+    "retired": true
   }
 ]

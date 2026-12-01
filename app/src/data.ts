@@ -9,3 +9,6 @@ export const recipes: Recipe[] = ([ ...rawRecipes, ...daytimeRecipes, ...daytime
     ingredientId: ingredientIdentity(item.name), optional: isOptionalIngredient(item.name),
   })),
 }));
+
+// Retired recipes still resolve by ID for saved meals, including plans without snapshots.
+export const planningRecipes = recipes.filter(recipe => !recipe.retired);

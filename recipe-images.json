@@ -992,5 +992,41 @@
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vegetable_Wrap_(toasted)_-_The_naan_hut_2023-12-22.jpg"
+  },
+  "general-tsos-tofu": {
+    "query": "fried tofu spicy sauce",
+    "file": "general-tsos-tofu.jpg",
+    "commonsTitle": "File:Fried tofu with spicy sauce @ Porte du Bonheur @ Montparnasse @ Paris (34014139282).jpg",
+    "author": "Guilhem Vellut from Paris, France",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fried_tofu_with_spicy_sauce_@_Porte_du_Bonheur_@_Montparnasse_@_Paris_(34014139282).jpg"
+  },
+  "roasted-cauliflower-lentil-tacos": {
+    "query": "cauliflower tacos",
+    "file": "roasted-cauliflower-lentil-tacos.jpg",
+    "commonsTitle": "File:Cajun Cauliflower Tacos - The Cow Shed 2026-06-15.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cajun_Cauliflower_Tacos_-_The_Cow_Shed_2026-06-15.jpg"
+  },
+  "seared-halloumi-salad": {
+    "query": "halloumi salad",
+    "file": "seared-halloumi-salad.jpg",
+    "commonsTitle": "File:Halloumi & Crispy Chickpeas Salad - No.16 2025-08-24.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halloumi_%26_Crispy_Chickpeas_Salad_-_No.16_2025-08-24.jpg"
+  },
+  "lunch-curried-chickpea-pitas": {
+    "query": "chickpea salad sandwich",
+    "file": "lunch-curried-chickpea-pitas.jpg",
+    "commonsTitle": "File:Chickpea salad sandwich - 01.jpg",
+    "author": "TheDeliciousLife",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chickpea_salad_sandwich_-_01.jpg"
   }
 }
