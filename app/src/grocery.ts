@@ -1,4 +1,4 @@
-import { pantryContributes, sameIngredient, ingredientOptions, isOptionalIngredient } from './ingredients.ts';
+import { pantryContributes, pantryMatches, ingredientParts, sameIngredient, ingredientOptions, isOptionalIngredient } from './ingredients.ts';
 import type { GroceryItem, Ingredient, Meal, PantryEntry, Recipe } from './types.ts';
 
 const normalize = (value: string) => value.trim().toLowerCase().replace(/\s+/g, ' ');
@@ -85,7 +85,7 @@ function proteinIngredient(name: string, amount: string): Ingredient {
   return { id: `protein:${name}`, name, amount: validAmount(quantity) ? quantity : null, unit: match?.[2]?.trim() || null, category: 'Protein' };
 }
 
-export function calculateGroceries(recipes: Recipe[], meals: Meal[], pantry: PantryEntry[]): GroceryItem[] {
+export function calculateGroceries(recipes: Recipe[], meals: Meal[], pantry: PantryEntry[], { assumeStocked = false } = {}): GroceryItem[] {
   const groups = new Map<string, { item: GroceryItem; unit: Unit; canonical: string }>();
   const recipesById = new Map(recipes.map(recipe => [recipe.id, recipe]));
   for (const meal of meals) {
@@ -148,6 +148,15 @@ export function calculateGroceries(recipes: Recipe[], meals: Meal[], pantry: Pan
     item.shortage = item.needed === null ? null : rounded(Math.max(0, item.needed - item.covered));
     item.reasons = [...new Set(item.reasons)];
     item.status = item.reasons.length || item.shortage === null ? 'review' : item.shortage === 0 ? 'covered' : 'needed';
+    // Anything saved as "have" without a tracked amount counts as stocked until marked out.
+    // A line naming two foods needs both; a "this or that" line needs either.
+    const stocked = assumeStocked && ingredientParts(canonical).every(part => pantry.some(entry => entry.status === 'have' && !validAmount(entry.quantity) && pantryMatches(entry.name, part)));
+    if (stocked) {
+      item.covered = item.needed ?? 0;
+      item.shortage = 0;
+      item.reasons = [];
+      item.status = 'covered';
+    }
     // An explicit "have enough" confirmation settles the item, whatever else was open for review.
     if (pantry.some(entry => groceryIngredientName(entry.name) === canonical && entry.status === 'have' && entry.confirmedEnough && !validAmount(entry.quantity))) {
       item.covered = item.needed ?? 0;

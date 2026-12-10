@@ -459,3 +459,6 @@ select { max-width: 100%; }
 .alexa-part .json-actions { margin-top: 8px; }
 .shopping-json > .button { margin-bottom: 12px; }
 .dislike-button { white-space: nowrap; }
+
+/* Pantry items stay on the grocery list, greyed, with the checkbox still usable. */
+.grocery-item.covered .grocery-name, .grocery-item.covered .grocery-quantity, .ingredient-group:not(:has(.grocery-item:not(.covered))) h3 { opacity: .45; }

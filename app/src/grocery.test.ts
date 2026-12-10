@@ -183,3 +183,15 @@ test('consolidated ingredients keep separate incompatible subtotals and preserve
   assert.equal(items.length, 6);
   assert.ok(items.filter(item => ['cilantro', 'eggs'].includes(item.name)).every(item => item.status === 'review'));
 });
+
+test('pantry items marked have are covered without confirmation, and out items return', () => {
+  const recipe = { id: 'r', name: 'r', servings: 2, ingredients: [
+    { id: 'a', name: 'olive oil', amount: 2, unit: 'tbsp', category: 'Pantry' },
+    { id: 'b', name: 'kosher salt and black pepper', amount: null, unit: null, category: 'Pantry' },
+  ] } as any;
+  const meal = { id: 'm', recipeId: 'r', servings: 2 };
+  const entry = (name: string, status: 'have' | 'out' | 'low' = 'have') => ({ id: name, name, status, updatedAt: '' });
+  const statusOf = (pantry: ReturnType<typeof entry>[]) => calculateGroceries([recipe], [meal], pantry, { assumeStocked: true }).map(item => item.status);
+  assert.deepEqual(statusOf([entry('olive oil'), entry('salt'), entry('black pepper')]), ['covered', 'covered']);
+  assert.deepEqual(statusOf([entry('olive oil', 'out'), entry('salt')]), ['review', 'needed']);
+});

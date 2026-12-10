@@ -12,7 +12,7 @@ import { formatAmount, scaledProteinAmount } from './quantities';
 import { buildAlexaParts } from './alexaList';
 import { applyDislike, readIdList, withoutDisliked } from './preferences';
 import { suggestRecipes, suggestionGroupLabel, type Suggestion, type SuggestionGroup } from './suggest';
-import { ingredientIdentity, ingredientLabel, ingredientOptions, sameIngredient, searchIngredients } from './ingredients';
+import { pantryContributes, ingredientIdentity, ingredientLabel, ingredientOptions, sameIngredient, searchIngredients } from './ingredients';
 import { rankedCommonItems, suggestedCommonItems } from './pantrySeeds';
 import { pickRandomRecipes } from './randomMeals';
 import CookTonight from './CookTonight';
@@ -153,7 +153,7 @@ export default function App(props: PlannerProps) {
     document.body.style.overflow = 'hidden';
     return () => { document.removeEventListener('keydown', handleKey); document.body.style.overflow = previousOverflow; if (shell) shell.inert = false; if (previous?.isConnected) previous.focus(); modalTrigger.current = null; };
   }, [modalOpen]);
-  const groceries = useMemo(() => calculateGroceries(recipes, [...state.meals, ...(state.groceryRecipes ?? [])], state.pantry), [state]);
+  const groceries = useMemo(() => calculateGroceries(recipes, [...state.meals, ...(state.groceryRecipes ?? [])], state.pantry, { assumeStocked: true }), [state]);
   const needed = groceries.filter(i => i.status === 'needed');
   const review = groceries.filter(i => i.status === 'review');
   const covered = groceries.filter(i => i.status === 'covered');
@@ -209,12 +209,12 @@ export default function App(props: PlannerProps) {
     });
     setNewItem(''); if (state.pantry.length >= 3) setQuickAdd(false);
   };
-  // Ticking marks the pantry as having enough for this plan; unticking marks it out so the item returns to the list.
-  const setHave = (item: GroceryItem, have: boolean) => changeWithUndo(have ? `${item.name}: enough for this plan. Rechecked when meals change.` : `${item.name}: coverage confirmation removed.`, s => {
+  // Ticking saves the item to the pantry as stocked; unticking marks it out so it returns to the list.
+  const setHave = (item: GroceryItem, have: boolean) => changeWithUndo(have ? `${item.name}: in your pantry.` : `${item.name}: marked out and added to the list.`, s => {
     const updatedAt = new Date().toISOString();
-    const matches = (p: PantryEntry) => groceryIngredientName(p.name) === item.name;
+    const matches = (p: PantryEntry) => groceryIngredientName(p.name) === item.name || pantryContributes(p.name, item.name);
     if (have && !s.pantry.some(matches)) return { ...s, pantry: [...s.pantry, { id: uid(), name: item.name, status: 'have', confirmedEnough: true, updatedAt }] };
-    return { ...s, pantry: s.pantry.map(p => matches(p) ? { ...p, status: 'have', quantity: undefined, unit: undefined, confirmedEnough: have, updatedAt } : p) };
+    return { ...s, pantry: s.pantry.map(p => matches(p) ? { ...p, status: have ? 'have' : 'out', quantity: undefined, unit: undefined, confirmedEnough: have, updatedAt } : p) };
   });
   const changeWeek = (date: string) => {
     if (!date) return;
@@ -388,12 +388,12 @@ export default function App(props: PlannerProps) {
             <button className="text-button muted" aria-label={`Remove ${item.recipeSnapshot.name} from groceries`} onClick={() => changeWithUndo(`Removed ${item.recipeSnapshot.name} from groceries.`,
               updateGroceryRecipes(list => list.filter(recipe => recipe.id !== item.id)))}>Remove</button>
           </li>)}</ul>}
-          <p className="section-note">Includes your planned meals and recipes added for shopping. Already have confirms coverage for this plan only. Bought tracks this shopping trip.</p>
+          <p className="section-note">Includes your planned meals and recipes added for shopping. Greyed items are in your pantry and left off the export. Untick Already have if you’re out. Bought tracks this shopping trip.</p>
           {groceryGroups.map(({ category, items }) => <section className="grocery-group" key={category}><h2>{category}</h2><div className="grocery-list">{[...new Set(items.map(item => item.name))].map(name => <div className="ingredient-group" key={name}><h3>{name}</h3>{ingredientOptions(name).length > 1 && <label>Choose ingredient <select aria-label={`Choose ingredient for ${name}`} value="" onChange={e => chooseIngredient(name, e.target.value)}><option value="" disabled>Choose one…</option>{ingredientOptions(name).map(choice => <option key={choice} value={choice}>{choice}</option>)}</select></label>}{items.filter(item => item.name === name).map(item => <article className={`grocery-item ${item.status} ${bought.includes(item.id) ? 'bought' : ''}`} key={item.id}>
             <div className="grocery-name"><details><summary>Recipe breakdown · {item.meals.length} {item.meals.length === 1 ? 'recipe' : 'recipes'}</summary><ul>{item.contributions?.map((source, index) => <li key={index}>{source.recipe}: {amount(source.amount)} {source.unit} {source.name}</li>)}</ul></details>
             {item.status === 'review' && <details className="amount-review"><summary>Check amount</summary>{item.reasons.map(reason => <p key={reason}>{reason}</p>)}{state.pantry.some(entry => entry.status !== 'out' && sameIngredient(entry.name, item.name)) && <p>You have {item.name} saved. Confirm you have {amount(item.needed)} {item.unit} for this plan.</p>}</details>}</div>
-            <div className="grocery-quantity">{amount(item.status === 'covered' ? item.needed : item.shortage)} {item.unit || 'total'}<small>{item.status === 'covered' ? 'Covered for this plan' : item.covered > 0 ? `${amount(item.covered)} ${item.unit} from pantry` : 'Need to buy'}</small></div>
-            <div className="shopping-actions"><label><input type="checkbox" aria-label={`Already have enough ${item.name} ${item.unit} for this plan`} checked={item.status === 'covered'} onChange={e => setHave(item, e.target.checked)} /> Already have</label><label><input type="checkbox" aria-label={`Bought ${item.name} ${item.unit}`} checked={bought.includes(item.id)} onChange={e => markBought(item.id, e.target.checked)} /> Bought</label></div>
+            <div className="grocery-quantity">{amount(item.status === 'covered' ? item.needed : item.shortage)} {item.unit || 'total'}<small>{item.status === 'covered' ? 'In your pantry' : item.covered > 0 ? `${amount(item.covered)} ${item.unit} from pantry` : 'Need to buy'}</small></div>
+            <div className="shopping-actions"><label><input type="checkbox" aria-label={`Already have ${item.name} ${item.unit}`} checked={item.status === 'covered'} onChange={e => setHave(item, e.target.checked)} /> Already have</label><label><input type="checkbox" aria-label={`Bought ${item.name} ${item.unit}`} checked={bought.includes(item.id)} onChange={e => markBought(item.id, e.target.checked)} /> Bought</label></div>
           </article>)}</div>)}</div></section>)}
           {bought.length > 0 && <details className="completed-shopping"><summary>{groceries.filter(item => bought.includes(item.id)).length} items bought</summary><p>Shopping progress only. Inventory stays unchanged.</p>{groceries.filter(item => bought.includes(item.id)).map(item => <p key={item.id}>{item.name} · {item.unit}<button className="text-button" onClick={() => markBought(item.id, false)}>Undo bought {item.name}</button></p>)}</details>}
           {needed.length + review.length > 0 && <details className="grocery-group shopping-json no-print" onToggle={() => setAlexaCopyStatus('')}>
